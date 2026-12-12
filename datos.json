@@ -1,6 +1,436 @@
 {
-  "ultima_actualizacion": "2026-12-10T07:28-06:00",
+  "ultima_actualizacion": "2026-12-11T22:59-06:00",
   "noticias": [
+    {
+      "id": "1b9eabbb05a0",
+      "titulo": "Salud pública avanza en su transformación: Birmex instalará mil máquinas de medicamentos en 24 estados",
+      "fuente": "MAGMA Noticias",
+      "fecha": "2026-12-11T20:23-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV1Z6OFlwem54U182MnBWOVZNM1ltaUhVVTJjejhuNXJWRDY5M2U2M2JiTHNpbTBMdlpVck8xRVJUc1R2V2lpRFZUdm5GbzdLeHZ3alB5WXRMYkkxdjF2cFhvT1UtR21CMmtPU1N5bVdqbXVld0RxMUxHdG5sRmJ4RUZqRUN1c1doVC1JNjBoakVLelk?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "e661688afaa5",
+      "titulo": "Sarampión en niños: qué hacer ante una posible exposición",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T20:08-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNckZfUlh6UklNdTNOVFBQLUhfYUNNM2NLY0I5Vmkxcm1OQ0hEN3VBZEhiUGs4U092U0Z6VnZ0a1A1Zkx1OFNzblhHUzRRYlU3dWo4RE5SNmQxOXpBa3ZEcGttc0JHYXFjNTJqM2dhb1ljYTNRSHg2TXJFdGlVNEZHaGNJb3ZicktMNHJFQ2RFOFRJNjZQME05QlRqNVZvd9IBkgFBVV95cUxPRHF2c210djJkZ3Y5MklsNlpIMHV2b2ctcU0tajJZZWVRYUd2X3NmODA0eWwyaE94aFE5S00xMjd4Sld5QjNkSFBMMEJfLXh5NVV6dHBEX1Awc1pRMFNWVXg1U1BXQTVXQS1Ic3lKd0piN3BqVVN3Q2g3MjVuSlh6Sldsb18yMmNjN2tmUUtDb3RfQQ?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "578f1e8a7804",
+      "titulo": "Salud sexual y reproductiva: nuevas señales para prevenir enfermedades cardiovasculares",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T20:03-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONUVBZWd0cHc1Z0NsT3ZDcUpZODF1NUg1UUZtdWQ5REttUHFJSGpKTEd4SllEa1VUM1B6M21qR0JROFFtN3ZrcXRTaFlmRURWQ3hGT0ZYb2MyLW5sZ3BDbUQ4V3dVVmszNjhKc2c0bGpad21WdnV4N2FpMWZrbnlPUXFKRXgwaE8ybDhEZVBtOXVWYzBHWURyRjVTZkx0Qi1Na2p5ZGg1X1pZQU00X2s5N2RuN29UYlU2cTVJQ3otX3ZJMHVONHfSAboBQVVfeXFMTlNDY3I4VnNPVWlKSHZWTDJIVTVCcHRuQ00yVzlxeDVOQ085eG14V0hreXlFYV9uZkFvXzFWSnZ0aVh4N2Q4OS1qRlRLeUl0eGg2VjR3MEJMa3lORkowWjRneG51Q0lzX09VY09ROVZUVHlxVUtTbmxCa2FJaXJPdGZYMVgteEFJbFl2cWgxNVZiVGxpbXJUSEFGYlBnR0pJb2pDRnR4cS04OVpWTTJfUFBLYUVTbU93aXFB?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "401f96b2a9e8",
+      "titulo": "Siete figuras del espectáculo mexicano que se alejaron por problemas de salud",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T19:41-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVFhOdlNKZ09ORXZ0eTVSbVFHVzdnd014d21ET1lTTC1UajE2SlJjOUxGOWJsYU1JTld6QmV6SGwycllzRkg5TnctQ1k1eWZGd2o4WXJ1RW1rcFJ0V0o5amhab0thUVpNUUJ2OEJjcmotaUtPUHU3a2VsdEZIUmw1eEwtUG5WZEt1cXUzZG9VbUpzMDZxSmQtSnBwVDZrbUFReGtYSHBvaGlMeUJ0Wl8tNzBWYzNrY2c2U2fSAa4BQVVfeXFMT0hLOERpY0ktV1BlSm5qRGY2RmVMZUJCQVhqSDY3RDVzOFhTOFE3WTZBb3dYTEhvNmI1Yy1TRnpNU3A5RDROUjdKbWJZcjlPU2pDUDZwaGh2S1VzWUdub2IzaFB6SDM4OHp3S2s1Mk05blBmeHJmbjE4dENsTmQyN0JGNnBXMHFvY3piSmpEYlpNRFdJazB5VkpRYmNyRGtPMmFwdHpKUXhvb2JUd1J3?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "22647871b958",
+      "titulo": "Aumentan los diagnósticos de ansiedad entre jóvenes estadounidenses",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T19:40-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYi0zRmtPWFkyQ0FJQm1LVlN2UXpycW5xZzJELVBla0U5UkN2LVliZm45UzNETFdWeXhtS1ZEU3RxSDhLZmNjTUpqSGxubjFxWndiVGtjRW5yQi03alItYnNkdkV2RURiYmxtQmZLbkR5NUh5NzQzNmJHZk5SVFhsR1dFeVpBNUNBMXpjZEgxdkhZUm1HaExwazE3VkNxWW85MkRodUxLSDFRUnVy0gGgAUFVX3lxTE50Qk8yOGhnU3pFUDQ1Y1R6cjd4NlJHbVlQbzNYdE9rQW1IbEx1NWhUaXlNYTE3Z1RwdHBoTG9yYldHQVMtSGhxQlU3NXkxa1RxUV9PRVVCZnZTbWlYODVaVEJKSkM2RXJUdmRpbVRjUG9Dc0dPSng2ZEJwcmtrNTE1VzdSb2NHd3NDRzhacGNrNWxjdXdtbzIxc2pldDRPT28?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "9d7ac6f2d9fd",
+      "titulo": "La prevención cardiovascular debe comenzar desde la infancia",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T19:40-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd0t2cWlFS25nTi0tVmlIbi13elVWM2Q5WThaSVI1Q3hOd0Nxc3ItZkJ6UnFpakdza2k4bDkyMzhnZmdva043bEpaYnFMRFdNMVJGakJDUjFQZHlBWW1mRW9FMTExU2xxWG1zcE0yZm9RSnlodUdvc0h5SmNBY09OaWdCdnZmd1d1RDUwUGxRRWZ2ZUk4YUJRNGNuVXNNVmFTcEJ30gGXAUFVX3lxTE9Rdnk5Nlc2Wl8zYXNoa3R0U0RzSmpJNDl5MWRWMVp3SjFMOFlhTHlqcl8yazVNcGNpYXlmYUVaN3BqLVlTdHkzTzRWdFFVSlBYVTVXNHlwSGltdkFVLWVRVWVKcURIRDVldUxCZzlOSTRqVVBHWFlIY21rV3pmZ3RiWm1iN3B3bTNoY2paakRIaXg2bU93UFU?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "cb7a46e3b754",
+      "titulo": "Comer pescado podría relacionarse con menor riesgo de depresión",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T19:35-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0RUcnpkeDNWRWdNeER6Y3FNQ2NxVDJ1eUJHaU83bG9OTG5GYW10d191bUhmdGdmWktRUHFVRGctRXlyN3pyQTVQWjdBWXV0S2xNWWMxZ0ZRV0JFOGhIdVBtTDZCTUpnVTZMMUJvRUozcmdOSjE2V1lMLUJLMmpJbEdDOTMzdGNaYXNHdkdMMHVjWHp6M1NLMUxGUXdkTHphX1lYejA4Y9IBmwFBVV95cUxPaGwwT2w2NjdfMkFtV2RjWHBReWhJWHYyNXhjeWxENE41OXdDdEtSR2RkRGNMUGwzTnYxaEhLaFdsbTVMdzAtajA1WjRrQXpub3AtTFVLaWoyZVZIdzBvNUdmdy03dVRfVDZRckYxWHBJSE5XNVNkNkt5dVFwTFpMRFhHbFgtS1ZqRFdEbGxEbWFHQkdFNTNkbkwtcw?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "8f2161cb6221",
+      "titulo": "Cómo hablar con un ser querido sobre una adicción",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T19:30-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLVk3NnUzeldBQU9jU29jRVZISkpFeVpudlVqeEY5blVvVE1JQlFlTlB0VW9GMTF4ZzVxVWlIdm5UdFVPT05KaFo2UUtkcmVqWklHaHBGd21hRFU4SElCMHk1dHdla084TXNIcjNQMTRiM1R3UDNNX3NWVmxla1FVTVFvd0dURmtjR3FuaWg2aXYyWHJF0gGIAUFVX3lxTE1aaU9ZbHM4cW5oN2VhQkMzb1hpczJUNWNObTdwU2tJRVlxcFhXdXB6OF9zWEZDNzBxZktDSHdQTlJqWkdjZnl2b1U0TGFweGdUaVhhMlFjNjdpY2EweFBRNmMzazE3aTVndTJuaGpyUHh1ekZXVnpDZHgtUDBVRnJFUDFfX0hRU3I?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "099c2fc251b7",
+      "titulo": "Promueven salud bucal entre jóvenes de Telebachilleratos Comunitarios",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T18:26-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczc5cEE0QkJ0ZEZUelE4Y2NIdkZNNnUyRHNDWFZ2dUtvUmR3OGtTdDdqSWJ4UHF6NjRSUU1yYW9kYzR3dEViaWQxX19CZTMybUcxMjlKc0lmRVRtRUJtQS1ZbHBya2RMdlhDQW5lai1xLWZpdXlHZXZrZVF4VnR3aHVKSjFZNjRJOC0wZzJxNVUydUtId0ZRZVN4dy03TU5selhXOGtQQkFrRkc2TXY40gGjAUFVX3lxTE5wTm5ERjN2RElKTmtDdHhYczdfMjZnZDVpcjdzRXhOQk5vTTljSUhGZkZXNkZzRFVTMGV5WkFkZVJiRGhEWTBNX1RSWGhHLWdNQWhUaG9TVFlBbEQ0QW5LVDAyN0k1U3Z6dmNGOUV4Z2gyQWNPeGpLeWFRTDNnYnZ5OGtOSGpDcHgzcmUtWXd3eEFlWE9idUF3T0Z5QU82a1NLZzQ?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "b947901f8976",
+      "titulo": "Alerta Hospital Civil de Guadalajara sobre falsificación de aspirinas",
+      "fuente": "Notisistema",
+      "fecha": "2026-12-11T18:06-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnE2aGhxanIzYS1NQm02UEpTNk9oWjk5MFdGY0tPSFRCRGFDVm1ha2ZkM010MFFyWFNmT05GY20xSk5MVTNpMWt5SDVZaTJLRDBLaFRudUNteW85V2xsYnpfdFNyRnBzdmxobHRGMHI2QkVDSUxMNTFYRGdMZmE4QTZFQzBFZHVoSC02Qm9IeHZuOFJxMU4zUUVraWVkSkcxcUk1cEFZMVMtUTQ?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "6fd748cfc9d6",
+      "titulo": "Hospital Civil de Guadalajara alerta por lotes falsificados de Aspirina; pide no adquirirlos ni utilizarlos",
+      "fuente": "El Sol de México",
+      "fecha": "2026-12-11T17:38-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZDJvWl9lR0VDbndJSmktakV4c2tVYnBFU1dvNHFnYkt3OUsyc2lKOUY5XzNxdmMzWmV0NmNMdEdsc29jbDJUNHo0WktXZzI2Q2c1RnlLOEVaMDVQTXVVd0hoaGZyRi1kZHFwZVpROVI3QXVnOGNFY3ZZREgtclM3WTZlVFZlcUNBQkdabmFKTUtuM0Uzc1BzRnFET1FROFlhZlhMU1RVWC1qVjRaTkdrTWJSY0h6dkFXZXpwTXRKOXVicVRIRUVNMVZfZzBtMHVJMW5hRU9ObVVtUWRfQ2RyTGhjY1g5N2gz?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "81363cbd7449",
+      "titulo": "IMSS-Bienestar reporta avance promedio de 80% en el abasto de medicamentos en Veracruz",
+      "fuente": "nvnoticias.mx",
+      "fecha": "2026-12-11T15:16-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFhGbGZRSHA2WXZPb3BxVFNVaVVIZlJrM2ZvTmNtSmdIV3kxQ2RNVHY0RjZGWXJHNjQtOUpsLWlaZW1rVGlkUXVYZU9iVDBNSmxWeWFnRWNsTTByNkxSMExHb21SWWlxV1hMS2pyUDNQWFdWclBPM2l4YjdlWkhWRmNVM0pReDlXSy1tTm5GQnN5NVBNbW1QSzktbXJTbGRwU0ttWTNwcjIzTEJxc01Sc0dUd0tFSW02VThRQ19PS0E5TlAzck1hZg?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "desabasto",
+        "salud general"
+      ]
+    },
+    {
+      "id": "ee3af712cb16",
+      "titulo": "Pese a reforma, seguros de gastos médicos seguirán subiendo: agente en Monclova",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T14:40-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1VRdzhHdTlZVHJESU5QSFFZRV9lWVVIaWY4ZTdaaDBkdWs3ZDZuTjFSa0NYNVZQeTZTaTlSVnlKNl82VWYwN05wNTFmV0VQb0JsS2xJSHN4Z3JIcEQyYmRtTHNuaFo4SVh1RlJUQm0tbW1RY0ozUmp3UHZzZEJjWURDUVBkbnZqS2FTZW9PRDRTMjZ2WDg1VXpmZUU2Z1AyZW4tbkpIVHpsVlJTa2lPRHJfTVI4SUt5RWfSAa4BQVVfeXFMUHhNT0xLeHhEalR5UUV4UUF1V0FDMi1KS2FfRWFKWkNPa3JnZFppajJ1YkxpSERLUG91QUZvd0NhTlNCX3E3WVZPNGNuTEJRS2RXeHFhRDRIQW5DU1JvRDB5LU1xYkFqbFlEQXVUdHI0Ukt4Q1RvMkRieF90UHhHS084LXZNR0FudHRzeXNrVmQ1b01nUHppVnpodkpFM2JHQzNRLU51UHduOEVRdHpB?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "Monclova",
+        "salud general"
+      ]
+    },
+    {
+      "id": "98ab27ff7870",
+      "titulo": "Centro de Salud con Hospital Sabinas mantendrá servicios y atención durante el periodo vacacional",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T13:10-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR0JnV3hJTkhNSmFFNFhUV01TRmdRM2FLVmJKWHE3QndUeHBNdHgzV3JmWVVEbTZEekk4UzlOZTlGWTYtZFFmcUg0YkRBZG9RU0EwUExiQWhkZ1NsakN3Tk5CM08xdkx1bGd0NmtwRlJrRTZja0tObmlrb3Noamx2ZGIwajBIaE5lQ2tReFAyeTRvT3ltRjluVXBsUkphT1RZWFVORkZRS213ZGZrQVlWRm1hRlNnVEZvZ2ZweGdqX2VBMlRaV21WQjNTVWxPMWhLQktoMdIByAFBVV95cUxOSGhBVzRUWXNUaXY3MnN2TFFneHUyZ0NaWjJ0Mjk4UENjWFFRaUFqLTQ4V1F6RmpRX2xEY29SVjhhZUE1eWhxT3I5UEZBRnU0eEhCYmZ1VFpSZXNycjhNWkl2MUdTZDkxU3A4bnZZN2ZzTXppeU5QdHdmMDRHZ2tKZVVuMmRvSXpRc3FZMFIwMWpCSDNJa3lBQmhGcUtuY1JaWVEzSUowMVVWYmpCdGY0VW9PMEQ4VEN1Q1hhMngxQ0w2cVVvRXBwUQ?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "8c8e14bc6c0f",
+      "titulo": "Seis de cada 10 menores en Coahuila presentan caries; llevan brigadas dentales a escuelas y universidades",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-11T12:35-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVDQtdUM5dUtsblRGS0hoQU1QTjQwM3BST25QRWdGa3V6aVhxYXlLUi1GdmZBelpNZjZSNTQtUEhOcE5MWHI1X3U2OGpFYnNYbnIyV2QxTzc1bXNXMjB6YlRfMXBRbDRrdGZ1eTJkWmkxR2tnMVhldVVlekk0bGZKWnVBSmtaM3g0WnpMNjROUEtrUjdPUG1zN2k2QnBPTk9iYjhkNzZYbWs4WmhZS1ZlbG5wUnJzcW1tWEdhdU9MYTFhQjJLWEpEclZYQjNLU0JDMTBjM3VQV19YS0gySnfSAdIBQVVfeXFMTW9xZENNZFBuSDd1anEwelZoNlktcC1QOS00czBleGhROXFsWUUyRlFmU0JtRURPeHFIbEVjSXYwWktXZTc3cGZKQ2JndGQ5cGNlbHBmVVJ3UGpFU1AySTYxTEVWbThBNGNzSWdWQS1aVnpscE45eGxMa01YbGRsbHJqaUF1Qm1RRGZBd2RabkdOTmgyMm1KTURRazJTazV4WTd4NGN0SGxDdjlHZm43VllEZ1N6d0tabVRJR3JaQjlLdXlOSUhHUklvcWZrOGlEWldB?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "697fcff8e867",
+      "titulo": "Logra AMMJE recaudar 100 mil pesos en bingo contra el cáncer en Monclova",
+      "fuente": "vanguardia.com.mx",
+      "fecha": "2026-12-11T11:51-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQjZQd0E5Qy1fS1BaWU5vV0Z2S2p0MDQxYU5GaV82S3JuRVJmUTE3WWVSZE9FeXc0c2Utbk52MG96bEExRi1LTlhSaUFqWXY4ems2QlNqa1YxU3JDUHkyRHdNeW94U0RLdGd0eFJvdHdubDk5VFB6MlNlTTYtMF9GajBCdEpidjU3Zi16eEhBUl9CRWx0WmpETHNzVy1teW1aTlFQZmZBeWdERDkxNVlWUTZ0OVM2QThRZlpoeF9ibFVDU1F4dFE?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "Monclova",
+        "salud general"
+      ]
+    },
+    {
+      "id": "41051d7a87b1",
+      "titulo": "Al 80%, abasto de medicamentos",
+      "fuente": "El Heraldo de Coatzacoalcos",
+      "fecha": "2026-12-11T10:41-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR0hZQkJEa0dtYlpMejljMHJfSkhuWTZwbVc0T3NCRll4bl95c3lSZjd2Smx5eEloT3lpc1R3VTI1X2oyS0pvNnpUX0ZueEJOY3o4WFFfLU03dzZrT0oteGJuLWZRS0pFbW1XZHBqOUhnWWVQdllJOXZPTHg1YWlWTmEzUFJnRUVMTWRseHdWeVQ?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "desabasto"
+      ]
+    },
+    {
+      "id": "cb1d4a66fd41",
+      "titulo": "Congela IMSS cuentas bancarias a empresarios de Monclova por adeudos",
+      "fuente": "vanguardia.com.mx",
+      "fecha": "2026-12-11T09:58-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQW5ZeGFESXdvZWtnRC1FVjBIVHgyRDN3TWJVeGZTMGdzc01NbllxU2lxMW1IYWxGREZJZTBBSnpPM3pwbUF6d2thVFgteXNtb185c0I5ZUFnVkZDT1ZTZkY1YnFlTnhlYzB1QXBUMl9SdmxCZktpMXJxNGhtQUgzN2g2VzYtU3JfOGt4LVhBdE5OUl9UYmRiVmhNdGdXY0hNVjR6UUhZRjBEWndSU2R1c2Jvd1FmS0JYV0NTdEZOREY?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "Monclova",
+        "salud general"
+      ]
+    },
+    {
+      "id": "a279ef136146",
+      "titulo": "Atención médica, cirugías y medicamentos gratis: los beneficios que garantiza la nueva Ley del IMSS-Bienestar aprobada en el Senado",
+      "fuente": "El Cronista",
+      "fecha": "2026-12-11T03:07-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRG1mNEZkQkVnazNremRxcTJXY0czbkYyRWJZQ2J2R0VfT3BkSEc2aWw0U0F5OFZJMUdYQ0xCNkdZMzFwY0hwLVBoU28yZksta3p2MzUtSlE2bFdYdkEzdzQwaGpsU2hZYXdMMndhS1lUb0tpVkVtY1FaRkJQVGhqWHN6Q0tsclExYzgxNjFUcEFqalVET3QxeEx4cDNtYzE2ZEliekRhMFlUWnd3Wi12b0VJcGo4U0NUekpVM3pfbkdHMnV2aHE3SW02VVhRM2J2REtUNkN2OVk2eWdqTFlGYURyQzE1MmVPbGk1Xzhka240VkFWNGJWbFh2LWNySWRINnk3ZkhzZ9IBogJBVV95cUxNV3RyTkFBYzU0dzUtNThsT19GTHVEUzFRTXh2N01QX2RoM09pQ1l5aFFfSHVDa055MnFjcFpRZFdfYTAyZk9BU2YycXJOa080bXVVTTd5Vkwyd2Fhazg5SVFPRXZNLTFXM2hXeFlRRFAzME5xZ0JtNDFOWHRPd1Itd091WjFVWGVMZHNrbWVjaEJMT3l1YUs5TngwUFhycm5RY0V5c0poX0c5a3AyZUVkM2NHT21vb1JzSzQ0NldnaVJmVTBuQl8ybEhLd0JsU0xYbVA1bnlyajViNWJYRHhWa3VnclRUMHVvMWlSTkFzb2xNNXZnTXZoeUVIdi1sVUdBNlR2N2JObnF4enJjcGpGZXBabHZDSXNoai1ZLUV0c04wUQ?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "f24ae16b5bdc",
+      "titulo": "Cómo identificar y evitar medicamentos falsificados",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T20:40-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakxVRDd5Q3daN0Z5V3o4VkFFX1lFcnU3ei1scmJ6cktUaVV1THN2YXU2T05TN1VZY2JNQzNaNVl6ell5My0xSTZLaHNrZFc2TXNkTkZ1T2otM3VGVDFkRGhybS1lUVk1ZWIzcWhBN3cwSGJtanRsZG1Rb3o2YVRYb2lTZy11U1BCWlV4dXpVaGloa0Q1TmZn0gGLAUFVX3lxTFA5U3pVQUVnVENzM054dUtDV0xPM0JRdmg3THE1eHNxSVBVc0JLdkN6VGYxTGFyUkVnbUtRX2dYQkhiUlQxTlNMVHozamQwY3V5dFFJRzlPVEtRZEU3ckVsUWhTelpCZ0l5UmxKTHhIcVV4bkVBMU5JUTVFLXR2VGkzMUJ1SFFkNDVkQTg?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "a78cb5ce9564",
+      "titulo": "Haber tenido influenza no elimina la necesidad de vacunarse",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T20:40-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGNkNU04VEhhc3BNX2FHSHZJYnAtRktYUFZsT2ttelNUTlo2QzRhSVVaZkoyZzY5RTl1bjljRElrQnRtQk40LXdqeXkya21kSmZmOFItcUhKUEVUbkJmaFpKdkhDbkQtZVRVc2Y0aHZzU2p0THFYVjdVREdaa21lTWNrb0pWVEpCc1l4c0hJNjRadC1ITi1JV1pZRV9BT3d2cGfSAZYBQVVfeXFMUEIwYkNNWUxyUEl5QzVUQWVqcmhDbklkaFVmN0dFbUF5bmt2RFd3MHVqM19wUHhjZ29acEYtaXdKazlacTB1aEdacUIwLTFXbnhNYm5tZ0xybXZzNXVaenVwcVdhcHo4VjN0ZXdraTIwMW8zR1ZKcGZJUDZIaEt1dmxxNEtMMU9GYTVjQjU3RThwcHhOMFRB?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "a747fcb60668",
+      "titulo": "¿Cuántos pasos hay que caminar al día para cuidar la salud?",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T20:35-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUF91Z2tCUmtRTWVZU21Jd3J4NkZYbVI2Zm8wSXBtU1ZpUW9ScTItRmM1VnlLSTJjbThxV283R01LU2N3Y3dvUERRd1ZJblN0b01VYVktVVJkY1JPa2xyb3VoRXlQN1NMeGdlcjJPMF9VNzFoaTZwTHg0aGJBZEZ1Z1NWZmNUdGFSR1ZSV0N3cnlhN3ZMblg4TUxIVW5GWk3SAZMBQVVfeXFMUERDamhpUUxXYmNROUk3RlhibmhodmhBVDN1VkdKU1lVY3lsLUQwOTJwOTFnaHZXeUxUaTNJMk1GRGJ5Z1pKcU41aUxGV2tfdWF2WVY2NERmWGhONzFsNFE1MEZwOFV5ZUxSNUk0dFRDQy12VFpUWkVrd0pNckhxbkhnd2xPWjB5amdobmZ4N09ManQw?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "6e461ca74c51",
+      "titulo": "Diputados avalan reforma para regular aseguradoras de gastos médicos",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T20:20-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRkVybDROVjJOTmZmWlhwWjhXdGVqc2dkUEZIdDlyYkRJb3Fsc0hUcFNITGVEX2xzZXhCdm4wOGhaUTc5bndiN3ZUMG1SNW5memtDSktaRkljY3d1aUIxaElDb1ROZUdwWmxSYlZSUGYyaWRlcmt6dF9TMGkteFJGM3lEc3ZibFhxNk01bDFqWGpsR2x1OXp5WE12NS1BNXB3UFVIaDM2eVJfdTBWa0HSAaIBQVVfeXFMUDFkS2lqeGpDN2EzMWxLRDBUOURtRUFJcm43S3NfLXhjWFZ5R0VGTWV5SGsxTDl0cEJ5aWN5dHlXUFdGY1hvc05HdTV6dWpRQ0JCa2JLRU55N3RkVGJzWjlDaFRjT3Nzd2NTdFA0SVY1YzgxR0JqOUQ2U0o4d1BuZW9kX1ZiQmwweVZmNjZuaXNwYnlkV3lrcDFSOHhLX1lZLVVn?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "09d5269a137c",
+      "titulo": "Más masa muscular podría reducir el riesgo de diabetes y enfermedades cardiovasculares",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T20:15-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRjIzc3JpMG5PMnlRdmVlMWxrUndTLTZ0MUVQNmVfYWhkNElfbFBGVml0Tlk5SjN0UmFFdm9wNWdyODdZSTFrY2EzbGgweTE3bEpDVHBZN3AySzNMa1FLa1hIeXRUdlR6U3VxZkZFWkhUNW0zX1RqdUZZWndmZU1TM252QS01QUtyc0pWMXFhdlRJem5mUUo4ZkdzRmFuNVVGRE9DY1JfWWJ3cnFUM3U1UTBEeDVHRlZqQmV4N3FRTEk0bnhMVlHSAboBQVVfeXFMTmFBcjgwUDRaaC1EVEllV1AtRHRzbVBNcUFpOF9MQ1NYME13NzV2eURUaFpDUngxckJrMmh4RWJlYjdoVnJSelNmTjU2a043U2JpWlpxcU5iVVF0WENrYi11QUNfMWhSM1dIQ19UTVNmdng0UmNUeW9odWRjMFhYUUhuQWFzQnktTkZVTVJQT3JubDRNbjZvZnlsdXBpNXFBQmRJSjIyX2MtbUdDemVlck1xS2lXUjlnd2hB?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "3456478e9a46",
+      "titulo": "Algunos ultraprocesados podrían acelerar el envejecimiento biológico",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T20:15-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY1o4OHl5SjEwa09Mdy1nbm03WW1DZWEzbE1CU1pZTWpJMmVFdXRRVk9QNC1wX0RkX0NBMmxXVi16Mm1ydUVNT25ydWUxUl9ibkY1WTNhNnBYUElCQWl5V2x0NnVaNkRBMi1VRXFjWFRsQmVXT3RudlFTYlRpd2VmT1E3YVZMdEQ4Y2p3VGpZWlFjR2lPVDl2OHd2SElGaTBTb0NscmxBOTJ3NnFQX3fSAaIBQVVfeXFMUDVsb1Rqc0Z1Rm9yVUZ4MUZSZEI1UFNBQmNSQV8xTUUweFNJTDlZQ2ZWVk9OZkd2M2JQbmZxb1JDaS1ZVy13SFctN1ZSVjJwN2F0MWpmZEJtd05ZWDhWQkFneGh5VW5xaW1NT0VoYkNfdW4yclZod3Z3NXNGX1JQRGl2aGRsNFEyV2pGZUd1aXgzWDdDY0VfdGpjQ281VVlhaVZ3?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "081c39cffce0",
+      "titulo": "Seguros médicos: cómo apelar una cobertura denegada",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T20:15-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0xnY1NkVVdWYTBSbHVzYkxaWFRwMkxqSXNISlNBX3dPLUVsNlJiMGVJV1JQREl6dU5QdV9EOExiS25JMEVCUS1zQjl3a253bHR2aTVMeVc2VzUycFRzSk5rRG84cjUzSlBLX0hId1pqbldMenlLT3Y2WjJGRF9Xa2pfQUdwSkdDbmM2em96T1J5ckFOb1HSAYoBQVVfeXFMUDJLZ0Q3UTNtdHRZdmV3MTk1dV9CYTFYanBUV1NCQk55V3BCOENoVHlwSWdXaEltaVJpVGlySjAyOE1xZWNPdzJwaEhBdkpkZVM2YTR6cm5NcWU3elFnX3FqZkFSOUhyY1dJQ2t2ckZieTh1OXA1LU1zWFhrTGNmMmdwdUlSRGdyV2Vn?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "4eacd9a3d078",
+      "titulo": "Certifican seis espacios laborales que promueven la salud en Piedras Negras",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T16:15-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVzJxWHFSc3dpTFkxZ3ZzY0xZWG5PeFotSDg0eUxvTnAzTENuM3dMQndneDQzMXVnZ19MMDN3MDlxZU1Zdk5Cb1UwbllLSzZaNEhQOWh5LTFvU20zTFBJUlk3MTZVM1lwbmMyNTJYNzFFSVJkM0dmTG1jTWlQQjQxTzFPSFhVNi1lZGhJZW5GRzVKaUxNTG1vZjQ1Tk04OEZPaEdqMVljU3A3TEd6a2Z2SlEtQ1U0Mmh4b3fSAa4BQVVfeXFMTVVaNnNzU2RNaHJBbVRTa3dmM1IzSy1pVGY0c0NXOWpjVy1aZ0o1elY0WFRUU2V1cDJMaTB6ek9iUE1XeTI5LVBsY0FqSkJIZElGRS1USmxDem5qRDVyWF9HR3NIcjJ6WmV4NXlFcmctNWlnWEdRZFNoLVpPN0RmTGhMTWJuS1RjNGdDMTZFUUZvVGUtRXNyNzh0MFFFNnJIU0ZuOUc1Vmt4WjRjUE9R?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "7d21e9718aba",
+      "titulo": "Marca mexicana sorprende a joven despedida de farmacia con un exhibidor repleto de chocolates - Zócalo",
+      "fuente": "Zócalo - Monclova",
+      "fecha": "2026-12-10T15:53-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1scmxETzRYZFBVc3RHY291cXlMWF9MYmVZWG5FcjF2NlZaYzItczVEV3BPNWVPU2hmdEh0Z1ZqUGc2RXBMUDhCcHJDMTZOVHlGRWVHYkNjb1NmTThzS2FqRnNHWmU?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "Monclova",
+        "salud general"
+      ]
+    },
+    {
+      "id": "7c48b2d2046b",
+      "titulo": "Policías de Frontera escoltan a hombre inconsciente hasta la Clínica 7 de Monclova",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T15:20-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZFc2VWtwcExkSlg4TXhUNjdIXzU5RW5GWklYb19GekctRlE1TEYxbU5hOUk5SlNqNDNPU0k1Y20yQnRGR3FnYVlMeTNUeWlDWFBOb054OHRYcHRsajJiNnhYTjB3SFROakt6VnNac3oydE5Nbm9MdFlKV0dVNzdVZTQwUDdoTHZEd1UtbExVMGFSYjFNaDdFRXgtbEtJSHl4bzE4b0Q0YkdGalNHU0NwaGVqWjc4WTFMWE8wLXNLcUbSAbQBQVVfeXFMTzBPTFdTSGtBQTV0SWRTcm1UcHNLUGtQaHBUTE9oWFd2OVh4Y3hJU01rdE5YSjdHVmJ6S2ZqSzdUak4xeTg5WDdEUW5NNmNUd2JfSUZvS0VuNjY4NDNNWVBqUnVTUEZJZXNiMVZfMG1INjEzeUNjZWxqUDZFcENZYnU2eTRSZU5JZGRQUWlRQldUNXFtVjdPSm9Zb0w5X1hPX3RRTnFlaUdkNi0zLTVGR1UtRmt4?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "Monclova",
+        "salud general"
+      ]
+    },
+    {
+      "id": "57a15b62cf4b",
+      "titulo": "Rehabilitan dispensario médico de El Encino en Nava con inversión de 724 mil pesos",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T15:10-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR2huWE04QkdCUV85YXppOHpEcG1DUGlJdzZOcE9SSmRmaXl5THhNZ1RxdjROTDIxYXZCSmhhYWNHVzRNRkx6MElNalM4ckdzNlAzbWdXLTVrNVlvRThFdVpwQkwzaVNrTGxYNmUxMW5RX3pEUG8waHUyZGVrczJNd3ZJck9CQVlseW15UkVvMzRKaWpsOVJ5Y3hSUXVkMXpQVVlPZ0h0QTQxTFE2ZUN5VlJGS1dGNjR1NGhQWUU1bjDSAbQBQVVfeXFMUFRjQ1QweTZDck56d1hNRDFJT0tjMUR0TmV1ajZmcjh0X1FETE1wOHZBTUlEV2loa1UwaGhucXpPaHJVRzljUUJBU21yeVRDM2ZYbTNvNmFpYkJQdHc1WmhxOEF1Tmg5UTF6NG03YmhlcjJ1N3JzZkg0MldaZzkxUS1DdzhOc1B2WDZvUzdVZUpzdWxybm1GTmdrOG1mUExlMHJDTDBnME5EdGdqdS1NZ3BweXdV?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "95a2e511a671",
+      "titulo": "Jurisdicción Sanitaria mantendrá atención médica durante diciembre",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T14:15-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd05qeWFLdkd4bXZ3QjVMZ3RpZDI1eWN3dFdEWk5HQ0djSnVCZE53U3o4eEVfRlVJTXd0ZTJQMDVGaVFKQWhoa3hzVkNDQTNLQ1l5NDJrdWM1VWJEUzJsNXlQYnBPMmsyellaeFdRd18tR3phM1hlVHBuTjZSa3laZXBkUkZFT3EyNm90V0drNUE2VGZVZF81SlZCNWYzd0poWjhfS3JSOVhCT0nSAZ8BQVVfeXFMT1BmeUtUcUNUd1lHSE4tWWppQ3FHLWNITnpUUm82V0FqWGJSajhib3B6MTNQVTAwb192d3FIN2llbEtKOEhRc3BkRml2V2JMOUN1aHRSVnFIOVJ4dnZTSVhIaHdGb01iQ3k0ZW5zVnJ2N0pTNEE5d0N0b2F4VGljZzNoNkpqOU9tTmhMM3poYWJ0N05ZQmFQOHhNRWVVWUJz?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "ecbfa2fb300a",
+      "titulo": "Refuerzan atención a pacientes con enfermedades crónicas mediante grupos de apoyo en Piedras Negras",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T13:10-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONHhwdUEyemtJNFZlaEl2cS1uYVNrcjlFY3B4aklTQVRhUXg1dnNlS0hJY0Vjamx1czB6amtzUjNZeWl0RHhWZmJpYVdnbEtUdFE4Mk9wVEhfS2xkX2tqSnphbmJtZTl5UmZmdnJQZURvaXBmUWlYblAza1RlZmNxMWVZWmtIdXBpd09TWGtpSW92cF9tRGFXZzRNYVA2akNoOWwxTnY1azJtU0ZLd1VBdEpfdmJSc2cwS0pRT0ZKMVdQVzByVGlxVVBWX1l4djMzaHRMZVlLb9IBywFBVV95cUxPSnlnTEdxQWtDRnZzSUZONll2Y1o4S3F2Y0ZJMDgxMlp6LTlUM3pLdndjNDRqblhUZWxTYV9aVlpmWmlBSTBRUTNVQkdicDVKRTZpc0UyUlhtTXJYSERPYnZtbG5WRGZEVG5QUUZlZldfUWt1UjhMY1VFQ0ZsTlhSZFJxSTVybjZ5Umt6MWlvZkZJMEJFUkFZT0ZUbGVIUnI4bmxmUEZDMlhkZF9FZHloV0tJbnY5SnhSdGNGSzJhZXZ5c19jdEVyYktzWQ?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "c6ce256f7732",
+      "titulo": "Coahuila aventaja al país en acceso a salud, pero el IMSS en Monclova opera con un solo cardiólogo",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-12-10T13:09-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGQzMGxkVjNnblBoeVJwWjcxOU9YTVVCeUJLNGgtUElHaEZ4UUNFSHhESldaaDNTX1FuSzJscEhvRUR4WVg2cWFsOTZib1I2ZDIyeEQ5d0pWWFdaTjdNZDhqVjhTWE1YZ1Y4UExlRUlpTVJPYWN3QklVRjFOazlHUGxON1hxdGRfQmMxRUM2dVVvb3dqQk9VdUd4ZUdobUMxMjZKWDZaN0s0enI0ajNCVXRRb3F3OGtzdkw1dFM0RzlJZUw0U0NWS3JpS2dhdV9MN2hnd9IByAFBVV95cUxNZW9oSDctWEVaNEhBend2M2V1S09jeDNkVVF4bXZxMDBMdWs1alhFLXkxSWZqcGlzSWdqaER2Nld3NTdpTDdESWV6VkI5RXF6ZHlOaWU4bHhETVZ6cGt4YXVlZEhxeGMyRXF2OVpKZ2dZckxUQTA3ZnJvMUxLZW00ejJHZ1RLYzJvY3ppZFBKenJNeHpPTzdUd1U4eEhhYnpXMWp2bmUzSjgyRFI0T0p1U1BmcUxfTnZ4SnNxaWYyTEcwckt1Mlg4Sw?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "Monclova",
+        "salud general"
+      ]
+    },
+    {
+      "id": "7e393fadd5f5",
+      "titulo": "Deuda pública duplicada, desabasto en IMSS Bienestar y control de rentas: Así impactan las políticas de la 4T en México",
+      "fuente": "TV Azteca",
+      "fecha": "2026-12-10T12:29-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQY3AtRjc5ZmNGNW9zdEVMMEpOWHR0MUhubHI5WVdicm5hUXRJTExfY0J0NHNUXzNsUlRXWjhxVnBCWGZ1RXAybEt2eGZPNVlzbEFMSVZvMmxEcXVncFQtR2hZakJiamprMUJpTlZSaDdoZ05uUjA4aVptTzJ4X3RqLTVPdlU0WVlxZnVlVDhodlRJUEpkTU9yTlkyZHZEQWsxSXMwYjlDU0RoY0ltTHVRWVV1V1V3bW1TVUdCbXN5UEw0REtPMlVKWnk4WmExTGJoSWF2VE8yWXNJNllFeVB2WmI4NHhnMXFjTWRCb0Y5WlduRUJVZ2puLUVRaVBCeHh6VUJHOUIzWXNXeTlWbm56RUc4bkhUXzNPamFaZVlLQzNlQQ?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "desabasto",
+        "salud general"
+      ]
+    },
+    {
+      "id": "0a82021c61f7",
+      "titulo": "Trasladan a mujer intoxicada tras crisis por muerte de su hija en Monclova",
+      "fuente": "vanguardia.com.mx",
+      "fecha": "2026-12-10T10:57-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZEtrXzlvZGZXMTAtcDNuV1NaWkFINlB3TzVaV1lmSEkxV3Vqd21OSFJ0dnotS2VBNVgxa3NaSUpGR1RqLVR2NVp6YnlLQlBjVGZQS0NEek53aGpvWnZ3elVuYm9HekVFS0NTRFpaNFZsZGkxemNXS0hWMV9tMWdJNDlPcmRGMFZJSnk3OWV6dG5hSTJ5WjdVWV9HNFN4VzU4R2t0aFhMenpJVWRieVZVZHd5TFp4Mmd3SDZnZDZkNnlJMTRLMjVRUg?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "Monclova",
+        "salud general"
+      ]
+    },
+    {
+      "id": "a3f73cbcf0f9",
+      "titulo": "Policías de Frontera abren paso a auto que llevaba a hombre inconsciente a la Clínica 7 del IMSS",
+      "fuente": "Periódico La Voz",
+      "fecha": "2026-12-10T09:50-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaVpiVjFXNjJSWmgyODVMbmVOdndoY0g2bWxEOE5rWnhJZFRqc2FTbHYxRUxaU09Scmlkd1d5bXdrMTQ1ekxSejVMcGU3MWxjLWwtYXlZWHBxWTFsN3RSYXNWNUt6MjVlVzhSZVF3LUdhSWNGcmlSaUdSNDZ6bV9iWVRCLVlaR1pNakhuSms5VHI5VS1KWUMtV2x0YVVvTUtsbVdOQTAtU1FoMW5COGo0Z0lYanFNaUdYUmlZYQ?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "4f964d358082",
+      "titulo": "Deja el IMSS sin surtir 18 mil recetas de medicamentos al día, informa Zoé Robledo",
+      "fuente": "El Sur Acapulco suracapulco I Noticias Acapulco Guerrero",
+      "fecha": "2026-12-10T09:03-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONk90U19rUDVOMm5YZWRfOVk5VlVrc1VELW1kYlJna3Y5NG1KQ1Vqb1hINzRNckxKd0xCNmdxYWRzamNsV3Rwanl0MVhJUFYwNzVqYXAzU0R6ZnowVnVlSy1NeFFIZm1Ib3l1emF3NnBDNHpEay1ZNGxtX29jTWZFR2kySzh2S0VHREQ1QklUQXlWZzN1REhhVFM3YmhCT1ZkQWZYNTNtbWo?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "51b57d1704ba",
+      "titulo": "Cofepris alerta por Duvalín Untable falsificado: el reto de proteger la inocuidad y la identidad de marca",
+      "fuente": "The Food Tech",
+      "fecha": "2026-12-10T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYjJXRWxtZmVib2IzQnNqN3VZTmJxc01KcGlSanVlSnJpYzZYalM1clQxYkd6TDd5Z1VLYTZ4MDhRR3Z1X2YxRUgxa2Y4TTNwUFRaNkxGV2hfZFJpamZqUHh4Vks0WjN4V0NJOWtDNGNNWHhtb05Fcy1nQThGN3RLXzR5X3I4MmxuWFN1WWFMR1RFQTJEcEVxemthNGVnd21vZzBjNDN6WlVJVTIzQ0Q1elpkNEZFQlhtUlNZTHNybHpZb3BsNU1ROW9HQ3N0RUxRa1otQ19kb3AzSlRWbFZCZ0hpUXFqV3Z5UHlJLXIxSWQzc1RRZ3c?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
     {
       "id": "c81ecd5cd7a0",
       "titulo": "El Desabasto de Medicinas Persiste y la Salud No Va al Lado Positivo",
@@ -10,17 +440,6 @@
       "grupo": "A",
       "categorias": [
         "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "42b56c26a873",
-      "titulo": "Diputados reconocen avances en salud, pero urgen garantizar medicamentos y atender salud mental infantil",
-      "fuente": "Ríodoce",
-      "fecha": "2026-12-09T21:34-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY09KU0NqV3ZjVjJyZzJ0Q3JuTWJna0k3M3NpWkdvNGRJN3lOdENHS1RGYms5MnFJZHhIaGJINi1renZqbmp2TEVEeDdPQk1FcVRyQVppdDJZQXFGMGsyQXRWaGRZS05qRnprSHN0WVlqS055bERCNFpGcGlCSVFzMjVVVUsyLURLbWtZcWp2bDNmZGluOUd6R1hCUkJ5T1J6eVB5UnRyMFRwR3BTbkFLMWJQYnZVTzJtd0pOdUMwTVlpZlBzNGI4YnpLa3dKR3M?oc=5",
-      "grupo": "A",
-      "categorias": [
         "salud general"
       ]
     },
@@ -49,17 +468,6 @@
       ]
     },
     {
-      "id": "7ba91cf4fccd",
-      "titulo": "Vapear podría alterar la circulación sanguínea y la estructura del ojo",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-12-09T18:10-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYmVMZkhZelBYOW9zamNGaW5oRWpzNFNBOTBLei15UUVERFBROHM0ekNhVVkyZjdvd05wcjU2WkJ0S05FRUgxeVRRdXZUNXBHN0NvZUtLZC1nLTBHY3FDZmZKNE5Td3RfUWs5c0dBelNrQW5Ja2dlOGEtcjJwLWdmZHV6NTJIQlF0ZmlQOHVrWEVBYjVfbmt0VDRxdU5UcXhodlppSksxdGFFTWRDR2dQYtIBpAFBVV95cUxPMmZUZHM5c1RyT3hYb0dpSnFEVFNYYXhVeVdQdUQ5YzFwdlhyYi00Mnl4cEo3VHd4VS1uNUZ1RDhrVW1KNUREdEttQWdlRzhGX2luZ0YzRWJuN0pWTXdnNFpkUXdHT1RLcURrNmZ5SVlWckZGN0xEWFNfMjFsbUkwQUhYWUI2QmJyQjBTSGtDQ3pqb0RORmo3X1RiaHB5dWozcmstYw?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
       "id": "b2513101f955",
       "titulo": "Presume Salud abasto de medicamentos superior al 90%; oposición denuncia carencias y cuestiona atención oncológica",
       "fuente": "El Comentario",
@@ -80,6 +488,17 @@
       "grupo": "B",
       "categorias": [
         "salud general"
+      ]
+    },
+    {
+      "id": "aaa88575448f",
+      "titulo": "Cofepris alerta por la venta de productos falsificados de Ozempic, Duvalín y Filatil: ¿Qué recomiendan las autoridades?",
+      "fuente": "Grupo Animal",
+      "fecha": "2026-12-09T17:54-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnpuVFZQU2tsYUpWbkhPajVUUDRVWmIxRG9vS0pKX2t1MFpSY042TzlBNHZNd1dqWVFVZzByd2hWZ1I2WjNBSnE3MUh0VGVsNVl3YU5kNmVoNmV1cHJEaWU3eWxHVDJaTThKak92VmUxcEhZV3NMZE9LcDEzVFdZVmNR?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
       ]
     },
     {
@@ -108,31 +527,6 @@
       ]
     },
     {
-      "id": "00e76ac0dcac",
-      "titulo": "Denuncian falta de medicamento para quimioterapias en Clínica 86 - Zócalo",
-      "fuente": "Zócalo - Monclova",
-      "fecha": "2026-12-09T14:03-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2JtZ2ZXSGxaemstX0NOWHNldktfRFo1c0hzdEtzbDJoMUZ5OGZ0TVpCSE1uSkEtVkpOZHhHQkhudFZFOWRUbFdkcU9QanR5YmVvczFiUVVmbmdqRzhUWmFLTVZITnVBR1dudy02S01IT2FWXzZLYXdDb2dPaml1dw?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "f5157f93bca4",
-      "titulo": "Pacientes con cáncer piden medicinas como regalo de Navidad en Clínica IMSS Monclova",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-12-09T13:30-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX3V1TTB6N25yUWZaek9OdkFFSGNGa0lzWXB1MmJXOTMxcl9nRDl5MFM2OU9yakU0T0F6Z3E3SVctS3ZERDBZWllFaHBETnZGcnN4a3ZKYUlrVXNxVVBCZFh5MGt2N1JiekF1eWdnNGtEOEVhdUZYTm9GSWNmYTNMemZfRlgydzdrRnE0ajRacncxNC1ycnNSVkdaNzlqWWpDMHhsNGY0TFdnZGZZeElseG5jdWZ1SjQ5SmxTQ0FIcV90WlHSAbcBQVVfeXFMUEU3MXBhSFpNT3dWSEJ0Z0lIaU9nVVFYMnlxNkdJLVQzYkI5aTNYZC1nR3A2WWt4YlNIZW0wV0NxX0tkakkta0JkcGpqVDh3N2xvVXAwQmswTlpCeVlqY293ZF9yUWpGSkdySzNJYllvV3NGdXk0b3hVSEI4Nk1lMkFFb3lvMWxTWUlzRjVIY0dmSkoxNzdWcUJHWUYyODEzNVl4RnVlbVVOQXdYclZzMDR2ZXBieWVn?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
       "id": "8c420f61e977",
       "titulo": "IMSS Bienestar, un grave retroceso para la salud de los mexicanos",
       "fuente": "Tribuna Económica",
@@ -144,24 +538,14 @@
       ]
     },
     {
-      "id": "368770c9be1f",
-      "titulo": "Congreso de Tamaulipas aprueba acompañamiento familiar en hospitales",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-12-09T10:33-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObk91TXUxX3d2MDJZbnZsT25iOEVQZjNBN0I4YUV6V2VZckNoc1I4WllRaFI4cjBIVmdnVHBXUUpEaFUzaW5wNjNsaG45LWZQTVJ6WWtTTlFxOTBOQTRHODFFMlN0ekpXbE55cndYMUh4dVNTYXByWlVGM0JEelpCYkJPQ1pHbFdNMmxGekZGTDg5OERydjFxbE5kdkIwTDNaMHpyRG5PUXJ5SFZfNFHSAaIBQVVfeXFMTzJhN3h2UmtlN19ObVhzZTRHRXlZblE0Z0s0VUs4ZEMyMHZsMU9wcFpBZjdXaGVycVRjTndsQko1OWowYmRtbFRkSDBSa21wZnJlSUduUWtMbFRGSTl3S2o5R09hUkVLaldqTTlSbm9hTGt4VENBRDBxWFFNenFMSks1dlB3T250azR5cW0tWGJmNmJtMHg1akdmeWwycUhPam5R?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "7793f8bf39d6",
-      "titulo": "Estalla neumático de maquinaria pesada y deja grave a trabajador en Frontera",
+      "id": "9003a19359f5",
+      "titulo": "Investigan presunto caso de tricomoniasis en niña de 10 años en Monclova",
       "fuente": "vanguardia.com.mx",
-      "fecha": "2026-12-09T10:17-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS3JLaEM1X282YVNhSHpVWkVmRU1JSVlJcGY2OFFxNXlERWRJMFRmczRTcjRiYkE1cDdwZ0pRWUdnTXM0R3ExT0RRQzBwX2hMb0xXbGlwUVRfNVdLajE4bW9rVDdiQ2V5VFRGTUk0bEhIRDJ5M1E1c0FLcEpKc3N1aDU4cHg1SXlEVzJuOFU5STNGaXUwZUxfM0pMLUFUM1haYnBodVdXRDJJeHFiR09HampnOU9zMUdHWmJjejQyRmp2NmE3bTAzTGRQMA?oc=5",
+      "fecha": "2026-12-09T11:02-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY3NTS09XOG9ZR0J3LWk1TGhYLU15YWhrdWZlUTVnV2d2TkFuY2liclFZZWRraC12clQ3aVdKU3U0UlByUUJCN3hzaHdqSkRYQ1lBVEpZZi1DT2JzYjE1T3ZUM3pRQ0N4cHBLWERpN2ZKYmF4WDlPTjZoVzRaMi1NSFJ4YS1TbXowaEZpY1VHOW41a0tpbjJiS21MVlg4NW5VTm0wd3NnTnJlQWZtTUIycTBzWEItMnBrMDFSTEd6dHVRNGtnRlE?oc=5",
       "grupo": "B",
       "categorias": [
+        "Monclova",
         "salud general"
       ]
     },
@@ -324,33 +708,11 @@
       ]
     },
     {
-      "id": "b96b7d79d09b",
-      "titulo": "Programas de apoyo para dejar de fumar",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-12-08T19:35-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzZ6ZEg3cDJ2d0tkamhYa0JxTGttbnNYLWotMlhTY2xuU3h5RXRQUF9QZHV6TWJYOV9Zc2hhbGF2X1VhWG5POTFiRVFOcG5EcGNrbWhSRnMyai1jV1lMY3ZuZTh3cnVsbjQtSWkzQUV4blRzMkIzWDJyckVtNVlObG53VVRQUdIBekFVX3lxTE5EU2dqUTN5dXJJOF9kMUgxLUdZTFJ3RS1nMmRuZ2pRZVJiaEE4M2ZkcmVOOE1HYk1wVFJxd3dNYllqLUdmNnFnUlo4RjAyMDVXNmUycGpLQzFEMzJ1U3NIVUNIM1d2WVNtUnBOZTd5R0hTNEF1MDFpUDJR?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
       "id": "fd1845242f8b",
       "titulo": "Sustancias químicas en los alimentos podrían elevar el riesgo cardiovascular",
       "fuente": "eltiempomx.com",
       "fecha": "2026-12-08T19:35-06:00",
       "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1VYS1NzTnVUamtheFFmZmR0d3RIQ0JIWl90VnV5S2FjSFhHRllaSmJ3QkcwNFFuU0RuRzZ6YWJVYTBTWHV1eHhBSU9aMGwxNWhxdGxac1gyS1ROdUJld2V4Tk9GMTFYa24wckdVN3NqR0RySjcxMTVoWmhqeGV6aGROeTJXNktfWFpIaGhKMVN1OUc2WkFRWlU1UkI4U3JZMTc5YU1OXzd2d1FNem4zaEdMVHh3MW8y0gGsAUFVX3lxTE1UWHVzWkdWa3A1aTBtNU1oRWZWN1RUZG01NUg4cHJiMlRJaXJYeHJQNk5sTGE2SDFaMFNiZ2NudUVXUm01UGJnWWM3QU00Qkp1LVRDVmpNRy1PdkhvNWJWTVhZR2JlcnJTRFRKblJMWUowZEhieExGR2ZYUUdJU3QxWVVtZXJzbmlwVlFUVnF3RnB1c0JndjNzTlllMm4tdGxuNmRwbl9LRlIzWlk?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "0af458a6fa5e",
-      "titulo": "Retiran cereales en EU por riesgo de atragantamiento",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-12-08T19:30-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQODFrazdic25sbDk1S1lrdk1DTnY4emM5dFU4X3BWX0Z3N2lFVjBnYlVwUDBBd2dEWEROS2JJNmswSUFIQmtvdHRJdXI3by1CTnpUcFZjZW1sc3d3bHBUVVA0T0FnTldJQVBHbTFZNmR0aDU4a0tzNHBLUkZwaTJ6MDhqcmVsSVl5SmVycGJqWHpsaWFpMnN4Y9IBjAFBVV95cUxPZE5tSk1yNkNxOURzNGVJbHhYTktEZ3B2dURoNEVsRGZSc2ZwN1VwWnRYYkZsQXF0YUNLWnhENmZ4ZkhTR2FhTm5rTXRWUDkxNkFTbmRsQWh4OUtMdHUzLVNXdUZ5WTJycGJDZjdFY3ZnbjlBaW5ZM2d6TE1OUm4tYnlncjZmTE9NaXhOcA?oc=5",
       "grupo": "B",
       "categorias": [
         "salud general"
@@ -383,9 +745,32 @@
     {
       "id": "af4954a534f5",
       "titulo": "Aprueba Cámara de Senadores dictamen para consolidar marco jurídico del IMSS-Bienestar",
-      "fuente": "Senado de la Republica",
+      "fuente": "Comunicación Social del Senado",
       "fecha": "2026-12-08T18:36-06:00",
       "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUTROcV8wcTRjZkVOcTNmX2pMZ0YtWXBEN1hCVW1PRHBlY3V6RmdOMFhkR2xfLWxIbGNsNlpfaFVkbFB4b3UyUG1tcmxoRHh3c0xrMDhqcC15M2toVlpiVFc1NjdxenBSU1FHUW1DVVR0eTJWaUt3OU5Wa3l3Z2Voc0hCX05lSDNOeU4zUHdRN1E1TDhuTUh4SkV3YjIyY0NBSDRsQm1NTzRzY0xBbElSLXFDOE5VZ2lCdzVEalZKMEdtSjdJX1FWZ3FXel9zeDl6aWRDQnBnaFZDMG9yZjFPRzFKdXhnejRuak9raTZB?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "03b5909e4cf1",
+      "titulo": "Agustín Dorantes cuestiona nueva ley del IMSS-Bienestar por falta de recursos para salud",
+      "fuente": "AlertaQro",
+      "fecha": "2026-12-08T18:33-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNam94NjhjREt3Z3RHYmRXMWlTLUd2MUQ0dUw5S2VqLXZyQnZHbzJGWUJQems3d05VTDJrYl9xSjBRMmdOckRYeVpnTkJEUGxZSkJ3UFotbi1MSWNucVhCSVUxOEdHam5XNFpGQzlQNXVqWmR6TU9FdEF3dnpHUXdIaHZOcmhwU1QtOXJacDFsbUluaWFmX2VzUm5EQlU2MlNSN0xfS3ZycTdkYzFkWmRVdDdDcEt0UElOS2t6U2FxcEYxbERmcG85YkIwTU1GYVU?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "873491c52f44",
+      "titulo": "Senado aprueba nuevas facultades para IMSS-Bienestar y envía reforma al Ejecutivo",
+      "fuente": "SonoraPresente",
+      "fecha": "2026-12-08T18:32-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOTVoR1pyekJ1RjdFNnNaX3BKY2ZiSTdBWEhfazh5N3g0QjZYdERfeWd3b29Makd6R2JrRTV1V2UtOExBY3Q4UGRrUm1LY2JwSlR5MmI3anJZSU5jYWtLd2VyZmRYc0JqMlJtcmhsdEJrZ1QtZWkwSEcyTVhSVW1XeUdpT1Jta05NZjFmcnVRTHpLOEV1NTR2LVQ1ZFdPM2NRek9KZTRXQ0Jqb2s?oc=5",
       "grupo": "A",
       "categorias": [
         "salud general"
@@ -399,18 +784,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU1dsOUZYWEJjLWxVN1hCdWdHR1hTLWlneDBmb3QxZnNZMS1uUTNMeW1KN1ExVE5uZXdkUkRnWk43Y2wyc1podDFYZGxmTDJvZXZMT0Eteks4VkloYjlxNmNId3ZqZEtlRlpxZHM3NFRQNXhYR0NvWS1HdUpJT2RqLW5vV0QzV2drWkx0akxMdGhRMG84UTNGVzU0Ui1KM0tmeWhLUWtYUjVSVlJhZFNDa2JTUTU1XzExT1RMRnNyN21rWE9sZUJVVzRGTQ?oc=5",
       "grupo": "A",
       "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "36d908fd1a86",
-      "titulo": "Restringen información sobre caso de menor hospitalizada en la Clínica 7 del IMSS - Zócalo",
-      "fuente": "Zócalo - Monclova",
-      "fecha": "2026-12-08T18:03-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aaGM0RkNSVzBZUFM4Vlk4WXQ1eXN2NUQtVzBiOUw5VXU1ZHdmaTZPck1DX01pMGdpTTFnUnFVMlp4WWJ3X01ZYjdBVWx5SHFfbjZOSGljWEk1VzZtVzVac25R?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
         "salud general"
       ]
     },
@@ -449,11 +822,11 @@
       ]
     },
     {
-      "id": "4c298e6dc0e0",
-      "titulo": "Refuerzan acciones contra el dengue en 17 colonias y sectores de Piedras Negras",
+      "id": "8565fd17fac2",
+      "titulo": "Sector salud llama a cuidar la salud emocional de las familias",
       "fuente": "eltiempomx.com",
-      "fecha": "2026-12-08T16:30-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQlBiM1RsSkdyY1pQZ205dGo4UjB5TnBmQ0lrMlc2R0RFTEZCV3ZrRHNWa1BEWE5XTHFHSGJ6bFJGbUk0SlRtMmxwa2lteVFya2t6VTFCN1l2OUNBNW81dEtDMmxrX0Vab2laNktZc3MxOWtjeDREeFpSUW9oQTZocUc0ZFhFX3RNa0FRVzFmSzRKeWI3UTRvbzQzbnBnWkd1WWtMdW0tUUlNaVNMdEF2VlJtZzZsZGZJLTJiTdIBsAFBVV95cUxNUXI1WUk4eUxRVmVSX2xyTnF6MTE2TXQ1akdWSEUzVXJEd2NhOHB5cEdOMmw1Qk9HNjZtWjNNVE1fTjFRV2M1dDB6d3c4VXl5OWxDSkJ2TS1faVp5clZUT2hielRhLWdWV01JTHVMcGh1SjQtN0Q1VE11TDhZLWd4Q1I2cDVSb2dyNUg5TWV6VWNlTU1uRzhSb1ZXZHlweEVPUFo1SGZLNzBSSF9HeWxKYg?oc=5",
+      "fecha": "2026-12-08T16:25-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLTZoalRrcldWM01GVmMtTWF6UU82Q2NtM1IzZTdIUk5uUVhZWEg4SXVUMklvMzh5UUtBci1jaGpRaG1ILXpvaGtCay1jZnFLak1peWs3QTRJdTIxOTlSVFJFZUY4UHFfZzV3VTNnak5XN0pHczhDeEJ4aEtoZlJ3a2gzNHlCWWhxNnVlTTNfT011MHlyc0xXV2V2OGRIM3BDdlhEYlZ30gGaAUFVX3lxTFBneWJsYmwtUHBwZDdOM3ZSTXhqSDBhOXA4d1FITy1aNlZGTXhUVklRa1c2YUxhc1dPX3dlOURHVkhzN3U3aEpUSGVmdkNfbFpBcnZ3THdrRldiUEg5MmFtUDF2WXZHc0U5VVhSUjVJVVc3V0R1ZVdVamIyaXBFdU9lN0V4enZOaWpjc2F5dHV2SlpRVjdGNWtYdnc?oc=5",
       "grupo": "B",
       "categorias": [
         "salud general"
@@ -497,7 +870,7 @@
       "id": "9c41e5cef60e",
       "titulo": "IMSS, ISSSTE e IMSS-Bienestar: estos son los avances de las 12 acciones de salud",
       "fuente": "Chilango",
-      "fecha": "2026-12-08T14:58-06:00",
+      "fecha": "2026-12-08T14:59-06:00",
       "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWJsdldkY3ZlSGIxRlVQTjJUMVZRNmhUMnZqTGxWNkViWGpUMXVIcV9id2xwVlRZT3BQaTF2SG1ocjFXLUFfREM5RE9LdXB3TDZ5VzE0QmxJZS1HN29XbjNTMm02X0FpQlFaMXNyd2t1TlJ5OVZpcUlzajNVMXI2Zk5pT2FzdFBXZWMyTE1xT3o?oc=5",
       "grupo": "A",
       "categorias": [
@@ -505,23 +878,23 @@
       ]
     },
     {
-      "id": "3f1b1a4a9b9a",
-      "titulo": "UNAM presenta Ixchel, inteligencia artificial para preconsultas médicas",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-12-08T14:40-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVJvTDEyX0hJR19aUXhYZHVlV0wySUhsZGNkMVA4aFA3N1VsazNCbkZwMU90cVYwdFNDeFZXUzdKYzNZWkV1Tm1yOEg4dUVxbGc3VDdBWHJIVzNDenpLN0NrX09BZzBYdFdJby1VY3RQUk1uMkNyZWdjcXBvVS01eTdmWktVYkQ4elNCZFVOcHYxODMyaF9TaHRyMFFmUmNLSlRfYkVobDJYTE1aR1BjeNIBpAFBVV95cUxOSWhua25WUHBURGkyU1dLOXBPTlNlaWMtajl5eEp3R1dnNHkzSDk5VjJRYlZJa2xMQmEtQnA2bkxGYk41LWwxRk9jcEtSZFFQT09TdkJwc1k4QmlaVUF5T2NtWk1fdE96WFA4aGtCclp3MHphOUJ2VjdPMk84MWFvNldaQWpWckdXWDNoNEJUbjBzaF9aaG95QUxSR19SM2d3SGVnQw?oc=5",
-      "grupo": "B",
+      "id": "bc2993c5a9d3",
+      "titulo": "IMSS, ISSSTE e IMSS Bienestar: estos son los avances del plan de Sheinbaum",
+      "fuente": "Periódico Enfoque",
+      "fecha": "2026-12-08T14:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmxReXJiR3hOdmtONEJNeUVLMUx2a2RsS3FzSnNfdGhXQkpuTV9hZGdNYTRzcTNCMHJMRWJqOHpCT2RCUnV4X2VLZG8yUmtRZ0dJZU5KSUVPMmEwVHhrU09LZHVTQmx3MHZRVW1OLTVBTU9aaVhSSWdlR1hwOGJFSU1oRUoyUndsNjYyZFZNQWJOckNDWWMxN2FDa3lvblcxSTNRa2RVUHRuNlV2R2V3SmZXMG1Hb0tu0gG-AUFVX3lxTFAzaDFZcjZNbGZIb1pJV2ZBMHJ3enJQTXBMZktsV1ZJZTFlejFfS0RTMU9kX2R2emV3M2l2S3FuSDhxR19pSXVkZHY1cFRHUVhfVW5LamVtdHE1NFYtaGE1Q01WLTBOTlJwTmNGRDVEMEQ5YVdzdmpDcmZlV1JFX05KbllnT2lraEFqWXFiZkpCUWpzelVkV2dWNEhOWEVOMm1kelZPcUs0a1EtQ1hRa0I0SFRtNVVyVzN1dVRaUnc?oc=5",
+      "grupo": "A",
       "categorias": [
         "salud general"
       ]
     },
     {
-      "id": "69b8922829e5",
-      "titulo": "México reanudará exportaciones de ganado el 10 de diciembre",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-12-08T14:10-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1hQQlRaNU1VSjZ2STB2dmpULXR0LTdSOTZMb0d3OXBxM2NfekVKUTRHZDByV1E1eUw1cGdVbXdpUFU1dUduR3FwS0dyQVFVWG1oc19WLUlBNExTLUZkaG5OamxTV1ZqQkU3Ym5iZ3R4N3RZMk0wZy0tUlFjamJYWkNYSEpuNTZIdlVKV2pIOU8ydmJiNjBoWmhzVzZ5ZklKLXfSAZYBQVVfeXFMUC1NbUFCWURkSVJ2UnJhN0RFMWlBWXBySE0tWmtpbkQ1QjhOak9KeTI5a1daaURrWDE0X2dVTXJzRUdpWjJmWmdLU0hMUmNwLWRsVjlnY3hQM09GSUl0cWFhX1Zua3BZZE9zYkpXVFAyZV9CZHlCdVk2NHBDUHNwTGlEVF81Q0o4cUxSMDJDTXV3eGo2SnV3?oc=5",
-      "grupo": "B",
+      "id": "2f100ef0a2c3",
+      "titulo": "Más médicos y medicinas: las seis prioridades del plan de salud",
+      "fuente": "Diario de Confianza",
+      "fecha": "2026-12-08T12:34-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFdWMXpDbGpnSXlHZEFrX3dDcGpqbDVmV2Q1dmRRRlRJOGl2NUZDWG5aVU9FeHlrRzAzcFdCSDFqWEhtWC1MQUVyU3p0VjBOajlTS0hBa2VlODNLU0p6TVhjREtDV3l0bktWeGdFSzBReUVwV21yWGd3Y1ZlMXYzS1Y3VGtUc3o1cGZOY2pWTnRQWExiNEFN?oc=5",
+      "grupo": "A",
       "categorias": [
         "salud general"
       ]
@@ -532,17 +905,6 @@
       "fuente": "UnoTV",
       "fecha": "2026-12-08T12:17-06:00",
       "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOHVuaUJrS0k3R3BkQXF4SFNubWRoRUFGYW1ibmEyaHZJYnQ4NjJhODRadjBlSDlJcG42anZzNk1mMi05emF6VE90eUh5bG9fZkRVY0VwTkJ3dFI5dlh4eEJ2bzA0MW1SMDlic0VFYnNwdmtick9WMXotQTh0Z0pYYVZZUVVHVkh1TGgyVk1zdnpidURVQlpPYW5Ebw?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "2f56f0eb727e",
-      "titulo": "Compra de medicamentos 2027-2028 enfrenta riesgos por adeudos millonarios del sector salud a farmacéuticas",
-      "fuente": "La Onda Oaxaca",
-      "fecha": "2026-12-08T12:10-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQmoyNFBNMUE1cXBUMVV0ZFZERXMtNlpTRlJjUnZEV1pEcklFdkxOeGlkTXFsR2ZsbV9NOVpGM2hZaDF4ZElqQzZUeS1IaFVZN0JDaE1qSW5GSHdYbU9IaTUwREFCWXZ1cUl0SlpsSzBPb18wRTlPNzRiR2RxSHVZTkdiQnhxcVVGbXFCTzJNZFBCa1FBYk1GOGdzd1VveWN6dzhEeU9nc3phTGRKVWlnZGU1X1g3dmloMl9tOUctWU1DMzV5Tk5LU3RRc3NHYUpKeUtKbXlFVWtaZG5aZ3o3Sg?oc=5",
       "grupo": "A",
       "categorias": [
         "salud general"
@@ -572,17 +934,6 @@
       ]
     },
     {
-      "id": "fa8368e97d4c",
-      "titulo": "“No hay ninguna enfermedad que se salve”: Sheinbaum destaca diferencias entre el IMSS-Bienestar y el Seguro Popular",
-      "fuente": "puntodereferencia.mx",
-      "fecha": "2026-12-08T11:09-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTEpDQ2o1dFJGX2VlalBQVGFqT1ZwWGEwM3RxNHlpSml2WVhIWjYyaDBJM255d3NYV1ZyN1VEeFlVVXZoaWlteXFTb1ljM1pLa0Y1SlNEaVBYOXA3UnZHS0RreDFDZkh4WjMtMFlMMWZZWTNja21nVEZHbm1LZ3VJMXgySVRHYnI2SmFXcloyTXFhVEpaelRJd2lZVTFGZVd5SjFEWTlSdU81MGF0T1JtSUVwWE9jNWF6Um9oMkZpT3NELWdVeXloc1Q4ZlNOUzQ1b1FoSnJGM3Y0NWttODR3VFF2RGM?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
       "id": "06b7333d3507",
       "titulo": "Dapagliflozina, otro faltante en el IMSS; pacientes deben buscar por fuera un medicamento costoso",
       "fuente": "Misión Política",
@@ -606,17 +957,6 @@
       ]
     },
     {
-      "id": "6d7a84da823b",
-      "titulo": "IMSS-Bienestar registro: ¿Cómo acceder a servicios de salud sin tener seguridad social?",
-      "fuente": "Reporte Indigo",
-      "fecha": "2026-12-08T10:20-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYjFJU2pPNlNmZksyUmduYW9JZmVrRXpoSldwSkRUazMxdU95WmdqTVhhUE4zN0I5TkJiN1VaWk5RajVYOFRqckxVeFFXaER0bHB5Y2pLaGlSTlVPUVBTS1BZRWNnSElNVUZZOG9QbDhpaldLQ1NoY1FxcWVSY056RUVwSnR3YWpBYmhrRGNZWl9NVmhsMjFWeHBZVXUxbWNxejAyRUhGbmVmU2lNWGttV1E4Q3d4VTZhVXVQTEFQNEExdw?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
       "id": "a03cafb00b80",
       "titulo": "Aumenta desabasto en surtimiento de medicinas de IMSS",
       "fuente": "El Norte",
@@ -629,36 +969,24 @@
       ]
     },
     {
-      "id": "87b0cb5ff51e",
-      "titulo": "Volcadura deja cinco paisanos lesionados en la carretera 57 tramo Sabinas-Monclova",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-12-08T09:34-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMWx6bkk4VUo3R19jVXZ3V0VHN1k2RldXX290Uy1LVlo5a2dzZk9rMFRpUW43dURjNGxDdVlkak1rMHZVQktvU2hvT3V5X3RMTVNXckRzZGRWNDJqNk5oQWxLcUhTamNmQy1PdTctb0JQY0paWVBrYzRzbWZJOW52bFBjSkRGc3paVTdsZ2xwWUFETkJ5ZEhoaEpuc2F1S09abF94ek5kcnhDVnh5X2dNMk5FaktmUjNEZ1VYYU1NcVTSAbQBQVVfeXFMTm9nVHppRnBLRDRUalF2MnZnOHZsNGxnRUduOWlqeXhRNmdxVV9wUXV4UDhlY01TMk9ha0dkcDJlaThtZFBueVh3RGlCeUN0Qmoxa3RGLXdDdUZzOVFFbW1ZZHlIWVYyMDVYcTROSHNjcVJoQTdvV1ZKOVZ2SnU4NGFKWHZiXzdqaEVZQ243ekpGdkdnVHRVTGZDRml0dW9jS1VZTDZTRjdQQ2hXcHp5RUF0dXN5?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "a79a189f301b",
-      "titulo": "Impagos en el sector salud vuelven a amenazar abasto de medicinas, escribe Mario Maldonado",
-      "fuente": "El Universal",
-      "fecha": "2026-12-08T04:37-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkNwaFExZThyNUtnaE1lTFg5VjQ2OS1MSEFBQ3lnU01OZEtyeGFJSFpUNjN3T1dtelNjb1Bxc29JdlZjaW13aDdkeWxtb19oZFE4LVVBUzA2WjNNRVFlNWVVV2RHdGp3anBfYWFYNWd1Y0xrbFhqOFQ3ZXU2MXRDZERZYkI1MkJqQXgzMVM1eDNwUW9OQzJzMzVqQUpOYTRIbUJ2ejFSZWFkaUZ1ZnVsM2tQcV8teGEzd1lGRTV3?oc=5",
+      "id": "d45e1e292e6b",
+      "titulo": "Alerta COFEPRIS por Aspirina y Aspirina Protect falsificadas; advierten riesgos para la salud",
+      "fuente": "Periódico Debate Político",
+      "fecha": "2026-12-07T22:30-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbUk4UEFiRjFYOWdZSjZudXZ6d2VIaWJaVXlQR2lyd20zNEpCUTlYdEk5OTRIM3ZWYkdUN3d3cmxCel92SkZtZkpCZkxnWHJPR2lkYnNhSVhna0tHdU51TEk5WTBuc3JFWVhpVVdOZWxVdm84UlBaS2dMVWNsUl85ODRoMUs0c0N1MWQ3ZkZUVjNuODdHNWNMY2J3U0lFR2I1YVhBVS1RX2xkY2t1UHIyem9rX1dhNC1fYUp2RG5yMS1TX1ZPaDhoVGJlRVZBdVpvWkE?oc=5",
       "grupo": "A",
       "categorias": [
-        "desabasto",
+        "alerta sanitaria",
         "salud general"
       ]
     },
     {
-      "id": "8330a22b7b2b",
-      "titulo": "Mantienen vigilancia por posibles casos de dengue en Piedras Negras",
-      "fuente": "El Siglo de Torreón",
-      "fecha": "2026-12-07T18:57-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUZYMkFPMzlzWnFRWDNaRVU1UTBObzJ1cE5TcjlidnJUeXR4bU5ROEtjMWNZRWRpZTlBbkgtREMxOTUyWUpCWTVpbDd3RWg4UXlmY2ZIZE9FUW40Ri1lcXNHRVBEeHFyMDJIVlljd3VOVFZ5ZmVpV1UtUWF2a29FS0VqYnRLYU43UjhNZVAzYVJ2MW5EWUN4MkxpNG1oaGFfMFR3TmtURVZXUVBvMTNORlViVVd4Q3lQektNeHV3?oc=5",
-      "grupo": "B",
+      "id": "2d4dd77a9af0",
+      "titulo": "Aprueban en comisiones ley del IMSS-Bienestar; pasa al pleno del Senado",
+      "fuente": "Tribuna de México",
+      "fecha": "2026-12-07T21:03-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GdFc2TGJKaXpaOFRMM0hYc1VfLXc3ZF9Zajc2ZW5Ta3pLbmZZOFRfNHFPZWNIYWhIMXRLQkhRLWJMeFlxZUxWWUtQbGtuR0kydEFNLVdJaS1rdUVrZHNqYXFvTlBPZDQ?oc=5",
+      "grupo": "A",
       "categorias": [
         "salud general"
       ]
@@ -732,6 +1060,15 @@
       ]
     },
     {
+      "id": "96a1aa448186",
+      "titulo": "Enfermarse sale muy caro; mexicanos pagan doble por medicamentos que el sistema no entrega",
+      "fuente": "TV Azteca",
+      "fecha": "2026-12-07T16:35-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZktHSFV4ZmFUemdmdE5ZVmpSMWRlMm5hc2xfQnR6T0tvMFNhTlJ6NHczWHY0S3NXMEZCdTlKWkluUWRfaXVoMGRDYUlZeDQta1p1QkhrZ29nRmNzVld1LUp5RmpIdDUyWjZuU0RLS24yRy03ZXVGOGZSZktGVVZvUXJvN0RZVzdSTmFrYVpLd3FwZV8wUGh2aXpXZlVKbGtLVTNMX1h2UXRubnNsbnE2RG5kbnpoanRRTjlkQzc1ZTQyT3hRWDNFUllR?oc=5",
+      "grupo": "A",
+      "categorias": []
+    },
+    {
       "id": "98bda674ae24",
       "titulo": "Nueva ley del IMSS-Bienestar avanza en el Senado tras votación de 26 a favor y seis en contra",
       "fuente": "Infobae",
@@ -743,11 +1080,11 @@
       ]
     },
     {
-      "id": "aa55c5ac361d",
-      "titulo": "Investigan dos casos probables de dengue en colonias de Piedras Negras",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-12-07T14:50-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRk1oLUl6aWtreGRxLWltTFhQV1hLcEljckl5VWdCQnpEbV9kUFllUDYxSEdjcnpNc3JjalUxMHV0aGZGdWVlTEcwTzZ1S04tSTQ4RUNRWUhfQ0pIakpHZGhQblNrbUdpWEVRcjNDeDBVaTcwdG1pakN3SVRQQ0V1eEpBRjlCZ1BfMndNdklGamw4dDVOb3BERWpIZ0JFSi00cHphTU9aMDk2d2xySkFFN9IBpAFBVV95cUxPSEo4MXlkWm92OENzWmo5Tko5YVVaZ3dkZFAyMEl3OWlzblpJQXlnbnVLUWt0Y3gzWGpfRXJCNUVzdjFrOGhoSGVGNURPUlZhNVFOeGRfdDlyRzU0WXlqeFNmQkhnX1pXSXJGTUlqMThCMWw4ZGJsaVhWNjhJTnlGUmdUaDdOOXpBZHFoZkdBX0xQZ0VIZHBZSjZlRHZoZ3duQTRHXw?oc=5",
+      "id": "b9d3728bd005",
+      "titulo": "Menor de 15 años derrapa en motocicleta y termina en el hospital",
+      "fuente": "Periódico La Voz",
+      "fecha": "2026-12-07T14:51-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFJPaUFXbVRsR1V5emVpY3V5VTlUdG1Xb1JGRUI5TnpCNUlQNEYxWE1HelAwcFJyY1pWYTFIRWRWS0hqVUZ1eDJLMG5GNDZKb2JwNEdZMXFZcXBaY2xFZVEwSGZPdHNJcTI3NU5WekhwWU14eG9Qc0k5WW9JY0JWNmFyWWVqdkpwM0dmVU9IaG10LUxxeXc1blBTRDkyTk1wbndyakxhUXFKRGJFVXZGQndWQdIBuAFBVV95cUxORkUzXzdQN3dlWjZVVzZiQXdLdlh6bjE2dWxjTVJFUVMtWGFfY3lVQXp2ZkdsWmNnQU5jWDlWNVpwZllDbHNONHhkSWxVZkp5TUNnMDlqMGIwZHRaVnZETHhOYnZPQW5PbW9nSmx2Y2NwZHJFam84R1VHYzR1bXlORkdHeWdhYzJvUzNFWVo2Ml9oSDF2eUxqX1VrT3E1Tnl4VU1iLUI5c3NnM3ZQM3RQZ3pDalpMNE0z?oc=5",
       "grupo": "B",
       "categorias": [
         "salud general"
@@ -762,29 +1099,6 @@
       "grupo": "B",
       "categorias": [
         "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "efd1a9f86f28",
-      "titulo": "Ingresan de urgencia a niña de 10 años; detectan presunto abuso sexual - Zócalo",
-      "fuente": "Zócalo - Monclova",
-      "fecha": "2026-12-07T08:59-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SMnhOVmVLanZmLWFnM1dIclBMc2s5aWRFQjh6ejg4VkhqdC1KUjk1RDZPdnQ2cXBFWE9TVEpkNDRadzAyVEJ0ZGJGOFVicEdXWTRNSmtNQURpUG5DNUp6NA?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "cafa871aa510",
-      "titulo": "Chocan ciclista y motociclista termina con pierna fracturada",
-      "fuente": "Periódico La Voz",
-      "fecha": "2026-12-06T21:21-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOandlNEkxcVVscDBXOV85WG01MXFZVENZMzNxc1o0VGl4MkFRdWpiOFBxd1VvRDdtZ25yZmcwV1diZ0ZjUzRsWm1FS1NVV3BZLWZTeWdSMnhpRGVlbEdMSFhKSWlmRnBHZnJxMmJHV3VMSzRDQXNmamc0MlBCZnRqbWJoVHFDR3o4MXpZWS0xWUl2cXZGSGswRmpsekpmeU1aSzZ0QmFiVTRyX3NLa0HSAa4BQVVfeXFMTmp3ZTRJMXFVbHAwVzlfOVhtNTFxWVRDWTMzcXNaNFRpeDJBUXVqYjhQcXdVb0Q3bWducmZnMFdXYmdGY1M0bFptRUtTVVdwWS1mU3lnUjJ4aURlZWxHTEhYSklpZkZwR2ZycTJiR1d1TEs0Q0FzZmpnNDJQQmZ0am1iaFRxQ0d6ODF6WVktMVlJdnF2RkhrMEZqbHpKZnlNWks2dEJhYlU0cl9zS2tB?oc=5",
-      "grupo": "B",
-      "categorias": [
         "salud general"
       ]
     },
@@ -833,6 +1147,17 @@
       ]
     },
     {
+      "id": "f617f8917022",
+      "titulo": "Alerta Cofepris sobre falsificación de Aspirina protect y Aspirina",
+      "fuente": "CódigoQro",
+      "fecha": "2026-12-06T17:25-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQnR1bGJrMUkzTjg4VHdvNDhTaE1SMko0ODFRQ3ZQQWZaYnVMZUZNY3VzUU9xUmt5b0prRWM2ZFFTaVFrMXBjWWZEcG0wdlQtNExFSHAyUE9qU3RpdE9JSlhlbTIxYVQyanBudGZYWlFhaVV3WVlXWGFiYkdDSkxqcktrYTlNRGVIMklFcXhKa0NzV2RKTVAwUW41UnJVMzdKanE5bV9mYUFYWGtSWEHSAbMBQVVfeXFMTldDci1sTlFJdGlJYkpXZnMzWDd1cGpueDBSdHZIcjBQajFiRExxU3N2TGFrV25oY1JoS3Z0eGdJUzJtYkRaSy1sd0p4d1hyRG4tclo3Ym5PUGU1U3A5YXpXa0RNc0c5dDdEcUFEVEYtWndYQU5nOEtEY0daSkV6aUFIQkVBbDhYaGV4bEVaM3hlaExfQ0J1RVBLRDQyMlJLZUhDR0tEcGFFaW9RWVZxWlkyLW8?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
       "id": "3245c85edcef",
       "titulo": "Fundación Oyervides y Hospital Sainte Marie respaldan el deporte infantil y juvenil",
       "fuente": "El Siglo de Torreón",
@@ -866,17 +1191,6 @@
       ]
     },
     {
-      "id": "d1fd4ec18927",
-      "titulo": "Variante Perijove de covid-19: expansión, síntomas y protección de las vacunas",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-12-05T20:05-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON1Q4N2QwQ0x1MC1QeUVkWlVVcXNiYkJoMEJqOE5lRm56UjYxUXVvMGpCZHRNWTlPX01yUDFOUVpDNnNWQVdIWlNSRnVPcHYtV0VfNWdCTzZUVEVEaC1zRjFieFNJZGMwUVlIU3dleGtBS3FybUVtZnE0NnRDdkJVTUZHc0Y1dmRudzY5cnNfa3hER0VCZ2NUOUlrOVFWT2E0QmZUUUNIRXNFdElVR3VwODM1bXVRekls0gGsAUFVX3lxTFB3eW1CckpraHdSdlRNUlo4Z0Z3VGZLcjV0UDNDMkhoR0wtbllxVmxQTGJFNlVwZFBZU1VKNnhxclI1aHVqYzlQT0dsS2Q2MDhFTVNPQzBJLUZ0YldybVdqY1Fodldnb3BadVNxNFdQTHBLTjJSNVotMmdJVkVMaGxLRV85bms0bEJNU18wV240QkR0NjlZOVN6ZXppamczS2xnWklTb25ERnFveXo?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
       "id": "076351cc43c4",
       "titulo": "Mamografías también pueden revelar señales de riesgo cardiovascular",
       "fuente": "eltiempomx.com",
@@ -885,6 +1199,17 @@
       "grupo": "B",
       "categorias": [
         "salud general"
+      ]
+    },
+    {
+      "id": "c5f6961dca68",
+      "titulo": "Cofepris emite alerta sanitaria para dos productos Aspirina",
+      "fuente": "Diario Evolución",
+      "fecha": "2026-12-05T17:47-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZU04eERraFc0SnVHZDEyM3FrNXNDRHJwOVNHUEJqdU1Pc18wZkRwZzhhRkVLNlBqQktCQVdJOVdXOEVfbTFsT3RhSDZrbzhnU2xxMTJzZ0FWVlFWWlcweVlaRWMxeko2Q2FjRzhfTjRzNEN2WWw1c0NWUHFiVnh0S3FNQ2ducTRHTjBxMGZaODFWb3MwVGEteU4xYw?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
       ]
     },
     {
@@ -899,6 +1224,17 @@
       ]
     },
     {
+      "id": "a2c99f430ba5",
+      "titulo": "Alerta Cofepris venta en redes sociales de medicamentos para diabetes y pérdida de peso falsos",
+      "fuente": "Voz en Red",
+      "fecha": "2026-12-05T10:31-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53SHNyX28zWXBadWV4WC1pa21tR0lJWlA3cDZKNDBoLUpnUTN2d2F4NFBKQUE4dU9vTENPNTdkeWt5b0RVSVFHZk9tNVZIUC1OMEE2VnV4QVV4M3l3?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
       "id": "6883fe27016f",
       "titulo": "Bañado en sangre tras riña con pareja de su ex",
       "fuente": "Periódico Zócalo",
@@ -907,6 +1243,17 @@
       "grupo": "B",
       "categorias": [
         "salud general"
+      ]
+    },
+    {
+      "id": "88e48b796f48",
+      "titulo": "Cofepris alerta por venta de Mounjaro y Zepbound presuntamente falsificados en México",
+      "fuente": "Baja News",
+      "fecha": "2026-12-04T22:14-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNHJTcERxbllHNElaalJkb0F6UXBIX3RDQnkxM3B0NVRkSWlKQ0pRbWJnTGhNYTA0N3E1aWljaW9xOEZJT1JuZ20yazFLYl9MMnc1OWRkeDF2NHA3WTRQQUFYai1hNlZ5TjNLT1hxbW5MUnE2ekhMSkRnS0xJdVJHbXk0SUxHWHhSYXNQSTdUdjZ0VjFJMlJVUDRPWGplTjE3TW5uSjBKeEEwcG8yd0dOMmxkVFphOWh5cVdwUg?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
       ]
     },
     {
@@ -919,6 +1266,51 @@
       "categorias": [
         "Monclova",
         "salud general"
+      ]
+    },
+    {
+      "id": "8ec811907b3c",
+      "titulo": "Emiten alerta por falsificación de Aspirina Protect®️ y Aspirina®️",
+      "fuente": "Secretaría de Salud de Michoacán",
+      "fecha": "2026-12-04T20:20-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTnN6Y04zd28tRnhYeVhfOWdwclpTcEhyR2ZzM1E0WEdJV1BEYU93X0l6U1pJQTA5T3ZUUXYtYnU0UkEwNmRVUlFrRks1dGZPc3dDdGc5cE9SNmRuT3ZkWGhxd0RkSEk0RVF0aWM1N2tMUnBKMmxHalBONXFfNlJJazJncnYwWW1yT3doT0pZVF9XYU1fMHkySW4taGhxUzZDcEQxYzR6NzJiQ2dPZUViZEVn?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "5cdc8ef1aebe",
+      "titulo": "Cofepris alerta por venta de medicamentos ilegales para tratar la diabetes y la obesidad",
+      "fuente": "Diario de Yucatán",
+      "fecha": "2026-12-04T18:08-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa1Exd2hlVGdYZDVfQTF4eUhxRHh2UkpMSWhaQnctamNLdVJXWldSejNjSFF0LVdmNjc5OFhlN3ZyVXNUZHBIQ1NKV1laS2FPdWdDQThoWG9PZGMtQWhDTThWeXlGNzl5bkdkOWdubmtuMURpVV9lVFdsTW9IZ21ZalNVeWJBcVhMWmdjMjhGcDVHaXFqNHIzTFAtVmVKVEFvNGZRR0tYZUFTRW5nLWcxdWlKaEQ5ZGZ3MzdyeXZZNXdKUFBfRjVXS0M2M1Y0MXFlRE94Qw?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "b64579337b17",
+      "titulo": "México alerta por venta ilegal de medicamentos falsos de tirzepatida, para diabetes y control de peso",
+      "fuente": "El Financiero",
+      "fecha": "2026-12-04T15:11-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOVYzbXFObks4WXlHRWJvQkx6Skc3Zkx1Q0R5VXNsWFl2MkdpQWlKZUgxa3M5TTlWbmdvODZIZFBneG1vbGNIb0ZOZ0J1OFR4V19ZWm0tY1VHQVcyRk45R2tuSG9tckk5ZDZzMTR6d1F0MUlLTXFOdHB4VnF4czJUOGpKWFptZ3gtTUk3ZDVvcWw5b08tQjNlMjJyQkEtWVFpb2VXcDlKWjhNODVid3hrenlvX00yOWF1dDNJUXJIQUk3SnMyekFURTF2V1o3THRkeHJKNjJwZ2ZmNzQ4ZW1QZUNCOUxEcTRN?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "8258172ec103",
+      "titulo": "Cofepris alerta por tirzepatida falsa en México; estos son los productos que no debes comprar",
+      "fuente": "El Sol de México",
+      "fecha": "2026-12-04T13:37-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcVBqRnd3OXNMalhOWW5NaXRVUHNwZkdEQjN2NGsxOG9tcmpPLWlIWkREQTdBQlowYzRxMndjRHpneEpKOGJwREc0WGlYcWUwM19lRm00SnhWNDNlYkZfSUY0UGd2MXBqajRCSkxxRUU4dzlKeEFJMHU1aGVHTkNkbjE5TDA5V3VuN0hLYUNseDJ1R05FMzZ0VWlwcEVsNFRMTGNSSnJWNkhLRkcyNVlFUmtFXzZSaWpOaTZxWWdnLURUWXYwRlg3c3l1eGU4d0VKdjJ0T0JGdkExRnJQRERV?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
       ]
     },
     {
@@ -957,6 +1349,17 @@
       ]
     },
     {
+      "id": "59c899aba7b6",
+      "titulo": "Cofepris alerta por falsificación de Aspirina y Aspirina Protect",
+      "fuente": "El Universal",
+      "fecha": "2026-12-03T20:50-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMGVKTWtEbnBaazhGVTNlUmNrNUJWYVM0UEN3TEhicGgzOTFPWTlKaDBQWVlzT3RhVGsxM2duMUV3U1FjUE94emJ3TWVVT0Y3Sm9MOTRYNDFQWEtaSHE1UHFNRE1HMXJzbzM1eVhXZ24wQVY5VTRUZk90MHJhbkU1cVhvRFdVcUZtWHNiamVQX19lQVktRHRQaldKMzJFMml0RU8yVFVWNi1FMVBNeXE5ckRDS3ktcmFfSjhrc2dpdFA0blp3SEhYN9IB3AFBVV95cUxQREVtZkJSTnNHUUpDazBHVDZWU19hdldRaHAtbHduZ2NlM1pXWV91ZXd5bmV4TDNCQTRIbkN5RE44RVRkQjBfa2QyMDNheEt1NE9mRXZZd1cyblJBeHdfSTE5VmNKQ1B4QzM2U2tadE5SOFFTU2FLekhIcldvYmE1YVpnTXdqaTF0MEQyY1dUTUZCVU5xWGNXamhIQVZHVTM2aWFtVi1ONWR4VlBHSkllZEN4d0tvUzM1UHJtM2g3LUM4QlFKcF9OZkpHcUlQNS10QnNQMUtpNUV3X1dv?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
       "id": "7d5391946b9b",
       "titulo": "Derechohabiente denuncia condiciones insalubres en Monclova",
       "fuente": "Periódico La Voz",
@@ -981,9 +1384,31 @@
       ]
     },
     {
+      "id": "150e047d46e8",
+      "titulo": "Emite Cofepris alerta sanitaria por Aspirina falsificada",
+      "fuente": "Imagen Poblana",
+      "fecha": "2026-12-03T11:45-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNFYxbkwtckgwMERrY0VnQ1A1LWw1NVVaUnk3eWgtVW9LQXhUVE9zdDhVcG4xMThLOXFPWElsbkdtVU51Zl9odDVzX3hTYzlaSG9fWW1PN3lJQk1BTkpGNTFpQjhvS2ZZcnZjR3VmcWNySjlwZ1dOYzZmNUVpWWZvSkZaTjNzMWZQaUhMY1pJQS05OXVVZDkwVkw0UW5LS0U?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "f3c53b558399",
+      "titulo": "Cofepris alerta por aspirina falsificada: ¿Cómo identificarla?",
+      "fuente": "Récord",
+      "fecha": "2026-12-03T10:42-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREswVE9MVUNTSWNONVlZU3VqejU0U1djck1uVXlBSW5DNUlnZ19IRVA5NDhYNGxFMExrVlZUR1VNQW9VQXFXcHp1U0F3TmJodkVhZExOWGp3bTV3bzROcTBqTXd0Wm90WmZTSlRFMkhlZzI2Y0VGa2MzRlAzSHg2d1lHQkExZS1GUFBNMXRrcktyT3JadXFweHhrQmdidkIwNm1KZDNsZmJ6bV9fVTVMT0FKYUM?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
       "id": "dc4016afce73",
       "titulo": "Hay desabasto de medicamentos y fallas en servicios de hemodiálisis en Puebla, reconoce IMSS Bienestar",
-      "fuente": "Milenio",
+      "fuente": "MILENIO",
       "fecha": "2026-12-03T10:33-06:00",
       "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGJaYTlDelBBTlJycE5fTkQzV1dRZmQzMnJOaFdrTjEwVWE0bFloU1RsMTk2bW5zRFp3T2I1cmw2T1VhYlAyX0VmaDBHcFppVDk3dzBiZlpkVzlSMEJ5Sm1xQUhiRkdCTWtGUlVsdFlFSVFXRjZ5WkQxbHIyTDVZWnZGRnhha3ZZc19uVWZraGY5YlVheVZGNdIBmAFBVV95cUxNSFFxUVczU0QxTUxlVWEyd04yLU5RTldiYVlvQ3hyZWZsYndBbF9IeFZfYlNxU2FfY0FuQTZQYkh4b01ERDdwVEJ0ZFl1THc4cWIwRU9Iam5rZ01RTVNHdm1rNHlpSExNb3NhOExYaWctb0NjbTcwYy1Ydm1xaGtFMkM4ajlEVWZ5TG1NcXFpTUNDVTBRcU9DcA?oc=5",
       "grupo": "A",
@@ -993,38 +1418,25 @@
       ]
     },
     {
-      "id": "28e2f450a89a",
-      "titulo": "Reportan desabasto del 50% en medicamentos e insumos del sector salud en Durango",
-      "fuente": "El Sol de México",
-      "fecha": "2026-12-03T01:08-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMzJSUWJZdzEybm1UeWdDcnNmZFRiMlZsRDFELWFrUlFIbVhkeDVyMUxOVjJRT2ZlQXhfTVBxRkhzOGpWLWI3aGJSQjVzaWFGMENUcE5SZU1fV2tSSm11VWxnUDRmVXRCUGE5Xy14TjVKV2ZVX3JwRXZ0R2x6eFVnaF9tMk9kSVdmdVVxcWdSeGN0X3RkS292aFduYkRXdDNkWlhzRVF0QlNQR0dHVkhqM1BPekthaWNTcVhQOWNORWdrVkZ0dVln?oc=5",
+      "id": "509beed19853",
+      "titulo": "¡Alerta sanitaria! Cofepris advierte por Aspirina Protect 100 mg, Aspirina 500 mg y otros medicamentos falsificados",
+      "fuente": "UnoTV",
+      "fecha": "2026-12-03T07:30-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZW02UjUxRUZ1U2xsTlI2WFg5Skk0blRxLUk4S21nb21SVDg5NnZoS3RsbEhpVDJ0dGNQdGU2bm5SVXAzamdrR2k3cWlYOTlvTFJNMXJvQ0NucG5XMWN0WkhEbFVRNWc5R2lCcUhNcVRfeEY3NXlOaHZzeWxLMTVqczJ3MGJRMGxnbEtlTlc0aTJoX3dkRS1KUlhZMUpGVWEwejh6UlVjUFVLT0NSQlo5MjlYSUw1RVZ4ZlRDZXdRZmhmeFEzVWJMcm5GcHFCQ1hjclFXa1pvZ0c?oc=5",
       "grupo": "A",
       "categorias": [
-        "desabasto",
-        "salud general"
+        "alerta sanitaria"
       ]
     },
     {
-      "id": "39d562f1277a",
-      "titulo": "Piden hospitales de Monclova evaluar costos en reforma",
-      "fuente": "El Horizonte",
-      "fecha": "2026-12-02T22:49-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVYyMWx6cTV6eDZZNDlEcU1qcmpDQWlQdHcxM3REQVpLcllkSVI5WHZtMHNfd2x5UmNySnl2VVFqNHFOYTZpcjQ5MTE5Z2lOMUVkeXMzV3FyWi1FbmJnRlB3S1JpS3Zac3otemRudEYwQjhpZ1pEcmR0YlZ1c3NKbnJNVFlRQUpZb2lkUDNTTTNLdFRCM25nR283eHFTZFB4eENr?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "bf073e5be73a",
-      "titulo": "Diputados aprueban Ley IMSS–Bienestar que garantiza gratuidad",
-      "fuente": "Proceso",
-      "fecha": "2026-12-02T20:16-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUQ4eUN0Vl9IemZYRUptamdrUWduQXdOaHlyU3BqeHJQSC15YXlEVXdXcnlvb2ZYcWo2NHdTOGpjVXRVVG5CU05QMTBaNVFKS2dlOHB1TlBEdXdzeWxNdkVzTC00QmF6YVo5R0pqRzVTUUZpaVNIaHByZDBNMzRYMG0yTzVSMnQtODZJeHNYeVhUS2tFRFNiT3UyUDB2ZldRVDBibDVtY1dURTY1TzRvTWxYeUpIci1tV0E?oc=5",
+      "id": "8a3c2c41a055",
+      "titulo": "COFEPRIS emite alerta sanitaria por falsificación de Aspirina: pide evitar dos presentaciones del medicamento",
+      "fuente": "Infobae",
+      "fecha": "2026-12-03T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNVlzSmtFcHBfS0lLNXJLTWkzZ2tLZk1fNmtRSDFPRGl6all3N1F2QjN2bnltbDNhdXhud3JIeFlBMzhyaC1HZnVJS1pfaUFDZzlKRU1BY3dfSXZpR3MxUzdncVlvVS1nWnZqcC1WMWpBTHdwbktlMXpNZThzcl92T0VPbERHMWZURF9lU3VRMkNCQmNqa1BTSS02OGcyeEd2UVpOck45LTdHZmQ2OFJmQl9vb0t4YVlpbmJDNFpOTngtZVZSYWZYZmxyd1RPM0JoX1RLaW91YzhuUnhmU3V4WTFXUEIwZ9IBgAJBVV95cUxOX1hJMjRxS0cyWEdjWUg2M3h4V3ZQZHFOR1JkaEpRRFpoVF80bXAwUktxN3NCSGVPdnkxeTRpbExkalBXM0NmZ3NudGFLak1Xd01CVjhfYjlDRWE1cFBfY2hUX3AzTVNKdHpFMmVlWVJFWVl3YXJUbU5iblZ3YTRvMG9sdXJ0ckZfelMyMzJ6bF9lWmpjRzlMMVNZTFpvNVJpd3BycE02cGpXbWhERnFuV2VGR1pNUlZydlJQTmp0d1Y4Wm04emkwRHgxaFllRlRUX25EVGR2MWk0WXFEN2JsSHNYRGktNEQyZ2FPUU9JRGM3X1l4RlpqUC02MTdobVhm?oc=5",
       "grupo": "A",
       "categorias": [
-        "salud general"
+        "alerta sanitaria"
       ]
     },
     {
@@ -1084,11 +1496,34 @@
       ]
     },
     {
-      "id": "5a3a6190be3e",
-      "titulo": "IMSS-Bienestar: Sheinbaum envía ley para blindar atención médica y medicamentos",
-      "fuente": "Grupo Animal",
-      "fecha": "2026-12-01T21:19-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY1paYVl1eWlYLWEtMlRhTHJVTmduOTRqVzNMLWxZWTgxbkpLbXY0UFprd1JHek5tXzVZLUwwVFdGWnZPV1pJN1RtYjU4TUF2QnpWQXR5ZWQwdGpwTkpidTJVMHA3WmFzQWQ0Z1UzUXpRYktmSjlIMHhHWUM2UnMzZFZlUTZ3RDRkNnNYWHRTTQ?oc=5",
+      "id": "2f25ab8cdb3a",
+      "titulo": "Desvían medicamentos contra el VIH del sector salud para su venta ilícita en internet",
+      "fuente": "MILENIO",
+      "fecha": "2026-12-02T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLXBROGNMemVrWHRVQWNSTExlZXY1Q2lEU0kxZDNYdHdnaUJIdDJIVkxabm1VTnpCZ3B5ZkJEV196MXN2d0hweVR4b01EeXFsRXlZdk5rV1BkYmtrc0RNSGJGVnVyeFE0eW5teTBqYmstSE9STDdoTGMwdnRoQjZHM212UUozOVM2V01CSUpsZ9IBjwFBVV95cUxPQXhfUy0xVjdvcDBSbmxGWTdaVWVJdkNFc2RIelhUcVJWbndXWHBhVHlfVWs1RWpmdV9UdVBYUFJPanY3TUotOGVsUWwteXdjV2FFbi1tMUQ0SXNYM2FHNk9aZFNuTFNiR1RINGtwazN1Vzc5MVlRMVBRR1JxS3dmc0liV3ppLTdpZ0hXNmdTQQ?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "28e2f450a89a",
+      "titulo": "Reportan desabasto del 50% en medicamentos e insumos del sector salud en Durango",
+      "fuente": "El Sol de México",
+      "fecha": "2026-12-02T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMzJSUWJZdzEybm1UeWdDcnNmZFRiMlZsRDFELWFrUlFIbVhkeDVyMUxOVjJRT2ZlQXhfTVBxRkhzOGpWLWI3aGJSQjVzaWFGMENUcE5SZU1fV2tSSm11VWxnUDRmVXRCUGE5Xy14TjVKV2ZVX3JwRXZ0R2x6eFVnaF9tMk9kSVdmdVVxcWdSeGN0X3RkS292aFduYkRXdDNkWlhzRVF0QlNQR0dHVkhqM1BPekthaWNTcVhQOWNORWdrVkZ0dVln?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "desabasto",
+        "salud general"
+      ]
+    },
+    {
+      "id": "bf073e5be73a",
+      "titulo": "Diputados aprueban Ley IMSS–Bienestar que garantiza gratuidad",
+      "fuente": "Proceso",
+      "fecha": "2026-12-02T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUQ4eUN0Vl9IemZYRUptamdrUWduQXdOaHlyU3BqeHJQSC15YXlEVXdXcnlvb2ZYcWo2NHdTOGpjVXRVVG5CU05QMTBaNVFKS2dlOHB1TlBEdXdzeWxNdkVzTC00QmF6YVo5R0pqRzVTUUZpaVNIaHByZDBNMzRYMG0yTzVSMnQtODZJeHNYeVhUS2tFRFNiT3UyUDB2ZldRVDBibDVtY1dURTY1TzRvTWxYeUpIci1tV0E?oc=5",
       "grupo": "A",
       "categorias": [
         "salud general"
@@ -1118,14 +1553,106 @@
       ]
     },
     {
+      "id": "de99a40dbe55",
+      "titulo": "Laura Artemisa deja Bienestar y asume IMSS-Bienestar en Puebla; enfrenta desabasto y crisis de hemodiálisis",
+      "fuente": "Reto Diario",
+      "fecha": "2026-12-01T13:31-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPemhQcFQ0OGNaaU1LSFdXTnNjN0hudnBHamVtMFBDSTdZMDdBOUZleDJJRl9CVTI4SW11R2ZtbVRUcktqdjRHbl80T29kWEZtak4yd240RjdwelFEV3JJX3Zwa3M2WGVTdF9OZVdpS29XdTJJc3NmcUJJbUEtS0JPeWJkNXRmUko3YlI2cDdrd0VxMG5teFNObUNtQ1FIN3hZNkFwQTNzNWg1SDVOQ3ZVOTNxZmM4R2g2b0NoQkllc29LMENESklLSGFVOTNMV0JwX1lKaE9EUzkwV252Ukt1UnZQN1U?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "desabasto",
+        "salud general"
+      ]
+    },
+    {
       "id": "697395920413",
       "titulo": "VIDEO | Pacientes del IMSS se manifiestan por desabasto de medicamentos y falta de tratamientos de diálisis",
       "fuente": "Potosinoticias.com",
-      "fecha": "2026-12-01T13:10-06:00",
+      "fecha": "2026-12-01T02:00-06:00",
       "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNUdWbDNvdFg1N0xLWHY5OWxHM01wTGFBcU56QWFjaFdXdmxvYlphdllOcnNOVWxERlQ5aVAtOWVOOExRaGdzY2xkdmF6b0t0YTFuaXpPcW5naDl0UjFtRUk3OFZ6Yk44c0ZIM25TcUR5c3czZkVldDBGMjlWb3lRQ2pQQ1FaYzdUa2tFRHptNnJ5TkttVFd4aWR6M0lSZUJiZnJqcUhveUpHdWVVbnYyVFVfdU1EX3oweWgzMnduNk5pOE1CVS1CdVdHSzA0ME53NW52Xw?oc=5",
       "grupo": "A",
       "categorias": [
         "desabasto",
+        "salud general"
+      ]
+    },
+    {
+      "id": "5a3a6190be3e",
+      "titulo": "IMSS-Bienestar: Sheinbaum envía ley para blindar atención médica y medicamentos",
+      "fuente": "Grupo Animal",
+      "fecha": "2026-12-01T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY1paYVl1eWlYLWEtMlRhTHJVTmduOTRqVzNMLWxZWTgxbkpLbXY0UFprd1JHek5tXzVZLUwwVFdGWnZPV1pJN1RtYjU4TUF2QnpWQXR5ZWQwdGpwTkpidTJVMHA3WmFzQWQ0Z1UzUXpRYktmSjlIMHhHWUM2UnMzZFZlUTZ3RDRkNnNYWHRTTQ?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "2e3eee7fb32f",
+      "titulo": "COFEPRIS alerta por falsificación de Ozempic y Saxenda; advierten riesgos para la salud",
+      "fuente": "Periódico Debate Político",
+      "fecha": "2026-11-30T15:30-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNemdJMFZGYTBBU213X3hBRVJJUEFfZnVpaWgwYWFIQWhES1JkeWNzc1lqMjdCV0Y3RFcySkZsU1Z3YlN1WUxNZktGT1R4cXFfX2RTV05UVlUxdFFxc2ZOZHIwSlRNazZXelhlamNZN1gzV2hSX1FHZHRrcmVFdEpCVV9ZWUZsTTFyV2MxWk1GQ3NtY2lCeGpUeDMtNmZEZjZ4Y25NUlNjQVlXSnhVUzNEZlMwaXhkc2l6Q0RrNUpYbnNmc2lCTkgySlZn?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "308230083dad",
+      "titulo": "Alerta por Ozempic y Saxenda falsos",
+      "fuente": "Daisy Herrera",
+      "fecha": "2026-11-30T12:24-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsdmdVQ214UkNTdTEtSkRFWmowM0g4MXhEcFZiWkdBdVdhWERrYnl2UENKbUJiWFJQTlVRbDhLdE1jMk04dl9NRWVISlpOTkJiZUxudWlwMnBNYkF6bWlmMTZGWC01QW1fRHNCWmhrWGxGZDUtQU5IT3Mycw?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "370ed0c89d21",
+      "titulo": "Alertan por medicina falsa en Monclova",
+      "fuente": "Periódico Zócalo",
+      "fecha": "2026-11-30T04:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02ZGp5OUJOc2FrYlA3M05rVmJrQWs3QlBpaVdPQ21QWWZhX1FoblVWelV6WV9sSmJUM01kUzZUc3VRdTB0VkduTl90OE5FR1drVldicTFKS2F6ZGthWllsbmlDSmVjU1ZpQ0hLc0RMOEx4dGc?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "Monclova",
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "6d83c97ea343",
+      "titulo": "Cofepris alerta sobre cuatro nuevos productos falsificados, da aviso de riesgo y llama a no consumirlos ni comprarlos",
+      "fuente": "El Cronista",
+      "fecha": "2026-11-30T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPU2dIQnM4XzN2V1hacVVMVVptT254aG9ad0sxRXh0TWpxRGdGeWxSMERHMW9nTDZVdWg3TEdzWkR3ZUFwUHgwRnBCeExsU3RtOFBiblJiMVNOTEx5YnBjQXQ3a3B3M29lYm56azFWUEVxUldNamZhY1JqN1BNWTJhSGVzZzhSM2JSdmZQNmc1SEdueHhOS0pCUEFoQWFWT1VWN1NZSndtTlVBODBsYXF5bGhEUVE4ZkZRaldONTJmdUIweVU5d2hidnpGemFNdjg4S3Aza1JwRE1nb1V0eVJRZmtZSGFJZGNWZnI4bHZha29kOWQwZkHSAZACQVVfeXFMUF9NbEN6dDlTVUFycE02ajZZNUI4eEVscHgydGNPR0xoOWFUejNzZ1d4M1ZrWGp6Tlo1ZldsMnFBcnVGVDh1ampBZDNvaXI1ZUlpMXc3S25yNFJiRWMwdmFLSzMzaDE4Q2VveVpFazctSFBvTHJWNUJ0Z3c2Qi15d0RiZDNrVDJtMmdiLXNjVTlYZV9KVHprOVV3bURPT0p4TU1ZbWx4UV8ybjNLTThOTkFoRURNNnhSSEppZ1M1am9lYm9XY1g4dm1FNVlFblpzdkE5T3Zyc0R4TnBQVTZWZkhyME5Fa09yUWkybFRjTi1EWVc2Qy1oOGJvSGp0dFl4N2o1VlZYcVpMaTZvV0hnX0w?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "23b648a18cce",
+      "titulo": "Cofepris alerta por Duvalín Untable falsificado: advierten sobre riesgos y piden no consumirlo",
+      "fuente": "Ambito",
+      "fecha": "2026-11-30T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbVl4WVdNRGFGTjZlUS03MFlWc1NiQ0pGdFdxOEJ2WUJ1eHRueGdJbkhNRkM3N2gwbV9uVjJ0QVJLZmkydEVSWmFWMDFONlpHOXRZNGtkSlA3VmtPa01Kd3AyWmpiYlFLWGo1cV83Vy1PWkEwbTRqOTJPTUM5dFpZT0NIYmJldGp4TDBHWTBfQ0lsV0hSbnRrRENjajhmZVdXWVZHSFp1dWJLNmxGZUxMSWUyUkk3TERHNEF5UUdRaF9rWnpoenJfMzVjdXE3OGdHMHB0NW50Y3Vwd9IB3wFBVV95cUxPWWNoWHZIRVE0SG9qMFFScHJIdHlLaUFwa0NfXzEwMWJUR1dIZmNUMVpSU3IwYUIyTDFVY0x3cjZIck5sSmo0UDNfc1BnQ3RETDNucXVXY1JRUzB1MkswTFhQdUwxelZicUx2bkdfZzRTYnFWQWZ1RENoLUZEMmt1MG1OakQzYU5sVlRYcDhGVlpDX0s3bF9fU1o1dEE3bUk3Vmo2M3FTNXlEcnNEV2VlUW9HeVBPQ0RhSW14bk1ReFI0T3pDSUJ3blNfVkpka25BclYyY3FMUW84YXFaRHdV?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "fb71f670699b",
+      "titulo": "Autoriza IMSS instalación de 338 máquinas despachadoras de medicamentos para el programa Salud Casa por Casa",
+      "fuente": "IMSS",
+      "fecha": "2026-11-30T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QcElYR2VNS0xzU0RBUDdWUmI3VnUtYkxLREZBcUZxdFhielo4M0VmaHdBNWVmdExTN001NDVvS2ZIU0xHUmtwcUdwQ0d2VEkwZjV1SWw3WGZEMVNhUkE?oc=5",
+      "grupo": "A",
+      "categorias": [
         "salud general"
       ]
     },
@@ -1152,12 +1679,12 @@
       ]
     },
     {
-      "id": "fb71f670699b",
-      "titulo": "Autoriza IMSS instalación de 338 máquinas despachadoras de medicamentos para el programa Salud Casa por Casa",
-      "fuente": "IMSS",
-      "fecha": "2026-11-29T10:44-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QcElYR2VNS0xzU0RBUDdWUmI3VnUtYkxLREZBcUZxdFhielo4M0VmaHdBNWVmdExTN001NDVvS2ZIU0xHUmtwcUdwQ0d2VEkwZjV1SWw3WGZEMVNhUkE?oc=5",
-      "grupo": "A",
+      "id": "bef98ab443a8",
+      "titulo": "IMSS autoriza 338 máquinas para entregar medicamentos de Farmacias del Bienestar",
+      "fuente": "eltiempomx.com",
+      "fecha": "2026-11-29T13:27-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeldNeE55MlhWSUpwYXJqTkUtTzZxcEMtQ1QxNUlYaU82VG9yNkJPbl9yLUhZc1BOR2trOVJWaFhOdHdCRXNMQkxrTWdOUDk4MnlQTnQ2SWFXNVB3YklPM1ROLVg4Yi1KMnVSOHRVQWRHR0pUVWpKSERTc2FTM2JDem91OENQSlozUnlDQS1ISWFSamt0M3ZvY21WWWR4YVZvalpCeHlPTTctMkFHNTBJREMzeVlURUsxNXVxczhR0gGyAUFVX3lxTE1OMGNGd09hemVqc085bjVBc24zTl82OXBwYWtzeTVGeklRRDZCZzVsQVYzM01zQmtXM1RGQUlpcE5KTWFFREhJNTBzMDQ2ZGJoOTNnbnFvNGFMMjE3b1dObEptcUlVZnE4dnpGWjZYYVphV0lwN0lkazk4SXBJeUVHTmlMamNBMEtPTWFMY0k0enBCM2FMM0J0azFjZTY1LVQ1Unlhb19uUFZDTHhNMk51OUE?oc=5",
+      "grupo": "B",
       "categorias": [
         "salud general"
       ]
@@ -1187,14 +1714,25 @@
       ]
     },
     {
-      "id": "fbab8f8d7169",
-      "titulo": "IMSS autoriza instalación de 338 máquinas despachadoras en Farmacias del Bienestar",
-      "fuente": "El Universal",
+      "id": "1e4b8b89f790",
+      "titulo": "¡Ozempic pirata! Cofepris alerta por medicinas falsas para la diabetes y bajar de peso; identifícalas",
+      "fuente": "UnoTV",
       "fecha": "2026-11-29T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRmVRbVdmYXlrNHo2bUdUODB5bjV0OHNsaEtjM3dhOFdzRkRVeV9tcl9tdGdiY2dZTXQ3bWkxZF9QUV95ZWdkcGZhTEFHUVJybHpkTXI4TDhRLUt2cFhPSXpBdmdoZ09SRG5yanl1UGdMOHFmb2RPbTRTdUFSc1lsMU5SM09VNWNLdlR4WkFuUkM0S1dvdW14VUl2QU0xOHYzSlhBUGxJTExuVEVMR2FhUmVlLWtEOUN6b0hJZzZseUJiNlQ0Ym1NYzhfZ2ZnQWtwajYxY2RIV1I3cVpucjM4T09xXzBIMmwwcU1pU0xtMWJEQdIBhgJBVV95cUxQOW5QYUIzd0JRd2FHc3NybDBILXBSSk5UMFdkVHdBY3lRT0FKTjNxWjQ1cHVqd0lhbFlpTFc3Mm0zalB6MDA3ZVBDTjU2VGJHbjRCOEFsekV1WkhEWFJQMzdhVVVzV2M3ZFBBVGV0OWswdUhzcE9sUG9pN0tTOGp0SGhkVjZWeVhFbGpFeHg2YVNENG83OXV3d1NpMnVRNDAxemxTd3dEWjNFampqeEJ0VW5DX1FkdTlWVGVhMXBZRkkzZ01YbUQ2dW5kVXFGTFBkNTRmaWNydnBGU0Z5NUpNdkRqSTFuNElKV1ZRV2YxTlNJV2JXcDVWVjJKOUU3blVrRC1tYmVn?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNk4zd2N5SmlmcWF0aGoydGVnSVdZb1VKWjVVNl9VWHJWbkVHUXpZLTc5Z0RTTUUzcl9ELUtDSEIyZGNlTUl6UGhzbWFGUDZTYW9hdjZyREJZWVB0T09uSGhUSTA3SDRPSXQ2Vml2M21LVkQzWXJVZzJYUS1LUDkyQldKREVNd0hLS0oyZUVFTWd5d0ZMM1UwbndGaldFR0ZvdXJYN0FwNklPUUZfaVVicEZfM3BiWHMxVDVaSU5oWUM0aXl4ZkE?oc=5",
       "grupo": "A",
       "categorias": [
-        "salud general"
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "fb80e50ca10d",
+      "titulo": "Cofepris alerta por venta de Duvalín Untable falsificado en México",
+      "fuente": "Quadratin Hidalgo",
+      "fecha": "2026-11-29T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVDJjQUFzYkp6SWZFanFremtWWjBQemxSdUp0TklvN0tpZlFhSGxHUVFkdTJ1OFl6X3R2eDdUb3VyOE9RYncyeFNUWEF0czU5Y1VhenU3Ny1INjI3Q2RwcnZXYzJxR0pTTU43QllfWldVYnRDVlV5UGFkMWdUWUl2WUpoZlBnSXFHdmxkV2wzMHJ1cUxEMlZ4X2JtM2lQX1dETTBEMllSTG83WlBM?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
       ]
     },
     {
@@ -1203,6 +1741,17 @@
       "fuente": "Infobae",
       "fecha": "2026-11-29T02:00-06:00",
       "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOEJwUUl2UXd0a2EtUFN1SnhYaENQQmNNWGVvVkNucE96c3ptQ3B3RF9fc2kzQ1M0dmRHdjEyaFozak5ZSnJSb2haTlJtd0ZEaU5TbVZQTHNveWt4ZTM4MFhaNUlSZUw0T0pJYmM5MHBXdzRSbUpiUklIYmZsNWN4Qkg0aFNDWk1GNURSd0tjWFc5Tm9xV2tvYnJPTnprV2Y2VFNncmNRaVVOeXFDX0lSVlRod1FNSDkzeHdZRTlYdWpTZEJwNDZ2YkJXNTBRbThZUlU1RG1DOGFrd9IB9AFBVV95cUxQYXdPN2h0UnZJcDZXbnBraDFMbmE5VHAyVnhFTjQ5NVM1MERhVV9NXzMzM0VUTmFQWTBybWtVcXdSVklXbEtuSFAwYklUdDgzZGZfUnhRcFBieHdnNVZpbnkwOFRiT1Jla2VKVF9hMFM1Tlg4ZW1CbEtSRVBoakJ0X2hzclozZExrWHBtVmo4cXZ2SDVwVEVmWTdDa1NBNlY2Wl9zM3ctamc0VHdiNVlWc2VYZ29Gak5acWFDUVZGNFQyRGF4ZWN5SWRLYVFRZVZGdklOQ25WMFdiZmMzWVY1dXlxeC1rWnFReXdwV1RkUTFTLVdU?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "fbab8f8d7169",
+      "titulo": "IMSS autoriza instalación de 338 máquinas despachadoras en Farmacias del Bienestar",
+      "fuente": "El Universal",
+      "fecha": "2026-11-29T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRmVRbVdmYXlrNHo2bUdUODB5bjV0OHNsaEtjM3dhOFdzRkRVeV9tcl9tdGdiY2dZTXQ3bWkxZF9QUV95ZWdkcGZhTEFHUVJybHpkTXI4TDhRLUt2cFhPSXpBdmdoZ09SRG5yanl1UGdMOHFmb2RPbTRTdUFSc1lsMU5SM09VNWNLdlR4WkFuUkM0S1dvdW14VUl2QU0xOHYzSlhBUGxJTExuVEVMR2FhUmVlLWtEOUN6b0hJZzZseUJiNlQ0Ym1NYzhfZ2ZnQWtwajYxY2RIV1I3cVpucjM4T09xXzBIMmwwcU1pU0xtMWJEQdIBhgJBVV95cUxQOW5QYUIzd0JRd2FHc3NybDBILXBSSk5UMFdkVHdBY3lRT0FKTjNxWjQ1cHVqd0lhbFlpTFc3Mm0zalB6MDA3ZVBDTjU2VGJHbjRCOEFsekV1WkhEWFJQMzdhVVVzV2M3ZFBBVGV0OWswdUhzcE9sUG9pN0tTOGp0SGhkVjZWeVhFbGpFeHg2YVNENG83OXV3d1NpMnVRNDAxemxTd3dEWjNFampqeEJ0VW5DX1FkdTlWVGVhMXBZRkkzZ01YbUQ2dW5kVXFGTFBkNTRmaWNydnBGU0Z5NUpNdkRqSTFuNElKV1ZRV2YxTlNJV2JXcDVWVjJKOUU3blVrRC1tYmVn?oc=5",
       "grupo": "A",
       "categorias": [
         "salud general"
@@ -1221,6 +1770,40 @@
       ]
     },
     {
+      "id": "0b986fc99154",
+      "titulo": "Cofepris emite alerta sanitaria por falsificación de medicamentos para bajar de peso Ozempic y Saxenda",
+      "fuente": "El Imparcial",
+      "fecha": "2026-11-28T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd1BFckVySXQ0R2FnVDVVRGNrQlYyeHZQQVZVNTVOUW9RNjdmWFNUekh5T2JnZy1hdEY0ekM2LXVRclVYY0hJTExzY2Nob0ZnNDBQYWMwUVBBdDc3a3JHUW4wRlYyVzlrNTVkNF84eWw1Y1dRR2g5WjZKVTdDSE1LT05td0lGYkhIeEZ5UEdUYlpEa0FGekpmNjRRQnE3ejVDRlE2cFlxVkNZbThOYWJJRGpZTUE5SXlTMUJUVll0R0k4aUdaZjVkYXVuWEZHM0RYeVhrZnFVU09GNjN0eEFnSVc1d9IB_gFBVV95cUxPOFRSNVFqdVhqZ1FuUjJOa0ZrZlhEZzE2QVptNTNLMVRTZk5EQzZpMHRPcS1sUFpnTk1wWEJsck9WSHpqQWcyTTVCUl9CZW40RVl1Wnp3TjVhSjBxTVhoVzFWdW10SGlSVXlMTVNNc0tibFd2SWJmeUxOUkU5WWFJMWZIMXN2ZzktczVORGlsdEs1Ym92UGxGWXJ2MWRaRWgxNDBNdGk3UnhZa3NtY0M5NFZibVk3RDByRVgyNkE5Y3hibGxFVHlwY2ZaUTBfYjRtUnI5WW5qN0c0TVVZMDNoU21YU0Y1QVlpbFpCbVFhSG82RmRta0xwUlRPY0JMQQ?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "6af0cbc9427c",
+      "titulo": "Cofepris identifica cuatro productos de riesgo para la salud",
+      "fuente": "NewsMx Tv",
+      "fecha": "2026-11-27T19:37-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdjIyNldRRmJ4bFRqMUY1WnNNalc4M0RqZG9iYWVoczF2TVNjdzNLc2lSSW84TlZpTzJyYnp4Mktab2FJSUg3M0FQX0hJd3ktd0Uxb0VfM1JlR2pGZGhxeDJqSzMzUlpKZFVaalQ3WXdUUGFsLU1PSlI2UFNOdWZpSklwa2J5dUJ0Q1hBdmVqS1NFOGd0VEJIQ1lkQlVXZw?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "aa4447490b29",
+      "titulo": "Cofepris alerta por Ozempic y Saxenda falsificados en México",
+      "fuente": "tribunanoticias.mx",
+      "fecha": "2026-11-27T16:15-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeV9NZWJpWl9mckFtNU9ERnc0U2ZWQUtEazFJbWhQOElvcWdNRjJINHRoMFkyTk5VXzExb3Z0Um13M2VuWFNPMWllVDlVM2Y4S0VpQVdEQlpySG9waEFJTFY5dGpJRlYtWWs1Uk8wMmVCc1EyZFphWHZkSVFQc3dlNWM1a29OSno1VnY0OUd0NnAyQQ?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
       "id": "fe3e6f99fc6a",
       "titulo": "Secretaria de Salud responsabiliza a Bienestar por falta de medicamentos en Veracruz",
       "fuente": "Meganoticias.mx",
@@ -1230,6 +1813,284 @@
       "categorias": [
         "desabasto",
         "salud general"
+      ]
+    },
+    {
+      "id": "a5edec11b3b0",
+      "titulo": "Cofepris alerta por Ozempic y Saxenda falsos: estos son los lotes",
+      "fuente": "alertachiapas.com",
+      "fecha": "2026-11-27T10:25-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGo5T3ZoUWtrWWxZMnRiV1pTSEE1N0RuaC00aUtPMUxJTkt0d1UtcG5zQTFkTWVTQ2hoTWpTZHJQLTJxa2V6a0xmVzQya2ZNVW81c1NsVzVleFh4cDA1ajZzQ3dzZE1naGVTUnc3YW1TRFZGLVFsM3R4M2FfajdQQjQtX0RKYnBLQXpYWWl3c1JQV0U3Sko5RmdR?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "b7dc598de049",
+      "titulo": "Cofepris detecta medicamentos ilegales y alimentos adulterados",
+      "fuente": "El Horizonte",
+      "fecha": "2026-11-27T09:51-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONnlVVEd2dGxPcXo5NVB6ZHBKUzJ2eHM5dE1sVldQOGpNMkEyRGtpRDBoNTIyOVpsOVFnQVlhQ1pwZkNIeE1teU51WXViMzNFRmxzSS1Ic08wajk1WkdNdmdUajhESlR0eHFHMjJDRjg3eWIxMXNpMFpsSlU2d0tBTk43NjRsQTFYdDFQc2xXX0duYXJhVFJwMk1LX0szeU5ycGZCcndZb1BHYXZvZGc?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "f68d45e4d6f0",
+      "titulo": "¡Alerta sanitaria! Cofepris detecta medicamentos falsos y hasta Duvalín adulterado",
+      "fuente": "Misión Política",
+      "fecha": "2026-11-27T08:53-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQzFlb0dRRG11UUhPSUN1MGZ5SVVESzRQN1VCQjRpTEZxenJuNWhHVTRmX09jUzRTeXJ1WG91RGhNaEVWWmZCaVEtWTNRZ0R0dmxYNXotSmM0Tmw2SHE2R0JzWFVrYTZpVnh4NC1CRUI1N2RuS21YVm9mSEtmVjRVcEJRRzhyMHMtMFJGQ2hZel81ZHo5N05nWVBJRDg5RjNJRGdYc2tqbGIwNXVucHNWMzFlc3FESWx5QlZR?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "e993688ceae6",
+      "titulo": "Alerta urgente de Cofepris: detectan Ozempic y Saxenda falsificados en México y advierten por lotes irregulares",
+      "fuente": "Ambito",
+      "fecha": "2026-11-27T06:35-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMTAzbHUySlFDc0o0a2cwcDBhcnlETmNtUHZvYjJUSzlmajgzWWgtX0xlcW9GeUtHZ0dobkZaclhFbGNOTl9IbzlrX0VfUjBVRm5RQldSZmJIYWhhTV92Snh4bVlFVW51QTVhTmNKNkF2ZUxZaTFoSjRiUEtzMm0yYjRJc0JtX0dJbG5PbFNVNk54d08tcEU4WmRfOUlmRWdvTkh3U1YxVzVyYkdaN2E1UENpSEcyODFLUlV3NjkyN0dESXl3U1ZWdmgxVXlmejJyMDdzMTN6MWYtSGxwXzVNNmxQMWwxWnBOZ2xWc2VEc1_SAfYBQVVfeXFMT0NLT0VES09SOE9yTmJvZXFrSk40SXZUYUlJVzIzZzduYWtXd1VZdXlvSEhPcE5XLU5LQlZQUkppbXEtMy15ZkRSSjIwTER2bHJuZm56TmE1VFgyUk5PTlNZQUVMdEN1LXAta0ZpMEpxZTJ1TDBEZFRoUU54TlhTNndkN0RrUENyZktrdEgtN25UWW9LS3hPTllnMm42ZVd0cm5iQUIxOFBfSVdfXzlnVHQ2UmVZMWFOeDI3ckhxR2ZuUkgyQ2pseWZ3RW92TnlEUGVkVHpVLXlhVDZPQ282djVTWTBkQkNmakdXekRRUllqUUE5elVR?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "95f890dcb777",
+      "titulo": "Cofepris lanza alerta sanitaria y de riesgo por Ozempic y Duvalín Untable falsificados",
+      "fuente": "Yahoo",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdllDekYxUk9Sa1JkclZaV1c0Q1hUUlQ5UHhnUmNfamMwWkE3ZDFpRVctTk8yd01GWTlOSGpKN3NhOEVUTktUNEtoNGlNZ3dtOHBoaXZwUmNqc2Q2SHhrM2FTcnhWY1NLelRNcWFtMEc2OURCVlphTmFDNUt6UWxxcTFTUkxQZ2QxNGZUamZyOA?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "b358b246b2cf",
+      "titulo": "Cofepris Emite Alerta Sanitaria por Falsificación de Ozempic y Saxenda",
+      "fuente": "N+",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFlVWmNwbVVieVhuR1FoWFZ3dWllWEFIVjc1alROdzUxVEtORUJDWlRWaGQxdkVrNXRlNUlCSzFVc1p5dXItN3ozZG0tWmR0Z0RlYU1hS3Qtbl9vZk9rWlg3MVg5Q0NyZ2hjZnE5Y1F6SGI4SUlYWjdBa2pJZEExYk9ydXV6b3g5OWdYNnBGRWNTc3ZFUUZabzJkN1EtTHQ3eU5V?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "2f60868f43a2",
+      "titulo": "Cofepris emite alerta por medicamentos y productos falsificados: Ozempic y hasta Duvalín en la lista",
+      "fuente": "Infobae",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaTNOblEwaGMyVTFoMGlEajhOVEFmeE1HRE44ODh4aE5MVS1ZdE9vNl9NRXNhTVFPTnV0d1pJXzhlR2xESjdZQzAwWm9NM1czWlVuVkYwbng0LWFuc0FOekt3ZG45S19ibTg5UEVGREZNaExoV1ZmY0xMdGNTdWhtdUNPdnJSRV9HTUZpMTlHN0pQeEp0WDFNZDRIYnZCbzNLMjdQY1p4SHhvSkxZYjZmSHZvT1JqU21ncFRUaWpKaGJuVDE0OWp0X3lsUDlkYTYtWTlDMGx5XzhYZ9IB9AFBVV95cUxORDZEbHRZVE1SS2V1dlpuTUNPRzFRTHVPN2tCeUFXLTlWdXN4R09sc3cyOXVXZGlJLTViOGZOR2hfZ3V3N014V0tYdFN6Zy1VYTEwXzhGVFhXYU9qbzlFR3dUNmpnUl8wSWR4am9RQjhlNTF4N3VLcTNrYVBUVGZWZzdxY2JWeTNZYmFYZzJkS01EY0Z4UXROS3lIRXhEampXa0Jsd3ZhQTZQeDE3QXlkbGduQzBBdEIxbHZ3WDNmLXBaYmJmZ3h5OXRYNC0yY0NtSmxlWGkteVdQVTB3SXFfUW9KUzJSSllvVjFzck5TY055Yk9L?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "8bd3e5bbac15",
+      "titulo": "Cofepris lanza alerta sanitaria sobre versión falsificada de Duvalín y otros productos. Pide no comprarlos y denunciar a quien los venda",
+      "fuente": "Xataka México",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNajZ2dzlGbHYzTGl1UFRVb2Y2VmQzZXJ1bmdNRWtmMThFZG1BSlNCS0ZZWHhoc1M2RmVzQ3RwVUVYb05OM29DclhUOXVZOTBSZV85dm9vazMySDNURkkwdVdrYllkdE4tU2MzRGQtSG5pWnM1clFEeldnVlNJV2J6b3hIZzAxWENVZnRyaGhXYWg5LU1xRDhkTTVQWDUzc2w1OVlkanFMWU5MTVZGLXgzdUNjcjJTR1VQdGFWSVV4UWZxNm1HZnFsWms0dnRiUktXcjd2alp5V0Y2dExTd1Z4VDBmN0c0SjZUQWc3ZnhOSmJ5WkXSAfgBQVVfeXFMUEF3TkVuWEVkbjdTTmxzMEg0Vi1XWkU1blpROVkyakU2czBTRHl4VnN3VURzYkl0TnFYNEhrVTdTa2NqVTdlRWFPcWdsQlJybWdhSUJ0aWhkUFRYRjB1RnlQdDJoUGh1UXU5TFhwX1RXel9uTzFSMWhJY1VWZmFuRkdvUXk1Sm45VVNQQ2lPcGlrU3d6eldiQW16TDJUYlRJa2dXbXhQNDMwb01TbG5NV1VwekdEc1lFQ01uLUhvbDE1QmdHSERDZ1FNMktvTFBFUDBTQkNyeVpYNmtpVV9BT0pHYWNnNVJzX1BJRm5aWEd5RzZneHZ2Ri0?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "d7ce65557de2",
+      "titulo": "COFEPRIS alerta por falsificación de Ozempic y Saxenda",
+      "fuente": "RegeneraciónMX",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUDF0TlNFeDZTY1BWZWw3dFpSTWJMaFBLalYzakdTbVpWa2dxUXdHNHJtcGtIWWl3aTNtMmJqR0Y1Y3FsLWZDUUdCR0NDdU9ZeHIzeWE4ZEJBSUUzMUt5MDhnSGRHT1hxLXFCd1M0Nnd2ZEE5YVFET0QwZm9vRmgxYjFwUnhnZw?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "16b6b4d4ff35",
+      "titulo": "Cofepris alerta por Filatil falsificado y venta ilegal de Ofev",
+      "fuente": "alertachiapas.com",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUHVHQ2hOR1lUUkx0ODdKeE44Q2hmLWtDZEZ2c2gzUVIyaGVoSlU4RnJzT0I2OGl1bWZUOEpFWXdvMndiMm00V29rb2h3UDJ4NG9yX0RuLU9UYm1Pek4wU21sQkE2bUFnYUVIQkl5NHRCMjRMT2RTTUhnSDlQeFZIdVl3YnpHOWtJQXdCMWFGYXJQMnhQTnc?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "878a5cd0417c",
+      "titulo": "Cofepris alerta por Duvalín Untable de 900 gramos falsificado: dejó de fabricarse en 2021",
+      "fuente": "alertachiapas.com",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFEyR0JJcGhvYTZMb21ZM1dHbnAxc3ZiUHhiOE5vU24zSU1rd1NxUVR3WUNBUWJGYXlrWE13NkZmNDc3TXlTS3czRFJMVEVpQ2hRb1RfM29MQlVuRjhlX052ZGRyVW52akZ0YzZ6Rll1Ym9WY2ttWUlMQ3FmWDlHeVZzOWJUNmJRS3VJbmwwMGFaaDJuM2ZR?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "694277fa8d8c",
+      "titulo": "Cofepris alerta falsificación de Ozempic y Saxenda, usados para bajar de peso",
+      "fuente": "López-Dóriga Digital",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1RXVHc0YUQ3VjBxd0dNWXdfSTZGdzlLS3JhWlJiRHJJY1U4WmxSVFdObzVab0FRQjJ1U045SzRiQnhOMGc1RDhQVkRZczZESS16YjFMODhkM1kzQ2R4b0xLVnR4STBITjJFVkdTTnNXRWZ4UEpDSlJCX3pUT1JGNG8ydHRMWWNFTHB5Z0o0dHZPQnlJWWZrMW0yYXJBYTFpOEE?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "c6e6786326d2",
+      "titulo": "Cofepris advierte sobre riesgos a la salud por consumir Duvalín untable",
+      "fuente": "Quinta Fuerza",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXhBeFkxWENUMzRZQ1NBX3VHbWhmZjhTZXlzMHFhMHdOQ1M0ZDdpTGR5VnQzV0RXcmt1RWUxbFhvVTV3ZXRudXpBd3N5T0t4SEhIU2Q2ZXFBMUtENlNXd1p1ZlY3OWpDN3hTbEtqTXktSGpqeTl4YVYyRm5EYkJvTTFYV1A1ZlFUYXc0N0RqbF9nVTByRDctcg?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "c17ce57cafa3",
+      "titulo": "Cofepris alerta por medicamentos Ozempic y Saxenda falsificados • Salud",
+      "fuente": "Forbes México",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEFVRm9BWFI3V1dveC1oQmtGaUFzSERFVElKRTdRV0pLQVhiaHB1dlloNk9SemJELXRoOExjVGF0VHJkNlU2TTJQYU1tOWlRSkFSejhLVExBbXJxQTBUZ0ZobmhFY29IOEFDZmFkb1hfT2N6eDk5Qmd1M0E4bE84WWtyVC14Qnk2ZTZYdzlJYw?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "733eee44b522",
+      "titulo": "Cofepris detecta Ozempic y Saxenda falsificados; alerta por venta ilegal de inyecciones en México",
+      "fuente": "Intolerancia Diario",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLXFkMWxfRmJEd05acHJrUTF4M3pjM0FQWkEzZFRQM0pfb3V3YWdHaFl0RG1PRGo1U3RSekp4ZWE0UG9QSjJqRHBiem1HM3MzX0xwaFlnZFozTU4teVFMTl8xeDU5M29CcmZmWFlGQnU0clVxV0s4ZFJoaEd4OFVPbXJhQkk1WU9nOElSRnVlREo0VHI2VWpsMnBLNzE0WlhfQ2s0bFdKNGhtSVlZTzFuVlJnMUd6UlZOeUkteTNGM3hReUVzb3JoeGRIVE1ndFpCWnZjUHc4SEl3WmhqNWtfQU1yTWU5M2JnVVEycFNRVU1nQmlzb181QV93?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "f66015a186c7",
+      "titulo": "Auditoría Superior de la Federación detecta irregularidades por casi 7 mil 500 mdp en el IMSS-Bienestar durante 2025",
+      "fuente": "TV Azteca",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVC1TN1dKaTM3RnM5dUFvbFdGM1B4b1RSNXQ3QnBvd3FtWE5SRUlZN0RoX3ZqVVRuTXBKMVBMU09IZE9fVldrUXZrdy1TdVpnZWFTaVFOLTA4bkV0MWVlbmJqRXVWcDM0aE14azRjd1NJc1pBQzNyZnFaVllLS2NxR1kyNGhtT09YclQ5cXBqVnVneExjcjBoSDdoTUl0eTZLMlc0M3F2MzBHRDc2SXl1VEJFTk9WcGtJbVYxc2hYZWFFNkZfbUU0U0RnZ1ZCeEMyMW1HMm5vU3VYQzFCWXEydUhFTGctcTVfNTFYbUFVdnIzUUpuOURRZExoOWdrdmNlWWpHUWE2SFZKZw?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "c58e772e574b",
+      "titulo": "Riña entre hermanos deja a su madre lesionada en un ejido de Castaños",
+      "fuente": "vanguardia.com.mx",
+      "fecha": "2026-11-27T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUEtULTRLaVlkVURDWkhWVFUxV3Nla2M3R09vVTJRNENCbm5TMENLbHNTcjgwdDNaQkxfazJIT2x2aE55WW54bDRPcFlaUkxRc2RCWTNnUDBVaW5xVmJpT1l4NllNcVd6cnFGbEVPSTZmUlZUMUYyX2M2RE8wclNqVWJBakNCTnotSkFpVGdEUnJZVUJRM0pjM3pydUN3U1NaRDFXa3BtSkxZNXU4emQ1X0w2SzRIdENlNFBIb29RU3Zidw?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "5caef2767275",
+      "titulo": "Cofepris alerta por medicamentos falsificados: advierte sobre Ozempic y Saxenda",
+      "fuente": "W Radio",
+      "fecha": "2026-11-26T19:43-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEt4VFJ5YWNTMkU5NHBfaWcwekFDQ2NWWjlmd0J3cWhtcWJoX0M2azBxblNsZlB1Nk5rT2dwSm9qb2owTkdWM2dzU19OcXFtMElUdkFBS3VVb0lyQ3dxT3VhajdTUG5MUTNRTFBIV3JQdl81WlpTWlhIVzcxa2JBSzRSTWZnR0o5ZS16VzNuMzVZcktjOTlQeUlpQUhpTGVfYmxmTXhpakVRZGdCVld5dlJn0gHGAUFVX3lxTE9LS2dVdUE3Q00xdV9ieDR5N3hCQ1liUkNQNFN4MWJOWHBPLXVHSW9OSHhJd3lqZTZkZUNMcXQtc1AxX2ItRUFYWG5kc24xMG1BLWN1NUc5R21XSXQ1MVZFS0UwMFlUSy1rR1FJVzNKZzktWW13bkVKZjBWdDF4RFFNTTVaM2NQbDNERFZ0a3ZBOG03THVCNzV1SVNHMThFUk1HN3dUWnhzdW1zRW5yVms2QjJ2d3FuTXEzbjVWYlFnRFAzMk1rZw?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "4cf72a961bc9",
+      "titulo": "Cofepris alerta por Ozempic y Saxenda falsificados y venta ilegal de semaglutida genérica en México",
+      "fuente": "La Jornada",
+      "fecha": "2026-11-26T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV3lFSWt1anNSUXozQmI4cDZ2aV9XY2x1SXAyOTZfdFkwdzRvQ2tTbUhGZG9vYzlPYWpaVmFJbHl1em5YWHh0M2lxWUt5QU4tU0FiQVpJY2Y1U3FmMUJYYm9QZFEtME5xUURfR2NWSW1ZM0RtLUxxSS1SbHlOZEloNWhHc0JpSk9IVmR4U3BhSWtDQnkxczdlWXRVWVFpWGZ0VW1ITEhFdFZCeEdVb3VsNmIxbXlnMlFGQjF3SllrNGM5N2JxcDVlRDJIamh3bV9tZW5IQURGTTY3azNLcEE?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "c8b5b05273e8",
+      "titulo": "Cofepris alerta por venta de Duvalín Untable FALSO: ¿Cómo reconocerlo y dónde denunciarlo?",
+      "fuente": "El Financiero",
+      "fecha": "2026-11-26T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcXRyUDZkVUlaX1pYUlZqME9xRmFRbm1ST3pJQ2RuM0lVM0wxZTlSa1NBQTBTd0tGTjdPYkFCbjJpQklnNE9kdDBQejgwUnJVVGlVZU9IRlR2VUU1SE55TGt1dXNDZ2F2UXJSZjk5OVJtU2NIV1hGRFFHT3ZpTWpJUDZzb190dWZJT05EQ0pCM0lhOGRya2FHU2ZIZE43QWZvSENoVERNWkZONVI1SWQ4aHJla080UDUyT0JjdllBSFViMmQ2bVNfaWJjRXp2SEZBMmpqXzczdW03OVl3blE?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "c3cbd761200b",
+      "titulo": "Cofepris alerta por falsificación de Filatil, Ozempic, Saxenda y Duvalín; advierte riesgos a la salud",
+      "fuente": "El Universal",
+      "fecha": "2026-11-26T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV1hreU5zM2xWcDd6a2NXYVgtTzBhSmp2UVRIbWJFQUZpTURFUExyR3RaMVQ1RldOVFU2dFBqMUR0OUZZT19nQXVlY180UU5qSWstcHp1QUdfZWRsM1dFNDZrODB2RzlEc1loT204dUZUT3RRT3doNzZCYXhBOExjUWVFcUtOQVpvWlBkOFZZcXdjRllHTFdsTkFXWElpVk9GWjFweGRld2FPVE5EX2wwNENKQloxQTZZV1RNQlkweERTb0pjdjROY1NKZnJIaVBweFJF?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria",
+        "salud general"
+      ]
+    },
+    {
+      "id": "d99388644052",
+      "titulo": "¡Cuidado con el Duvalín falso! Cofepris alerta por venta de producto untable de 900 gramos",
+      "fuente": "UnoTV",
+      "fecha": "2026-11-26T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2g0NzhuQVR2NVhpc1FGTGREcENONk15Zk15RFpEb2VRTWZnOFl0OGVWYTdROG5LbEQzeHJzVnlPNjQzOXhVdVllWkNucXFCVXg4eFN2R0puRlRTUVhsSEUtS0ZhR1Bqc1VGQlAwX0IyQ3NBOFJMTDdGZWIyYWo4S1dURmVzeUxKM2pxaVk2ZWY5S1RzQktzbU5nU1MtYnZLQ1pZb1o0MmNRZHVqbEpSejlLdDJlLUIx?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "716157301a17",
+      "titulo": "¡Aguas con el Ozempic! Cofepris alerta por versiones falsificadas del medicamento viral para adelgazar",
+      "fuente": "TV Azteca",
+      "fecha": "2026-11-26T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQenpRVk8tdEhKTERPa2RmbkpSODE2eFFIVVUzUnpPMlhCbHcwbE1Rb19aUXQ0am1MMjdyaFY1QV9tYV9pQXBQTXJSUUtCb1diU2tpcnNxNi1iR0ljUWJHR0hBU0N4RWdzQkFKVUtSd0JVLTUzeTNuSk5QeGdJeTZ0RThSVTV2UjdLNEtDTHlUVEhESWI3bUNDVWFCUHh2WG05LVZUYjJxdFN6SEV0NmZtYks0UEh1b2NEWVFWYndmcWViSDNRdFlRRWc4SktITkdpWXNwZjF4WjQ?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "853ae8b11a96",
+      "titulo": "¡Ozempic y Duvalín falsos! Cofepris alerta por productos alterados",
+      "fuente": "CódigoQro",
+      "fecha": "2026-11-26T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGVPQnJZR2o1dlFEZ25wal8tbzRkc2JTV2ROREFDNm9wb0IzT0dkbGszSVFMWXNBNXdwLWVHSjJTbm5BZTRmS3dZbS1HM29oWHdUZVREbXdJZ3RWTWJ3ZmNtY0huNnZ6aDdPSTZLR2xUbXFfanBIMEczOENISkxmZk92c1NWM3J4MmxpZXRvclA0V3Q0Wk40ZU1JQkhuY2JsaWFRWkxvLWYwblHSAbABQVVfeXFMUHY4WDRuVmI3djN5ZlFRZzdnd0o2WkxQVmVydlNsMFJ3R2N6YldTTkd4Um0tRkdGUHFPSG1OelpkVFIxSUw1T0hMRnhaTEVNRWVmX3Q5VC1yYXg5aFRSeFBnYWtBMzVIc0xZYnBaVHdOQk5sVndFZTFkTk0yRzJxZWVGYmRMejRwUG1LOXNsbTdPdmxHY2pqcEdFTjBjay1mVEVqWGllZUhSdnFVTlpNcms?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
+      ]
+    },
+    {
+      "id": "ecce60c6984d",
+      "titulo": "¡Hasta el Duvalín falsifican! Cofepris alerta por medicamentos y golosinas apócrifas",
+      "fuente": "El Sol de México",
+      "fecha": "2026-11-26T02:00-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTmIxWFAyVm9fTlc1aU5Yc0Eyc0lPRUdJbFYtd2g0aW03N2FveWNPRkFqTFduamhITUdraWtNUXNvRWFidHhYN2FrQ2FNM3JFTzBKRzh1MXJuZlpoWkh4VUFWbnEtQlhNdFFSb09qUVl5UnNJQzZ5dTV0RmRLZWtRMGFua0swWkZtTlBQalhRX01ja1Boc0FvWkhMZy15c2FReEJOVkJYUzZ1OVBzb0FVSThuUklGSWE4VjBlVjZtNHp0ZFdaOG5NVlcwMExoQWRlWXVocWVtdw?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "alerta sanitaria"
       ]
     },
     {
@@ -1244,14 +2105,13 @@
       ]
     },
     {
-      "id": "d39b0b2e8fe1",
-      "titulo": "Reconoce IMSS desabasto de medicinas",
-      "fuente": "Luces del Siglo",
-      "fecha": "2026-11-25T08:04-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWXoyTEdZYjQ1QkhJS1R3bmtiSnVXWWpNazhITVBfcDdZSzI5ajlpZmVRWFZqdkl0dWg3d3JqN25rSDM2ZVJsd0ZaaGtnVFdzRmNEWEdMcWhGQzBpMWlEd0FGQ2tJRkdDLXJyUXVJRExlSm9tVWd0eWJBNzh4d1pUbV9YMFlHWFAyajJV?oc=5",
+      "id": "9cd0d26d08fa",
+      "titulo": "🏥 En coordinación con el gobierno de nuestra presidenta Claudia Sheinbaum Pardo, este año hemos distribuido más de 18 millones de medicamentos en hospitales y centros de salud del IMSS-Bienestar. En dos años hemos brindado más de 15 millones de consultas médicas y entregado 60 ambulancias para el traslado de pacientes. Trabajamos para avanzar hacia la universalidad de la SALUD. #2doInformeVeracruz #RocíoNahleResultados",
+      "fuente": "Facebook",
+      "fecha": "2026-11-25T08:26-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObXJyQkVpYlExVmhwTlR5ei1SaEFoQndqQnp2Y0hpWkJmREMtZnlTMU9wcjBPdXlFNDB2OTBqME1sV1Y3VkU3YmFxS1VCeTI1aVV0b1BiZ1d2RkJmUzl4WXhwa09PZ05jOVczOWZjUHRtQUhVNGN3alFlYWVNOW9fSldwSnh6MUloc0d6bnNJVW51bWgyN0lRZ1BJT2VxcFhvcV9RQVlpM3ZJZ29UZzVEUkFWbi1taDZETHA3V3lOYXlGZ05FeVhOUUZXcjZrQjhDUlNydjBXaTlRSkRxRmg0?oc=5",
       "grupo": "A",
       "categorias": [
-        "desabasto",
         "salud general"
       ]
     },
@@ -1265,6 +2125,17 @@
       "categorias": [
         "desabasto",
         "salud general"
+      ]
+    },
+    {
+      "id": "8b26b91db46e",
+      "titulo": "Exhibe desabasto compra emergente de medicamentos",
+      "fuente": "Reforma",
+      "fecha": "2026-11-25T05:05-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOWhtQ1ZjSlR1NzBwUzBLMXFPWTdObzdBTTZzaTdXTUNMNmtUckY4RURGdXVpRThSWUVDZHJNZVpPb2hfMko4ZzlyMU5uLUZHYm83blVLZ1FYSTBKRkhfWTh2TVc0WEtkaE5WdFk1cUNRVjF0ZlNIMDg1VFdaU19oMEVzaW96em5KLWxN?oc=5",
+      "grupo": "A",
+      "categorias": [
+        "desabasto"
       ]
     },
     {
@@ -1298,6 +2169,18 @@
       "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIYWl2SUVxZWpTRG9uMVB2aVlsbVl0OFdmRGlQMTJ3SEdVYUo1ZVVsLU5BX3gyc0EwWkdkdE9oRlV6LU9ibGVNWU9GMHh4cXp2XzNDQmJBNktzM1phNW9jN21MMUNfVFVQcVlJRGlEOVh4YUFvLVFTZ3RvM3djZw?oc=5",
       "grupo": "B",
       "categorias": [
+        "salud general"
+      ]
+    },
+    {
+      "id": "cd8e4cb3e4c6",
+      "titulo": "Gobierno de Monclova invita a las familias a disfrutar de Villamagia Coahuila",
+      "fuente": "RCG Media",
+      "fecha": "2026-11-24T22:52-06:00",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONnk0QmdRX09MMUhoeWM4UHp4bWJLTjNJSEw3bjA0WHhFMGQycnhKVU5Sc1UwSjRvdDVWSWJJdUpmZEFGN1Q2U2lmLXp4emU1aTVEdmtJU3AzN25PUVVRNlVqLTJKR3dXVWlwRGc5NTdEdktwVU41RWVyN0ttaUlOZGpYOFdRZnZTU2VjMEdYUzhpbTVvTWpQcnlFa3hnczA?oc=5",
+      "grupo": "B",
+      "categorias": [
+        "Monclova",
         "salud general"
       ]
     },
@@ -1375,746 +2258,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORDYyZF8wQ0x6bktzcGc0cW13UzI5MHhXa3k1WjRUX1N3ajdwVjUxTjhLblRsNVVCcTJYdG1ydDdCYWRDV1FncFUyOWsyOVJ6NEs4dy1yZkM2M1BPZDk2VUg0Ri1EcDNia2ZFSXAwUEZGNGNHMlU3RmJrQURldmlZYXZPeXlzbUxIOFRJYw?oc=5",
       "grupo": "A",
       "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "b5cc30002ea6",
-      "titulo": "Recomiendan proteger a mascotas ante bajas temperaturas en Monclova",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-24T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYkN5WXBRS0ZscGsweHpBcU5XMW9jZjBBTlI4MkhDZkhaeU5JdHhXUVF4NUZKNTM4WnVDYXZ0aTlLTXY4YXNYcDVXTk5ZNm5tbUl6RUZqT0RzS28tZTlaejEzYkcwWVFLQ0d5YURqbkxaN1lVVkhydUxjRnlBRHowUnR0clRsZEpQQjhBaTBDbzJyajJXLWhndElYZVY4dERqMEFtalQ0WUZqZlhG0gGgAUFVX3lxTE1NY1pXczczaS1XQlRfMWVDczdrRE1XTWFvSFVkTmoxZ09pTDdSSFhYcUVLYnJEQUpzZlhhVzZHY01sWkF4TjkyQllBMzF6ZENCMFo0bk9WOF9IbnRKWTA0Qk8yd0xveXZkUHdqbmNUY0FyUHZ1ako1R25ZSEliMEE3Vm53SmNNU2ZndDhmVzlXQUo5M3NGVDN5SXlKSHJpbFM?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "a62716556383",
-      "titulo": "Rescatan histórica inauguración del Hospital Infantil Campo San Antonio",
-      "fuente": "La Prensa de Coahuila",
-      "fecha": "2026-11-23T20:58-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQm5wTHVuU1pvanF4bm94OU5wZW9tQzlwTVZNQmxFc09rQXJNdzk4Uk5DbWVRdGpNQmcwelBOYzZuYXE3OS1zVVdUbHFyY1ZHSWZqRVZhRmwxRWFyc3p4ZU1Oc3FJR1o5aEU0Z21IVDl1cGMweTlwRnRjWkJldjdvckpDZEVzX2N1eFRMV2ZmeTBUVEI2MkJOcm9xMUFhcmV4anFuOXpxZWluTllsTml3bEw0SklLa0d2?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "3c53cf3e290d",
-      "titulo": "Investigar compra de fentanilo ante desabasto en IMSS-Bienestar, exige Delfina",
-      "fuente": "Intolerancia Diario",
-      "fecha": "2026-11-23T15:25-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONzhqTk16bm5ad09jblhucXk0Rmk2X08xcmstY3d6Mk10MTVSYnk5cy1JVkpMVkZVQnBEV3l4WW1vTmpCRFZTUUxxXy1jMVJVNEdKT0lVVHpVNkNzbDhZVkhnd0FOWjMxWEZPV3pvVUlrQnNOaUEyWFZPODBOZU82SUlDMjM5cG9DcGxQLVFWbGJCVDdlTG45ejFTQ29TR3dSa3B1RlpmalJwV1VqQTBLSVNmc0t6WUpOc241a2RFVlFlZ3BiTDNnOHZYcTRnUGxsWUR6cE1rRDFMbGxZM2pUUEZVUGZFUkRHWHdfeHdmSXFHeVBfZm5ObnZJQ2NXc3FrM2dPQUJoRVQ?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "a380b3187947",
-      "titulo": "PRI propone vales para comprar medicinas en farmacias privadas si IMSS o ISSSTE no las tienen",
-      "fuente": "Infobae",
-      "fecha": "2026-11-23T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMU0yd1VPeXNLeldJWXFZLXBKRUc1VEJkRDRnbFNWanFnWk9fRjFPUVJ1TFQ1TkwwOTJPTE5aYTN2T0tvS05jOG1VdDFfSzltS0VLY2pmbWxyV0JUdVVJaEZaR3c3SFlobnJxbHpkUGhrRURXODFUbmJ4M0FjTlZrUnJaZ0RJZHlzd0pKTG82cURNS1RJMmo0LWRDb0s1bXhMVVN1UGxWcE9NLVFyLWJxTGZGTFJHWnRPamVLMnY4bTctbWdhQm1pUGNvUnExZjl2bGfSAewBQVVfeXFMUEtVTG04Z0JFYnlvZkVTQVhIZjB2eFRhdzRmNlczVUMtYm9XUkg4NERWeGE5ZWlYMFc2dU1GN0RsMV9GVGFOUzhNRTloMW9HU2t3MmRndTJ6SlFuS3luOEZ3OWJNRjZ3QlEtTkJ3MDhwQVNrcTFnQTM1UUc1eGxyb21HZWNsUlJtSmNjN3ZCREQtQWtJMDdtNEtVUnJkWVJBNWgzUFdHUktHaUtsOWRfWmtSVkEwbmFaR242ckJDdDZGcEphUWRwR1dRRjJHaHliSDZGcTdPaUgtZTQ5X2lqY0M4dlJpN0Vtak1FUGc?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "cfc24210e959",
-      "titulo": "IMSS Bienestar destina cerca de 500 mil pesos semanales al tratamiento de pacientes con mucopolisacaridosis en Veracruz",
-      "fuente": "CONSULTORSALUD",
-      "fecha": "2026-11-23T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpY2VzeVQzM0tRMWoxbXVqTm5veC1iSE1PTlFKUEpvU0tZbktMOUprQmxjVWZDTVJPM19PSlRLclY0cWo5WkNNT0RqSjVwUDdnX3h2M25iV3Y0UjVkdEVtcUI4enkxbFI1WHNBNnMwaWFwb2JJeTNTMGdsaDMwU00?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "c1151654931a",
-      "titulo": "Diputada exige investigar presunta venta irregular y desabasto de fentanilo en hospital IMSS-Bienestar de Libres",
-      "fuente": "Periodismo Hoy",
-      "fecha": "2026-11-23T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGtCQmljaEZROW1KM1dkUmxNbG1JU1RkRV9XM1JSTWpoVHBfMzZzcFpmX1ZFNF9tWlBDZUoyYkg5c2pqX3lnTXZoV1E1blR6VzA4WmhpbldVREZMdVNJNzNQUXZtWk1zRzNuYVc3M2VEQ0NDYXJZOGdLaVpSMlV2a1JPdnNfdlg1TWtvcUN1cDlhLWRMUTBiUE9HWms2S0hqMzlpUg?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "7fb128c87fc4",
-      "titulo": "Transición al IMSS Bienestar en BC podría concluir en un año, dice secretario de Salud",
-      "fuente": "El Sol de México",
-      "fecha": "2026-11-22T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTWk5b1pUeUV2NnFrY1JQZ00zb0JvZENtcWVSOVpQdk5wbG5nYzRNQkw4LVdGQl8wMjVfNnRYcDVyODlKejBNTlo3Qmx2YjVneFBOYUd1eV9URFhMSDlwdTFNMjQzRFdWd2s2aE9IRkVLd0xBMDY2VWRXRmt3OFpqblZIS25scUpNV2FQdnlONFEzZnRkVFpMN29tcFZiRUpNQmJvNWZpRUlISFFpVktxLW81d2dDcWRscmZmUUFsX3RxMmlPTDFZSXpKSGZvSTg?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "20e02af5552f",
-      "titulo": "Bolsonaro permanece estable, pero continúa hospitalizado en Brasilia",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-22T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWEtTUprWHRLeXlUTDhNOFZzMXdwUWd5Y1RTaE9henpFRlhiWThCSzFuOEk5NGRsWUtCaXNxVEV1R0NUZ2t4aXFXT3ZNSEk1VVZTUWRlVzJNQUtoSXlsUjJnQUJoTTdZdGo1OUwyM2JzcWVHaHoyXzZJQXVSdGs2NmQzM1RmTWk0Mm1Vc0p3Q3IzWC1LMHZuVXhNY0Y0U1ZjcUhfSTlLUVd0aWNV0gGgAUFVX3lxTE1KeERpcjRpRG8zUHJ1Q2cwQWUyMlFsbXU1bElIZFROTWNhajNnT2o0eG9XdkowdEhDTTludU9kLXJ4ekRLUW9WaFVSRkp5MERyQjdoLVd6Y2t5YzVoUVJHYjhaUHpPTG1lMGZBVmFqb2FTSlRHeDlfbVd5NVkxYV93QWR1cEhudDBOSmk2LXJGTFpRbE5xMFZBMjZLUWczY3o?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "35329a1135a2",
-      "titulo": "Intoxicación por medicamentos moviliza a cuerpos de emergencia en Monclova",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-21T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcEtVOG1jYUYtb1ZncjEwY1ZmTWF4Z0pDaTVEbjhVQVVCQlVGVUZwNFBsMFk3Y3YyUkJKTzN0YkZ3QmRjaVZwV0JZX2dJcks3Sy1PRWR0eU9fSUViTkdjWm5WY2w0QkJoY0ZrN0dERnREUnNUT3lGN2JZaU9LWjQ2VjRNWkRhb29JdTdJNUNRaGdERHhrSm83MEZXTjRxdE5HQ2VvMTBlR1czVWdSTXBnQUo4YzlyQdIBqgFBVV95cUxNckQ1Q25fVkVBb2JWVlI4S0laRVFYeUg5eEwyNi1pc2NqcnZ1bGlSdmpBWWlIOGNpcGJRMkY5T0QyTnVycklkZHp0cV9QTXJMMnpzTGMwa2xuc21nbTc3RzFSeVd6ZTJmbHFISzlpTXFSRzA1M1Z2Qzk2TF8tMm5hblpRWWdBenBha2R0OWc3TDkxUy1ZS3RCQk9SLXI0SFcyR05VVVBaY25Tdw?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "ce797e37b9f9",
-      "titulo": "UAdeC firma convenio para ofrecer descuentos médicos a trabajadores",
-      "fuente": "Periódico La Voz",
-      "fecha": "2026-11-20T16:25-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSkhQX3hoa3lNeDRhR3hfUXdvS1lsVHdJRDBISUpxQnBweXFIdG50WFBoRE9oYXhUdFAxTHNSeUpRVHd5M1c1Z0dpNWRfbVh3enB6ejc2QTBjM1g2ekFXZmZ2NFNuOWRYbUEtcTNrQ3lNZmRHTzRMek1KLU1NYWllY25taS1SQ01makpROV93dDNlREtPRUI3U29Ua1VPQmdjNVZIdWFTejR6LUZBd3VCcVl1V1BJTm83V3dR0gHAAUFVX3lxTFBFdzFyb2FCNGVnTzZ5enM5WTlwV3lKWVIwdU9KT29PaDdyV3dwNHNwT0h3YWVyckRJMnJQbWRpZVJOZC11Q1ZNTjVMN2VQenk2blF3RmtsY2ZqSUZJQjNCRGJGc3Z2bkctempFTkI2RnZZSFZ0SGhmTWFHeXk3Tk1jVzdGYWUxMldwVG5NWk41T1VMM21oaVE4YUN2TEZISTg1aTI1amFwbmotelFSblFJZnBrV2s2MTR2WldXQ0htXw?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "332df870f211",
-      "titulo": "Termina menor en hospital tras pasear en cuatrimoto",
-      "fuente": "La Prensa de Coahuila",
-      "fecha": "2026-11-20T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWGNzZHZoSU1jVTlVZmpZX2xybnRHNlR2cmdhd1duQXBpLVBsV1liODBwbERUZ0EzTFpVMFNyOTFGU2lvZHJPWTloT0xkV0VCZ0l3aXpEZHFfa3kzQmNFa2hrOTdzNVB4dE1GQ1RXYTZZcnRVNWNIWVBIU1hsUmZwendzTmV0c3lZNnhJNFUyV1NCS0Vyd25hNllvc2xYQQ?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "06e27c69bec2",
-      "titulo": "Mónica Magaña participa en glosa de la Secretaría de Salud; destaca sistema de Jalisco y cuestiona desabasto del IMSS",
-      "fuente": "El Informador",
-      "fecha": "2026-11-19T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPemxHdkRYRjl4eUhoZW1wSUdxQmIwVFBieDB5aWNRSlVlQVZ1QjVodmVrdFd6Q2o0dXBwd3p6QmVPUHBJUTUtR0ZJQnFBaGl5N3hIN3BjNGF5cTBBX2xybDV0Sm5WRHZlVUV5TUVUblZQenpXNkxmcG1iZWVnU3RyWmJYVmZacWJpOWhvQUZyd0xYOWd1YkFXMzlydEM5aVhVeHRGc3JhYjd6MkMzSmlQX3hLX1FLUHFGV2l4cFBYdGRCVUVLZ2hCR0JBTTB3M0VfblN2TW50YTJTOGZWeW9jMEY3bFo0aXRyeXpyelBpVmt0RVUtYUkwTFAxenVaZ9IBgwJBVV95cUxQcEdlR2hCZEtWaGFRRDh5Y3c5VEpJRFNpMzVWS0Z2bWQzQWNxUThvbTBYNi1ZQm01OXJla3JpU2FWRHppQlN4ZXpvVUNtcGR5RnhocHZ5WDJubGxWeXlEOHpfS2FLU29xS3VyMkhvd2c0OG9yVzZNS0tPT0trUVNkWDB5S0kxSWxtaDA3cEFJT2dDYU5od2pKWDBmUUI5MHhBbVFzTkJsbjFnaTQxMVhzVlFkUW1FcHRDVHh3NjdvSEpvZmc3QjRDOUhjelJXTVd2QnpvNHFSejRNZVIzSUs0MVRweW9YWnB0ZXhqWU1BWmFxNkgzVHJ5R3d4M1VrOVU2Ulp3?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "a5ca5d80f4bc",
-      "titulo": "Descarta Fiscalía negligencia en muerte de bebé en Monclova",
-      "fuente": "vanguardia.com.mx",
-      "fecha": "2026-11-19T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNamxjU05NR21USlIxRTlZdDllLUZzeFE1LWxBV0pnVWsweEgxQXpwVjFTVkZKeHJyekNzMFlRSi1YV1ZaWUJ6WkF4R29tNUFsOUdMUXFFNDdUX1N0a2Z3S0tlYVYxa1FxV0NlcWVVWm1pS1d6U1F4b0NMVU1wQ1R0bm1xWGxmSHBDMjl2RjVlQXdxNVhrYjloaVBHa1d6TzVGVWduaWxDQkh5QlRpVVhhbXg2RzE?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "46cf53cdee2d",
-      "titulo": "Exigen investigar muerte de bebé de dos meses en hospital Amparo Pape",
-      "fuente": "monclova.com",
-      "fecha": "2026-11-19T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uMGhiOTdBdUlXaDJEbDY3WHlwTU5xQ2NuMG1jbjU2c3RDU0JwcXY5bFFEcGdlRmRkbXpjandvUkFxWnREa1YtaXRTT2hob0J2UUo0cGdhRE96dGU3MFlfSQ?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "62885019ea91",
-      "titulo": "Veracruz destinará 800 mdp a medicamentos de recursos del IMSS-Bienestar",
-      "fuente": "AVC Noticias",
-      "fecha": "2026-11-18T14:51-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWnB3ckVzYjMyR1E3VWNHckJJUDAtVkhmM0ZHajZvclEwOHd4Q0cyTFlyZFJUaE9DeXpZT3hjRkdwQjduSGl1WlVFZ1JJNlZ5VmhxVmI4MGNxcWpvMTdkNW5FV01kbXhfdE1CMDZsOFlSYkdyZ3oyaU83RWRYYWtPRDdTbndMQ09JRjRmT0V6alpKd1YyVUp4bDBOQld1cFUwVlZpd1FCMTJQNDQySGhpaG41YnlycC1mNDJweE5VLS16S2hqQkJ4OWlsYmlTdHVmQm0zaDd0a2VIdw?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "d3021de9d289",
-      "titulo": "Malas noticias para pacientes con TDAH en México",
-      "fuente": "Su Médico",
-      "fecha": "2026-11-18T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHBBbGFtX2RZbFFjUjEzdS1HVjdFSkVRaUZyR2lrUFFXVVJUOXl4amxlTk5LX3VYX2YtWGRFbjBNTDRPc0lCbFlQQWJkaWpOaUV2SnVpY0cxUzJaWDJXZEhwY0lzRkNGTHRHQnh2WUU4eDVjUW5Eb0VMcll0VzQzUHZBSVI3cWVzVEU3Ym5kTGkyMzloZWxGTU16YzR1Vnl0LXZ3MS1R?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "9e88dbe97609",
-      "titulo": "Desabasto en el IMSS Puebla obliga a pacientes a gastar hasta 12 mil pesos en medicamentos",
-      "fuente": "El Sol de México",
-      "fecha": "2026-11-18T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVmlZeFFCSlVDb2U0MkNQMU5fenhkdGFKYUFRZmp1aGZHa1MtcnVMVFFGcE9Jejk2a05DR3F5YlBLNDAzbHg1Z1k5cHJzeFZXdjlYdEJtRVJmQ1BueVBYR1BfSkVsdWVkdjBYTVpjUDFUdC0zaWh0dHZ6MlgzNHEwaDVmdDBQZHh4NGVLR3dFd3hTVjVxRUFGNWd5ZjZScFh2cUh5WndXcGxwSHBSTTVpUVk4NThuMkJfS1diM2JyRTNaamNxblRFRlBwelNNc2pnUklaMw?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "ad7bb14cd728",
-      "titulo": "IMSS Puebla no ha surtido más de 40 mil recetas de medicamentos en lo que va de 2026",
-      "fuente": "El Sol de México",
-      "fecha": "2026-11-18T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdWdRNURQdnRBT2R6bEprWkIzNzZlQmNJUU1wRnNXRURBcldzQUwtRWhmUmpJSDVGdk9WVlhOcmpBdXNKUzNhcUVlSGNDUlhsVUVnUEVsaWVRWGFwdnJ5WUNRRXBzTllUUlNmZUxqUXJGQUhiVWl1REVKLWpSSmxWUXZ1WDdFYVc2SDZOc0xDMXJYMndFV3FleHJBOEU1VUdycTlZYzQxcktCV2c5Q01QMUVMeERLNWNLaWhLZGZDNENsd0ZrRnZPVXZsbDg?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "7d0956a9cffc",
-      "titulo": "Sin medicinas",
-      "fuente": "Periódico AM",
-      "fecha": "2026-11-18T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15SHE1SnFCMDA1V2phYTFWdy1DY2pTM21NZU1YcVJwN1FZMEIteXZsRjZJMklmdGk2MFdLWjdGLWN4NmlNZDhucG1QQ3NqVEVrTnRoRUU5ZWVRMHgxUU5aQ081TE1fakRTcXVvZE1reTR1dXgzSERsVA?oc=5",
-      "grupo": "A",
-      "categorias": []
-    },
-    {
-      "id": "b2942e9b87e5",
-      "titulo": "Investigan muerte de bebé en Hospital Amparo Pape; Fiscalía descarta inicialmente negligencia",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-18T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYzhXcjlTV1ZoQ1FGTHN4d2FTS3FLQ2J2TUdraTRycElKNnR3ZFU4UjUyQndHdnRmQjhoTUVlcUdKMU56Wml6LXQzaW5mSllWUGRXRnhvcTRheTE4ZE1mdmQtcnd6cmlYNmFCZWhSUXBEZ2dhRmNUMU9vOFNneWdVZlhDRUZ2cFNrUlJ1TXZfMGlUVWx0Yi1sX2g0eXhsVC1yMGo0ajlVTERLLTRHR1E5UWZ0SFdFTnNzcmZhdDRQNS16TmE1UzZOcG9DMXdEQdIBwgFBVV95cUxOaUVQTG1qUVhVa1FOLVhwc3RjaGctLU9Vc2tzYjN4b2dZN3J2anhvMHpwZVZFSGttSmtKODR1WTRQcEZWSk1Sem1DWEZvc184TEdjUW5yVjNJamRpVlAtUExPR3Ywb0pGMDZGWExHbWJtQUNhTC1SUEFYcVRycjVCQ0Vqa2szYWR3c0s4S0ZTZ1ZNR3hkNTV1RF9xMHM4amxMZW5DcGp5S28zUlB4ZHZiMEhfTVlfODlwekhJQVV5eC1yZw?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "a8177fb1cdf6",
-      "titulo": "Sufre crisis y saca ‘navajota’",
-      "fuente": "Periódico La Voz",
-      "fecha": "2026-11-18T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUZjQ3FHaF84WUJBWUd4aWRpZkN1ZHNERDhPbVcxdFVqWTFCWUFIUUNxUEs5cG5RbU02LU9kM1BKWnl4QklGVzRfN3V2eHhtQXFIMkY5RVlpd2V4eG9MU3FpemdqTm5XUy1sWjJpWUVRN3cxWWtnRk83THVqV1dqa1J1bmgtM1I5UnVNa1A1RnV2a3NkRUo4MTBZSEdtaC15SU1YN3oxUETSAa4BQVVfeXFMTThodTFVSXlWbVhzei12LXhhYXpWamQ4NVM3TnBQbEFBd0hlaTMwWE1GN2JvZG9FbXlOWUFXMWhNZXV1X1d0bmdkd3hKeTNmc3VHYlhndFF5THFQWDZrNWk5eURVUk00YklsWHZxUU9kOWZPTUR5VDI5ZGxvTEVpN0h6d2MtT1VJNi1sYmxweE5TQUdCUE05NDlpeFQzc1haRTBGQUVpOXRaempReFV3?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "90d02ef355a3",
-      "titulo": "Muere bebé de tres meses",
-      "fuente": "Periódico La Voz",
-      "fecha": "2026-11-18T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXB2dTU0Y0FhUVBTSW14UXJVZ2ExRzBYZFFYbHJqdHNXVmZlak1uZkpWT0dmd0pRYjE4MXhtR3p0OUV0WndFeXJkMzF3clY0UGZPLUJSNzBDcFNkQTE3QTlqZ010elZHSWxkbnJHd0xYaDBTZVNyUzFDaVRrZVJxQ25PQ3NpX25nbGpwX0czMVJDTExaMWF0NmZ6anR0eGFaNV9ENE0xWklWd9IBrwFBVV95cUxONDdKRFU5OVZhT3ptOUlodVVnRGtxaVlIdXR0aWpneFdzcjQyVk93X0dDZ3J0OEtlcWpxc3BmX2gxT2pGMzNSbi1walVRV1ZuZFpuY1o5TjhUdUhBQjZ3MU9BbEZmVU5aY2RIT0RVcGtVTDVWdGIzTGd2STUyaG5hUW9lXzNFWHUydzJwTWdZUXo3Nl9nUzVZeEhPTnh4YlFxUTRoRDZZMnpJWElTRXUw?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "dc7482319d76",
-      "titulo": "Personal de vectores realiza termonebulizaciones de las colonias El Edén y Haciendas",
-      "fuente": "El Siglo de Torreón",
-      "fecha": "2026-11-18T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUXh1MElTVlVVSVdGQ1hja25rVWN6dmFmQUNXaDAzZWlhNHl6enhoQlY3dGZScG9TNTB0UzlLOHczNEJHOHN5RlkwSTR1bW9kUU5fNzcxV1BLQU4xcEdIUHJMSVY3WE4yWGNLR1JGamFfX3MyM3lRSTdwaWJzWHlOXzBxYzE3QXRXc2lIbWNVNWNwMmdNdVB1WjJsRGRRRkNEdVRzYmhFejBJYmstOEZuNm5ibHlVMjRpMEc1b2xNR3JFaDVYQTdObHFXWWZtMGh4cmhGemNn?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "3742c6cecc51",
-      "titulo": "Crisis de medicamentos, insumos e infraestructura también golpea a hospitales psiquiátricos",
-      "fuente": "LatinUS",
-      "fecha": "2026-11-17T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVGJ1UERoWjZBY09pbnFISGctQWFURno4dTJLNmZlTFpYWk5UTnZTaE1KWUJYcVpWWWpzcFQ3WkQ5UTVVeE4tU2VGai1UWnBBQVVSdFBhNkZUZmh0OWx2eGVzQmFSRDNkY29Td21KSDNQbTFOQ1pOQS1QZWRrNHJPOFVENlpiSDE5YnZwcm1nNkVFZENpT0lEU2ZXeGpWVFprQkZQd3pVMExwRU5FNXZVZEJHNWxhM1EzeERFYjRwM3ZtVmxVZmdkSkZpQ2ZzcnVpX0k0Q0ZR?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "0ae4b09e38e1",
-      "titulo": "Auditoría detecta 13 mil millones sin comprobar en IMSS Bienestar",
-      "fuente": "Los Ángeles Press",
-      "fecha": "2026-11-17T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTMzeVczVy1jZ1h5T2pFWGQ2eGVHa0d1N3hZRDFjdm1LWTk5c3VVc1JOMFdaR1B5cFg2bTFqQjZwaG1BQnB5UWJIVVhERVpmblI1bEF6Wi1hU2FZLVphaURvcjhPUEotR1ZCT1dwYTdYR1BLNjROendrSHlCWmw0Wm1POHVZcC10OUs4UXdiQ0dYU0ktckg0bmpQZXhpdUxHaGhGMHlXNHhmMGZocUNzR3pIaXdUaS1hdGc0S0tTVzZSZXJ2dXlFWkJaZFE?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "1c798240ceec",
-      "titulo": "¿Te faltaron medicamentos en el IMSS? Conoce cómo reportarlos en línea paso a paso",
-      "fuente": "Récord",
-      "fecha": "2026-11-17T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdXdqZ212X1YxWXdtR24waEpvQ2lrcUFESHJBRjBISjZJQ0NpN3dXMjVvY2llMjdwNUNET3o4UHl5SjNwTE14cGszTjJEVFMyMnlmRVRJZ3hSMlhhVmlaZ0Y5WW1ET3YzejVSeGZJT3RHVE5kRG02ci1LY0Y5QUxjcDkyalhpdlY5NmROakw3Y2MtSmdiYmZ1SXlERmlzVzh4SVNhY19ObjhiQno5ZTdXR1dPQ2tTTTZIS3UwUDNfU29hQWhqUHRrX3Q4cTByTm9P?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "f0a457045b6e",
-      "titulo": "Fundación Bravitos de Corazón entrega apoyo médico",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-17T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0xPMm51MlRyMXVGSG9QcFB0V2VmdW4taDAtWjdUdFNaeGszam5KOXpDSXl1U3NkSnJ4ODQ2UVozaVNNTXJwQ2FJaHI1YWNqTTkyN2FCa3Q3OENvV0JEMGZScE1VRW0wZnpkTEJ4M1ppSXh4ZTg2czlpcnJBeTdMOE9EVTdna09xOWgzczRQMUF5RVZqdFHSAYoBQVVfeXFMTVdMOGdRSUxPWFM5bW1MSW1wMGwtT2pnSklDZ25KMUFFV3otaXE2aUhSczNnaGpDalNEY0UxdkZzX21Nd3FMY2RGV3ZXNTlSeEp1SjUzNUlGQTJpY1FIanR3UDVOeG9nejJqWWtwUlU0Vloza0Q0SzZlbldCY2pHVnBPTkZRXy1YeG5B?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "4b004bf53947",
-      "titulo": "Desabasto en IMSS Puebla: proveedores incumplen con una de cada siete medicinas",
-      "fuente": "Puebla Online",
-      "fecha": "2026-11-16T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVVLYlV0cjFULTRrQjJ6WEVncXVsOE5KTjhmMDlwUW9mNkpuZEQ4OUd1ZjIyZnJ6VnZHTkRxQmY3ZjNyWG9pWWxjMG5VbHVFaW4tQmFTa1YxcVB5Y0xRcUViam04Z0Z2eG85R0tuTmU4djRCZVE2VGRXeFQxWjhtYjhrbkhqMWpYbUZJODc0ckducmhFNTU4NXFheDVrNlJBbXN1LVRqWktuLVdOZXhnTFlVd3JERGl0cHViMVhURGhzeDhYTmVuZXZ30gHSAUFVX3lxTFBYeXVsdGxybFFGdU9PZEJWeTNUWmxoTzZGbmFxYkZHVjlKYjFPU2x4Q3lISWNaclF6RnRXNlVDbVJzUXp2ZUdZcXNqb0E5T2M5QWhmZG9QVUpCRXU1Zk0yemtIUlRRMjVLT0c4UEFueUZEUWkzNWl1U2VPbXlQcnA0Z04tSGUwTk1oT0Q3SGxlZVNwa0Y4UnNQRFE1d3BGRkEyTWVUdTUwTGdxWmdTRWs1V0FCYk5TTHBnUERmMjQ5bmRxRTJ1OHU5cy1MWTNaQ295Zw?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "120d3c5a1b48",
-      "titulo": "Veracruz tendrá plataforma propia para controlar inventario de medicamentos del IMSS-Bienestar",
-      "fuente": "MÁSNOTICIAS",
-      "fecha": "2026-11-16T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUldhWkFzaHdhZEx3MFo2R3BWRVJYandPdGxqdTlTLUhGa1ZkVVlwVGdmMzJEeUtWV3dzVXRzUFZoVF9YaGxyamRpMWNnRUJseVg4STFhVDhOMDVNSDBvbzllYWlCRDJ5SGNvN1lCU0VPa2RKNThRNWRuNTBQU0Z5T3RaeDNrU1MyWUp0VHZBNEVhUUgyTGdJbGtSakJfeklldXgyZGhhRUpub0hRN0h3dTdGbkhrc3ZzLWtONTRlRQ?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "b4f3e786d54e",
-      "titulo": "Pese a denuncias por desabasto de medicamentos, proyectan nuevo hospital de alta especialidad en Puebla",
-      "fuente": "Contigo Puebla",
-      "fecha": "2026-11-15T21:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ1NlbUx6MW0tdnM2TDlOejVLSlQ1bWpPT2oxN3VGV0NKMWtkazVEVnIxZktzcXMydmJRRWQ3TVNsNjhsVHVPd3RTX2RuTWJnV0pwQ01CS1FoVUdIdFFEOGNWQkZZMzE4ZTByb1kyV2ZhbU9PbFBQYmFOMlFaam9pZE9TVHloNnlGZXV0dFpYVXE5ajhjWV9idTdjby1FcFRtbnVRbzl4anhna01VY3FnRXl4NWlyTVhOX1l6UFBvOXFJbkJENlVJeUZBYWtKa3RLemJHQk9n?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "ae119d114452",
-      "titulo": "¿No te surtieron tus medicamentos en el IMSS? Así puedes reportar los faltantes por internet",
-      "fuente": "Infobae",
-      "fecha": "2026-11-15T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSkpKLUhYVGN4UFhBUTQ2SmhVM2g3QkJ2QlA5cEJVdjFKMFpCaGFVNTZuRGlJbnhNWF9JRnl1dDZOQWdhdEhTSW5lRnp4a0pXcVNiREZtaGo3LW45d1RhY3hnQ1kxSWZOdVVlakRaa1M0MHpXMEk0WnFPUVhNWVZmb2FuY29kNlVrTUlrOTZuc01vaHgtLTExZXFYbkFvZFpXdEhYUTNHX1A2Um8zMVIxZEp5Y0xDN1NxNXNQVnhpWmVzWUNXRDJqdWZiMWpsd9IB6AFBVV95cUxORGtYV3UzZXZ3NHVSa2xqQ192TFBJMDhfZEpBc1dOa25Gd3NLMzM3WEhaUlNaeUVIVlhJY09jU2lpMXlHVTBiT1U0bEJhb1hmQk9QSVkyOElYNjFETE1MemVWY0N2VEpvc3M2cVpGempsam9CRUZJcHJaYzZsR1AyazhLdHhMemJjX2JDZWR6YTZNVUZTSWs0M3U5dl96SDRLb1NDQTB4MnA3U3hoTWRhaXNCZ2RabHI3NmhwQU5RbnZPdVJaSDFWSXZVRDBNeDA5V0EtLTE5MmEwZmtoOW1ncE8xd0pFQUhE?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "43f650a5b72c",
-      "titulo": "IMSS-Bienestar reporta 96% de abasto de medicamentos oncológicos en Puebla",
-      "fuente": "Sucesos Puebla",
-      "fecha": "2026-11-15T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZGLU1iX2dHcWdzVk9Sc0d1X0tWT3B5VTBUQktHWkNXUnZoS1RlcURFcHhpVF9MMFpLQzNqblIwV0VBSnBfeGs1R0hUMHMwUVhPMzZqVjBFb0M4YV91cjA4aExuQWI3SjFMT1ZaaDhZNGJpMlBtVWU3aXVlaGdLVDNoVUx6eTZGQWxJZDhVRGlIMGlEZkhOX1QxSzNYOUZva3c?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "47b317ab3d71",
-      "titulo": "Unión de Farmacias propone plan para resolver desabasto de medicamento",
-      "fuente": "La Jornada Estado de México",
-      "fecha": "2026-11-15T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbFJSRy0tQmNBNnlIMFp2d3pBQnZrcHpnRy1zbnFFNEczejRPeGg3ZmVtb3ZuVllMMFZZVzVoTGtRU3N5S1hIbm5jME50UjVKRUZtMU9zMWRHZk1fUlcxSlVxTzRxeG94VVZOVDRDbDYzV0tVZTBnSzF1OWF1MGxHeUd5Z0JfbHZ5WnM2cVJMR3JWRmVQY1dCZllQT2hDNDBlejZodHR0UnUyeXc?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "750f40420745",
-      "titulo": "Compra Farmacias del Ahorro a Benavides",
-      "fuente": "La Prensa de Coahuila",
-      "fecha": "2026-11-15T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdTVSNlZ0a0swclc0ZGxqalUzUV9JU0ZYeWFaZkxYb3BfaDhqX3RFbGc4Z2d5ZnhNNGQzMVBXZjVRUHg1Y2NkaW92NFBfeUE2YmJQdjNCaW5Rc1ViN25WRDh0Rk8yd0FwMVN1b2xvUTViNnRZZEx6MHRjcHM0NzAxREszbDB3RVhqcTNPOExR?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "eeb36666ce9b",
-      "titulo": "Aprovecharán día festivo para intensificar fumigación en escuelas de Piedras Negras",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-15T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWUJpd05GaDNOZktJckpUREpKakh5cWE4TVNuUGE1SjgyQlg4b3gxc1ZtcFFlZzJhcXZLbzBydDk0MGIwR3U1dEVhUTc3ejJyTUJEaFFCOVlhV0NlMXdLV1BRaHFsdkRHR051aUc5NU1vU1lrcnp2X3h4ZDQtckRsYnc0YVlpMkRpOXY2dDBKczJkQ1VWcGdBams4TUdkbS1iR3dIY3BFX2R4Y0dwYW5kVUhHN0F6MGwybGV1T3RpYmN1QdIBtgFBVV95cUxNdHlWeHlJOGd4cW5tR25UUVozejNmR1BXUmtUMUhpWkxGeHA3VFdUX25nRl9ENEh5bGZ6OFNEWnNjc1RHOTVyMk1UQ3A0eWxZU1hmSGlhaWlZRkI4Znp4a0RKRTBYNktqZGRGTV93bkhVNFJqNmxxNmFfNE9odFhSOWtKdTc4UE14Rl8xRmpaa2V3RU15MzloMFRlUnJrMnlYODNvMGxGdFlVM0NUX2w4ZmVrUlV3QQ?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "7e48ba5b3cd1",
-      "titulo": "Proyectan aplicar 25 mil vacunas en la Región Centro",
-      "fuente": "La Prensa de Coahuila",
-      "fecha": "2026-11-15T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNE5PMU9iYTIxWkVNNkNmV3VtS3BoUDFOMFJHc1NKaERwQVByd0dRZEpYbk50cnVWUExnZ185UW4xT0l4aDRuMFhBMkdsZFZlLUtQS0dGQ3FYUDU0aTlrRy1hVDE2OExqRWhJRVYyRzB0WVQ3dVlIZVFSZERvbmtPZy0tWVhOeHFrRDFIOTlfQVFBSmxIOUVveHJZVUI0Qms?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "c50cb4e2841f",
-      "titulo": "Repuntan hasta 50% consultas por enfermedades respiratorias en la región",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-15T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNODVxNXVVVE15VHluTm91TWhHWmxXcnYwU3g3UDlrQVdMVjcxeUw1X1ozdWdKN2YxMTJtNGx0YXJhS216VHYyeDEyRWdtcXRsX2xMaEUyTnpUY2l5eGVvMUJCR0QzRHNiTms1a1dESE92ZzhtVGM2OElsV1dqV2N2MUFPNE1XSzdycHB5R0xuSEJxNFJGbjEwZDhCX1N4eWFCSXhHM3VyMzVBVVFZSmloUFl30gGmAUFVX3lxTE9YUFV6WmZzcHRqdngyaEM4R1JXNWJuMkhFN0lDM0ZSRG9iYnFxbk9XR3ZyNlVkS2pTSFZDZ2t2NkNMdUV0cEplbFJNeWxGaHdJcU1LVi1BQlZDd1pxYk9HT2ctVEpNY0V3SGdWczFJOXoyV1B0SklXc0Vtd0lCVml2VkU3RnU5ODlEU0RkaTVFVGdSN2dtMmQ5ektBbzFzY1RnaWttVnc?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "e6846f76aa95",
-      "titulo": "Distribuye Gobierno de Veracruz más de 19 mil medicamentos e insumos en ocho centros de salud",
-      "fuente": "Gobierno del Estado de Veracruz",
-      "fecha": "2026-11-14T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSHRNUUg0V2dOSWExWXBCV0NUOEhabnZoOURPYS03Zm1lcUVHOHQ1OXZGNjQ1YV81aHBTR2pxODUzMzdYN3Q0MTNiRTl4b00xRm5Wdm52TTlpblVDaDdZV0dES05RZjBuTm9UX1l5RUwwZ2xvY092TllaaUNhdXFLRmVuTDVVSnBMZTRvc3NUZTdZWlFTcWV3cmtuMGtoS0xYclRLZjkzRkk0Q1JESS1reTFBRk44MURLN1VsMEctTWtQTHU4WTNVc0dnT0JnQQ?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "f7cf705cd3b8",
-      "titulo": "Instalan módulo de vacunación frente al Hospital Sabinas",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-14T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaFFaN3BJLWx6OEdVbjZEeWI5a3dReDVzRm1OdnE5c1M5OVJ0VWRRRWpIcFdWVDBGd01iX1FtdnMtRlZ3VDlsU2s0bFpTVDlobmdkZm5GdE9tNmExQkFqS3Z3R2ZNV3pZOUNMRVczSGZyUC1BWmRMMWpqVU9VWF80M01KY3IyUlRFYlVpSkZlVFBEQzFMeGhCRGRfVl9iUdIBkgFBVV95cUxPaDJCT2lZcUh5V3N1UE1rWnp3Mk9OZHVDTk12dEVPc0JOeXFkZVhQaTVYeUIyS2lobURqT1RROE9OdXgwcVJmNjhrVE5Melc3dW5UR0xSR1k2YWluV21JeFdwUzZlb0ZpbGM2V0lFTXA3UjE1MTBLTnlmTE1vRUg1TmpMbk9pR3ZJdUFIOTRyWlpSUQ?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "89518bf786b8",
-      "titulo": "Reportan cero casos de dengue en la Jurisdicción Sanitaria 01 de Piedras Negras",
-      "fuente": "El Siglo de Torreón",
-      "fecha": "2026-11-14T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnMwa2VGX1EtTndOeU80REJaSUtydzREZXg0ZUxYUlAwX3dYMTg4WTBIWm9FQzRfNFZQd1ZKXzA4ZnF4NVBieGNYWHhUeUsxNGNEQ3FFTTVjTU5QT0E5SE4tWmIxRUhaMXR0UWNIam4tdklRTjA2R3NvLVBKSjRLTmJ1czZZU1pjZlEyX09JTmJROTFsSTFINGh2X2dYTlhzMW0tQ2FObF9jeHBEeklDOHJTTWVYQWEtUnpTcGdJTWUzN3hMYXNrOWJXVkdFQQ?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "f0c2c90554b0",
-      "titulo": "Diabetes: alertan sobre casos en adultos jóvenes",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-14T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnVQU2RtVThEeTgzLVQxdl9la0t5V1hpeDRtUENBZ3FOYk1QcDNHX0dySU5YY2NxeTliSU1DUHhMVy1SdnBfdktHMUx3c3ZzMGdUOWlyMldQRy1wTDN5TF9RT2pfOGZHQ1FYN19oUV9KbXdMa0ZSdFB3cWV3NS1obHhLWXVRSmdnOWt2VWdrRlFXQdIBhgFBVV95cUxPNXk0bkZ5WGFXN3hQOHRvczVJLTRHVlZSUXhkYTZIQ2h2RWcxczhPT2UzTEE4N0lNX3MxdXBGTEtwOTdVLTdBLU1MQUFrNHB5R2tkMllVc0VHZDRWamhLM2VmRl80S1J0dkVhNlktbWtGQkluTlZNeHZLQUJ5S0JNYzBvbWItdw?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "alerta sanitaria",
-        "salud general"
-      ]
-    },
-    {
-      "id": "72ea13461990",
-      "titulo": "Esténtor Politico – Al desabasto de medicamentos, se suman irregularidades",
-      "fuente": "Primera Línea",
-      "fecha": "2026-11-13T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS3dJMnZ6d2syN1A1Q05QOXo1Ulh6MThtN25IWGxhVDlYWHNZVFJrNUFaTjlGV3dkNG1Qc1NObThUSGhPOGxpSFdRZUNvTTUxakZ2OHpqTmpMeU1CSlViVFVRZTEtLWM3Nlk3Sm90NWhJdHc0VlpIUTVvZWs4bXBrVjcwdEp5bEh3azNLLWE3V0psMU1qWG42dFN2bTdmeEhLaEs2eTJSbnJSallOSUVxSg?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto"
-      ]
-    },
-    {
-      "id": "c3502c43d865",
-      "titulo": "Supervisan avances del Hospital IMSS 51 en San Buena",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-13T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOem5fbHNKcnczcDNOSjNfSDBBNUNkWDlyLVE3cklabG9wa1pKSFpZMjFWUGpuci1WODNTSUMxOVJvWlhadTN4VWVfc2szV0xhT0lLMWplbldnMmRBcEoxSVg4aU42TnJIREVMZ3hPN21FNjBFelV4WHJ2Wk1SNUxZOGVVa3RfRHJ1Mk9yekxOeFBPeXRHcGw0StIBjAFBVV95cUxPd0dhNklQa3hxa09ZNlZrR0RFZUdBTXp4NjFVYlZ2aktsTURGNjAzSTFkNEt1amxMNFdGQjBka1d3Y0RxQXVuNFpLR1RUcGxnRF8wb0d3SHBPVnI5NHdKeVZma1czaVhJZ28wLUJ5ZWhGYzdRQVVNeXMyZ3lIRzBlelg2WC0zQVR5RDhoaQ?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "2f334e9c9b78",
-      "titulo": "Marchan en Monclova contra la diabetes",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-13T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMHBOdFJmaXYzY2xxVFY5VnBzY1h4ZDY3N2lrNkRzTEprV0N1VS02RnFFU19feV9tT1NIbk1RS0tVNGlWdldUd1ZONVhsSUVkaE1jdDFmbXp5dnV1WmctdnBOR0QtWEdJR1lSSXBuRXNNYVpycWdIejh6Mk5TM0ZKaThJV3o0Z9IBekFVX3lxTE5PRENZZy1USmVTZmtsdTFaQVhHNlNzQ1VRdUtyU2NOb1IwazlzckZwbzFCX2JVQmlnZEdXTERvcW5WdXlPdjB5bE9sVlBtUmx6c3p3eExpei1HdmNlN29DVHVxbFB1bUh1a204ZHhBN0E0aUFtVVVxVkh3?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "2f8e2ba32e6a",
-      "titulo": "Enfermedades transmitidas por alimentos: siete medidas para prevenir intoxicaciones",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-13T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQanNNZHc3ZWhOTnI5QnF2bkN0d2VKQnhmR0dpM1JEc3hKbk56bldDT0ZCMGpVcTdOd2RsV1lTeEhMRGNjS29PQllNYXprZzJlLWhQQVNuSVpfaHNZRFZuZ2U2RFM4WkxrUFBjSnFLX2JHRVpaUlBqMDdLZDEwQ1FUekJLcFhjZzVJWTlvdWlFdDhCZGREaE5BX3hGVDFuWHpBSHVTTlhzTXJQMkl3ZHdlcVd0RXFYUlhGVWFqNmg3RXTSAbQBQVVfeXFMTmRDWnowMXRRMURBV1A5S1FUeUdiTmRJbnhrOVZ4aFBaWlJuYkFEZ1hmZ1N4WGhpdlVDalJUaG1CQ3pMbDNQcXQxYWV1dVJMY2o0azJXeVRDQ255MWprelFBZUg2R0JTOFFGZ1BFQ2tzYWJwY1l0ZkxhWlFjekx4Q3hUdDNTR0NWal9zQW1EVC10NVVnWldsTEJEUl9EZ2doc2tpRmFJdy1KamZFeTVtQUJhTWIt?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "c7db7c7d0e34",
-      "titulo": "Anuncia IMSS-Bienestar 243 trabajadores para Tlaxcala; derechohabiente denuncia cirugía pendiente y desabasto",
-      "fuente": "Gente Tlx",
-      "fecha": "2026-11-12T11:16-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMlFIX2RGV3NHSDhIeG5ONi1mNXJMc3ZLNnJSVEFXQ2Z5cE94anNFdmt2N3BfSEE2NElSbFVPY3RlbFYxdjJwRGItUTByd3ZEU09CMlRSNVFjcVVldFhoT2Vna0NXUTNpdHdJUUctOW9zeks4MGsxOEpTN2NPT0Noa2x0RGt0T2dDMmhDOXFVZzU1SElXS2lzeVctMFFjQm8yVWlQMWhXUFRmVmwxOC1zdG9GRXFmZFRsNmZqeHB0N193bmY3RUFWV1duaFhLN3ZGY2hNMW9zSHNuYmRN?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "c656014d6d21",
-      "titulo": "Coahuila invierte más de mil mdp en salud y mantiene abasto superior al 85%",
-      "fuente": "El Siglo de Torreón",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYXAxdXpTWDZKUFNBa1NoQ2V4N2RkYk04YTZ3bUpYRVJyY21PMWExd3FhNzdTbHlUTm9VSGRPTjY2MjhVMFBEcGQyMzVYUzdoc2Z3WmNtQmNXVDVnRG9VSkgzMGNTOGU1ekg3SUIwS3pSMHhWc293cG9lS296ZEtBTkRqQ29PQ1Q1bTl5ODlxaEJZcWVGa0RiQVBQX19xS2lDYkljdm53NU9vTWRPVFJ3QmZDSWQwSllSWThmbXZGLWYtU0d1Ri1r?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "df08cc193b2c",
-      "titulo": "Reprograman suministro de medicamentos oncológicos por desabasto nacional",
-      "fuente": "El Comentario",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNRFU4NG1LV1BLLXlscjZ1c2Nrem1kQVVMVVZGTjdiaF9EWUl1VDFQMlJwb1BramY2QTFGeGpYTU9HV25xbzI2bWhDaEhMMlU?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto"
-      ]
-    },
-    {
-      "id": "245f5dea2ded",
-      "titulo": "Hay medicamentos y material de curación para abastecer hospitales de Veracruz: Rocío Nahle",
-      "fuente": "Gobierno del Estado de Veracruz",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMGptTVZEZlZITDhiYjJNaUt6bDRGMHR0UW1QZWRnYVpWcFQ5T0doVDZWSm9NTnFMb1NzbXRiTkhfNlozbUJuU1M3bE1reHE1OTI4OFhTVWRCNDI1WXllQ2JyZWJhQjBWSGF1ZkgtTnRLQkJiam1rV2xlaHlMbDJMVm1JanpvRkZudFRPSi1DZ0xFcHgwWUROUjVYZWNGYnpiRTNLZ3JyeG40NFVYbzk1RmNHZEpya3lVZHpsSmFRbmk4Q2VDNERJbA?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "d06c7f6cc35b",
-      "titulo": "Participa Monclova en foro nacional de ingeniería clínica",
-      "fuente": "INFO7",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU1MUHl1ZlVuRGgwYUhLS2N4Y1Vjc1JLYmNPbEVIZFdjbmY2ZkJwV2pZU1RadWswS3FzVExheTFsZDBfWTZia2JnQktuQldjdnVzSEFEYmw1NUdvaXAydXpCVjBrYUhLUkxjSTYyRGJWNlU4NGpoNWRHTTkwQ0k1OGxLMnNXdVFoU3RHZzBnM0VkWW1wbGVjYW5KdWEwSVk?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "aeba20f02c56",
-      "titulo": "Monclova fortalece la formación en salud con el Primer Foro Nacional de Ingeniería Clínica",
-      "fuente": "El Siglo de Torreón",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTEFST2FYMWFCSmZrMGFsUjEtS0QtRmV2eUJmTWx0dm95T3M1d1d1XzJ6ajZEYkY4VFNOTEhxX242ajhCS25UdUFwT3pId2RfUGhSNHhUajF1bmR5dVl6TWdzZTlYMlQzYWs1U2g4TjJOTU9SdDlaMGNmTW5CQ3E5WE9ES1ZORnhpTGhEMWNObm0yVG5LQlpCd0pkZy15R2JKTUwxMmxjV2FJLUhFSE1DUUFMalE1WjIxUWV6bkdmMDdhYVpxUmQybG9XX21WT2hfZXV3VzhMSEltQnVX?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "c5fcc2790765",
-      "titulo": "Arrollan a ciclista de 61 años al salir de centro comercial",
-      "fuente": "Periódico La Voz",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazRQWngwX0RpbmpNdk5hUnAzYl9uMEpLM2N4Ujc3OEdvUkRGX0VtMU5WbkxPMHJzSnNsRkNZRnNQZFhRVmQtcWpEYm5jbUVjWXllUml0WFdnRXRiRC1TYllabndRMEJVbnNPbXNtdmlnRWxrSkpjdk1zV0o2NWo0bTZHX1FmZ1cyOEZsV1M0aFd5VUlSSk0tSnJXMU1RNjhjV2xIUkNXNW_SAa4BQVVfeXFMTmJ1WVlxUFFPTVBfOWFveVU5OWIyc2E5akxjc29xQksySkhjX0Y1TFBqOVk4cXNpN0R4MWRNalpEOExkc3hlNTZxSkhMZlFPNkRtTDhUbmhBcXpzYlFTWEM3R25mQjN0ejhBOUtoTHhsWHNBbWRXbnUwSWxDcVMya3hoUFZWQ0F2d25JSFN2V2UxMUVsQ3Y0MHhHaWllWVZKVzVnZGVQY2NlY0lPSFRn?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "ad91864c747c",
-      "titulo": "Embestida manda a joven al hospital",
-      "fuente": "Periódico La Voz",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemhsWXdSbGh0S1l5OHBONUdFWEROMHFZRy1aSEItMHJUNlFzRjByVjFLVXhiLVhvNFdyUV9qMjVZSVlCOGlUMDVoOWhpUUxhTGFmdjJZSzMwaTQzbjJIM0xZNHRlVEVacjk4d2dYUE5XY19vZkJiS05qb3dPQjNVS1JNbElZSVJSQnNSeHBCNldWdFR5YVZfc3V6LXBVOTRTMDN0OEF2dDZmV1XSAbABQVVfeXFMUFRoVTBEUlpoOEt2MlpfdFFkWmVXUnd4MVN5MjJTeUs3c2RoVldxWFctTGlWZEs2b0lQcFFQcl81S3g2M2wydjdFYVM1dFItejM2bnRVTnBmNU1HWDhHQ1FPNGFqZThHd2luNV9QRjItMzd2dVlMYXFzc3N4Vk1BWjV4aUdlUFpjRDNUay1BSi1qSUpSMmpmNTVNQTlhdlVPYXB6c2psVGhPcEFaNTFmWnk?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "821a57f56c57",
-      "titulo": "Inicia en Monclova el Primer Foro Nacional de Ingeniería Clínica",
-      "fuente": "El Horizonte",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHRBSjJJWE9FVTdFZUdLaXVrdXJZa0h3SzVwRkZuVWJwU1dmNFpMQkkwRFEzcG5SUFdBRkNNNm9MMlFva0tQVnY0TWhocFJ5SGdCOFJfQWxMTlBLWW1KdlItNFBadTlOY2ExeWU4Rmstb1l4cHNjYVc3QW1aeUhCNW1lTzFrN0Y4bTFaREVtTHVJNDA3WXhiU2cyNmE1aE1nS216S2p6aFlpTVRMZXNGWg?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "5d27f35aa776",
-      "titulo": "Reúne Monclova a especialistas y estudiantes en el foro Nacional de Ingeniería Biomédica",
-      "fuente": "vanguardia.com.mx",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT3oxNjh2cTAxbUdaVU1tLWJRNHd5TTRfb0NwRGZrOHllc3RUUW9CbFVVRTJReVlPcU90TTJnNjVESWZ2TEMtVmtXd2RySGJvRkhpQzViRkVDS01fVHFJTVlqSmx1U1c4YVUyMFhYWGVwUHZFdmNwdjJicGpVQjMzY1pwcXZvUkJXNDRFQjFBSkFUUzR0ck9pSXk4TFBXMHcyUTNDdXlKaVRyTEJWMzQyakxLMTZneGdEZ2p3OXM4SmZyR3o3eUhEaFRyVU1tNzVseGhYaGE2V2t3OTA?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "03e89b3bcc2b",
-      "titulo": "Organiza AMMJE Monclova bingo benéfico social",
-      "fuente": "El Horizonte",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGtNWWdVTENENmdweUZsVlhyM3M5RU52OGNSUUltMXdsaEpWRTM1WUE1bm45UEpkNnA3b25lNWxERWx4NkFraDY2NG9ZNzU4UjJLeUVRb2dLb2dSQktDVGcySXBubW9zTG1QMFZENU9paC04VnBWalM1THZJa19RVVdkTzlfc1dDNDhuSzJEZmNwYjhLd0RJ?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "f623938c7c6f",
-      "titulo": "Brote viral acecha guarderías de Monclova",
-      "fuente": "Periódico Zócalo",
-      "fecha": "2026-11-12T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lR2dqSThmQjcwLWRxOG1NR3h1X3p1Y0xDWDc3TjZKYjJYTW5xY1ctMFNZSTBHbjRPN1RVaTBwSXM1eUd4aU1vQVUwMXl2d1ltRklRdWJLLTRFOHY2YTRXZEVsZVVsUQ?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "alerta sanitaria",
-        "salud general"
-      ]
-    },
-    {
-      "id": "b6104e636408",
-      "titulo": "Pacientes Surten Recetas en el Mercado Negro ante Desabasto de Medicamentos",
-      "fuente": "N+",
-      "fecha": "2026-11-11T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQmY4SzRyZ042ZDY4Zi1yNW95bHZBVXVDa0E1bzhmNldkUjZJU0Ntc3l2a2JBT2xTa2ViN0VaUm5ZU29rT0xSZDN1ZkRqcmVnY1hJa2lWNUFOT25nbDJWa1U3OUJUY1k0bS1mNUZWdnVsWjRuTWMyMEtDZklyT1VJOS1OdXhyRnZfa2VNNnVHYWVlenNqbFBEeDhJUFlPc1I4blVJSEdaZlBpcXQwdGNkTFZTdE5mU09jVTNHSkNla0U5SmVhVmhpdllBMA?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "9ebe886a74ea",
-      "titulo": "IMSS-Bienestar anuncia plan de 12 acciones en 120 días",
-      "fuente": "CONSULTORSALUD",
-      "fecha": "2026-11-11T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jOFF6eVVyWG1oa1dpOHRiOFZMX0hkU1phWXZnMUNDR2VvRUdPOUZBMElyTENleXFjVWFZbnA3ZEpkM05uUUlzZE83RmtkdzZHdERvWnJDV05tZkpfM29VakY0a1BVU29YMU1wTEJucXdaMTAydTlST1lJNkF1aUE?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "30ae46d1f6d9",
-      "titulo": "IMSS Bienestar presenta plan de 12 acciones en 120 días para su consolidación",
-      "fuente": "La Jornada",
-      "fecha": "2026-11-11T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTE5XZUtCSVR5dlZHdU15ZlhFcUVWNWgxTEN3aUVZcnN3UWFtZzEwdjVaeUYxMHRydGJlSksyUlQ1REViLWVYa3o4ZjZsVFRqeC13VmUwTFBwRlJmLWJEUzJDcE04bjZ5NFoydFI2clRUYlFLWHhLM0RvVkY0bDlGUGRVM3AyMEZpZ3dDbjFUU1BBZjU0dEpwRmNYMkNNTVJvdldSZDk5akM0QXFVeXJxZUlRNEw2NkxVcHJjcw?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "6694ec1eba2b",
-      "titulo": "Colaboración local, estatal y nacional entre los hospitales del IMSS Bienestar: aplican “Abasto a Tiempo”",
-      "fuente": "El Sol de México",
-      "fecha": "2026-11-11T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdzg5VWtZZzZ3c1NISGZRbDhKM2dUdUN1bzdkTnZrMndKbWlCaUxMRGt2RDJoWS1ZWXpLNHNrY2VHM1VmTGFpN2JBLWFDLUFTZ2ZnWEloNXFfQ2ZLUkJpUUNRT0dMbkVlYTNJR3pLNy1Ua05nWXA1Q09pZ0lOU1VNUHNNSkluVGoxekp0ckUxMnMxcHRjTmpXekJOUGNEODlkdmZzNG5acGczMEJwRGoyTTZZSEVCRWdYU0lUU2V4NkhvelZjUFhMTlBlYi00My0zQWhIeEFScUowOGxLaU94eFNOemNSd2xNY3J4b2pSTGhFdw?oc=5",
-      "grupo": "A",
-      "categorias": [
-        "desabasto",
-        "salud general"
-      ]
-    },
-    {
-      "id": "44abece412b4",
-      "titulo": "Persisten largas esperas para recibir atención médica en el IMSS de Monclova",
-      "fuente": "El Siglo de Torreón",
-      "fecha": "2026-11-11T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0NUX0xEXzJGdW9IS0NIa1hmdDBHczdTOXFNWllZOVRiSlBubGhvdk9tT3BLWk9YVXBnTVFwTFZGZUVpZG5lNWJQNlhHaGwyR2JXQW1SSUFPclhrenhxNC1HVktLaURBQk12Mm1uZ1gwUlZKQ2tCeVR2cW90NUw5dm9ueFo1cHR0SHJmNUpGVVBKWVJiTktyUEtNZmppVVdob1FSa0cxODhWRy13NVVfZF9MSzlZQktWSFNyVEgyTHNVdGdkbXpTX013?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
-        "salud general"
-      ]
-    },
-    {
-      "id": "8980f82763e4",
-      "titulo": "Investigan dos casos sospechosos de rickettsiosis en Piedras Negras",
-      "fuente": "eltiempomx.com",
-      "fecha": "2026-11-11T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2dwY3hwd3NER0tRaUtrVzJnOEhKX1BadS1FcnRpM0NUTGxESmllaWlhZXZPRC1yX2VBY005aHJ5YXNZWVkxTnBBSE85YnIxdElfTHFURHIySE04NGptQVNrREVNVGdUNkJKaGJ0SlJZdEJJYlpTMGdaMU5hOXUtRjhLZWlmZ2pIUGJ0VFlSeWJhZk5BNlA0dzdWSjdROUNHdFhrZXpxcmk2d3pV0gGgAUFVX3lxTE9HNi1yakt1VUx5bVc2NFJJcWgyajM2TGRVRG1MNGkyNHFzbTBhamd4OS1xZU1XRWRrU19FWU9Eb2FfWDNuYUtMZXZPQURlQ3h5NjRta3B3b2dPdmlGSDdYYXFpN1NJMHFzN1dBUmVXS1RsTkI1ZXdoVEM3UlpMeGY2QnQ3Y3ZJdWxWWkthemlTdmhDYk5Lb0RFWHN5UUlmd2w?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "dab32545f118",
-      "titulo": "Esra Cavazos prioriza educación y salud en su agenda legislativa",
-      "fuente": "Periódico La Voz",
-      "fecha": "2026-11-11T02:00-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYV9ZNlk0MTZPYURwMXNEZEVlY2llTVktcVF6alFVVFA0RUxsd2ZtOXFlVnktME0wTV9CbHExanRrRy1DMmNiS3FqSzc3bUhlVFpZTVF3NGl2OFotTjZiYi16MU02Q3VhNzZrMVliaTZPcjhsQ2dNbllQOWVuWkUyZDhvRTQyZElRZ3c4czVxVHp5U01iWWEzajBnSnJxdWltN09hdEQxZDZKUdIBrwFBVV95cUxQMzltY3FIeEhQTDJnbXJvU1F0c0dLSi1uYnVhWlNqcHRZczNKb2Z4NzFMUVFtZzFNVnlnaHltTDQ1SkFobHRhRFkyaUtNYmphWXJrcnhZSjlTQlNQVWZGMV82ZzhKZGdacmQ4YkNzSFJGaHkxN2I1VUpqOGYyMVhab0V6cTRUM0RyRnhRRVJOTTBrUlJBU2NkaEZyWEtlNmV5T3JrdVl6ZzFUVHFWcUVv?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "salud general"
-      ]
-    },
-    {
-      "id": "19c99832ed9a",
-      "titulo": "Reunirá Monclova a especialistas en el Primer Foro Nacional de Ingeniería Clínica",
-      "fuente": "El Siglo de Torreón",
-      "fecha": "2026-11-10T14:36-06:00",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORjh0TXlfZVlYQUJHWU55WXRYcVp0N3BtT2pYQlFUbUNSRGRlSDhLZ2pWLUhKZzIzSnZnMlZJNzk0QlJXNjNLVWRwaVNVeXI0MVluWVdJM3NoN3JNLVBGM05LQVdFcmVqRmwzbWpOTGlfeU90TmZ3Y1N0aWtkS3dmZ2t0cjJtUk1lcEdhQVZwVVJhRnloTi1tTDlWRmpuNlN5dnM0OGl6bUlndFBPcE94R09IQnEzTnh6QzRmazZzLVBCTzBiaHl2QjZjcjM0OGxLMlRZ?oc=5",
-      "grupo": "B",
-      "categorias": [
-        "Monclova",
         "salud general"
       ]
     }
